@@ -1,0 +1,28 @@
+From debde5ede7018c5d227c9e02e846383f4fe98f26 Mon Sep 17 00:00:00 2001
+From: Colin Walters <walters@verbum.org>
+Date: Wed, 21 Jan 2015 14:00:23 -0500
+Subject: [PATCH] Add crashkernel=auto by default
+
+---
+ pyanaconda/bootloader.py | 5 +++++
+ 1 file changed, 5 insertions(+)
+
+diff --git a/pyanaconda/bootloader.py b/pyanaconda/bootloader.py
+index 24ae3f9..6e55807 100644
+--- a/pyanaconda/bootloader.py
++++ b/pyanaconda/bootloader.py
+@@ -810,6 +810,11 @@ class BootLoader(object):
+             self.boot_args.add("boot=%s" % self.stage2_device.fstabSpec)
+ 
+         #
++        # http://post-office.corp.redhat.com/archives/atomic-host-dev/2015-January/msg00051.html
++        #
++        self.boot_args.add("crashkernel=auto")
++
++        #
+         # dracut
+         #
+ 
+-- 
+1.8.3.1
+
