@@ -3,7 +3,7 @@
 Summary: Graphical system installer
 Name:    anaconda
 Version: 19.31.79
-Release: 28.atomic%{?dist}
+Release: 28.atomic%{?dist}.1
 License: GPLv2+
 Group:   Applications/System
 URL:     http://fedoraproject.org/wiki/Anaconda
@@ -47,6 +47,8 @@ Patch29: 0030-atomic-set-up-atomic-specific-partitioning-defaults.patch
 Patch30: 0031-rpmostreepayload-Avoid-shutil.copytree-in-favor-of-c.patch
 Patch31: 0032-rescue-find-root-partition-of-ostree-atomic-installa.patch
 Patch32: 0033-Add-crashkernel-auto-by-default.patch
+
+Patch9900: 9900-CentOS-atomic-branding.patch
 
 # Versions of required components (done so we make sure the buildrequires
 # match the requires versions of things).
@@ -254,6 +256,8 @@ runtime on NFS/HTTP/FTP servers or local disks.
 %patch31 -p1
 %patch32 -p1
 
+%patch9900 -p1
+
 %build
 %configure --disable-static \
            --enable-introspection \
@@ -325,6 +329,9 @@ update-desktop-database &> /dev/null || :
 %{_prefix}/libexec/anaconda/dd_*
 
 %changelog
+* Wed Jun 3 2015 Karanbir Singh <kbsingh@centos.org> - 19.31.79-28.atomic.centos
+- Add CentOS branding for installclass
+
 * Wed Jan 21 2015 Colin Walters <walters@redhat.com> - 19.31.79-28.atomic
 - Add crashkernel=auto by default
 
