@@ -337,6 +337,9 @@ update-desktop-database &> /dev/null || :
 %{_prefix}/libexec/anaconda/dd_*
 
 %changelog
+* Wed Jun 17 2015 Karanbir Singh <kbsingh@centos.org> - 19.31.79.28.atomic.centos.7
+- Roll in 9800 and 9900 for the branding and ostree remote repo url changes
+
 * Wed Jun 3 2015 Karanbir Singh <kbsingh@centos.org> - 19.31.79-28.atomic.centos
 - Add CentOS branding for installclass
 
