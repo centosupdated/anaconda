@@ -3,7 +3,7 @@
 Summary: Graphical system installer
 Name:    anaconda
 Version: 19.31.79
-Release: 28.atomic%{?dist}.1
+Release: 28.atomic%{?dist}.7
 License: GPLv2+
 Group:   Applications/System
 URL:     http://fedoraproject.org/wiki/Anaconda
@@ -48,7 +48,13 @@ Patch30: 0031-rpmostreepayload-Avoid-shutil.copytree-in-favor-of-c.patch
 Patch31: 0032-rescue-find-root-partition-of-ostree-atomic-installa.patch
 Patch32: 0033-Add-crashkernel-auto-by-default.patch
 
+### *** CentOS specific patches
+# This one needed to be backported from Fedora because CentOS doesn't
+# use subscription-manager
+Patch9800: 9800-rpmostreepayload-Rework-remote-add-handling.patch
+# Rebranding patch, an adaption of the patch for CentOS Core
 Patch9900: 9900-CentOS-atomic-branding.patch
+### ^^^ CentOS specific patches
 
 # Versions of required components (done so we make sure the buildrequires
 # match the requires versions of things).
@@ -255,6 +261,8 @@ runtime on NFS/HTTP/FTP servers or local disks.
 %patch30 -p1
 %patch31 -p1
 %patch32 -p1
+
+%patch9800 -p1
 
 %patch9900 -p1
 
