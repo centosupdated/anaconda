@@ -1,7 +1,19 @@
-diff -uNr anaconda-19.31.79__orig/pyanaconda/installclasses/centos.py anaconda-19.31.79/pyanaconda/installclasses/centos.py
---- anaconda-19.31.79__orig/pyanaconda/installclasses/centos.py	1970-01-01 01:00:00.000000000 +0100
-+++ anaconda-19.31.79/pyanaconda/installclasses/centos.py	2014-06-16 22:47:16.033891088 +0100
-@@ -0,0 +1,88 @@
+From f8a9fe6ffe25d5a9b07be899b0ebe52556d2ecd4 Mon Sep 17 00:00:00 2001
+From: Jim Perrin <jperrin@centos.org>
+Date: Fri, 20 Nov 2015 15:01:37 -0600
+Subject: [PATCH] add centos install class
+
+---
+ pyanaconda/installclasses/centos.py | 95 +++++++++++++++++++++++++++++++++++++
+ 1 file changed, 95 insertions(+)
+ create mode 100644 pyanaconda/installclasses/centos.py
+
+diff --git a/pyanaconda/installclasses/centos.py b/pyanaconda/installclasses/centos.py
+new file mode 100644
+index 0000000..14a178d
+--- /dev/null
++++ b/pyanaconda/installclasses/centos.py
+@@ -0,0 +1,95 @@
 +#
 +# rhel.py
 +#
@@ -22,24 +34,23 @@ diff -uNr anaconda-19.31.79__orig/pyanaconda/installclasses/centos.py anaconda-1
 +#
 +
 +from pyanaconda.installclass import BaseInstallClass
-+from pyanaconda.constants import *
-+from pyanaconda.product import *
++from pyanaconda.product import productName
 +from pyanaconda import network
 +from pyanaconda import nm
-+import types
++from pyanaconda.kickstart import getAvailableDiskSpace
++from blivet.partspec import PartSpec
++from blivet.platform import platform
++from blivet.devicelibs import swap
++from blivet.size import Size
 +
-+class InstallClass(BaseInstallClass):
-+    # name has underscore used for mnemonics, strip if you dont need it
-+    id = "centos"
-+    name = N_("CentOS Linux")
-+    sortPriority = 25000
-+    if productName.startswith("Red Hat ") or productName.startswith("Fedora "):
-+        hidden = 1
-+
++class RHELBaseInstallClass(BaseInstallClass):
++    name = "CentOS Linux"
++    sortPriority = 20000
++    if not productName.startswith("CentOS "):
++        hidden = True
 +    defaultFS = "xfs"
 +
 +    bootloaderTimeoutDefault = 5
-+    bootloaderExtraArgs = []
 +
 +    ignoredPackages = ["ntfsprogs", "reiserfs-utils"]
 +
@@ -47,58 +58,57 @@ diff -uNr anaconda-19.31.79__orig/pyanaconda/installclasses/centos.py anaconda-1
 +
 +    _l10n_domain = "comps"
 +
-+    efi_dir = "redhat"
++    efi_dir = "centos"
++
 +
 +    def configure(self, anaconda):
 +        BaseInstallClass.configure(self, anaconda)
-+        BaseInstallClass.setDefaultPartitioning(self, anaconda.storage)
++        self.setDefaultPartitioning(anaconda.storage)
 +
-+    # Set first boot policy regarding ONBOOT value
-+    # (i.e. which network devices should be activated automatically after reboot)
-+    # After switch root we set ONBOOT=no as default for all devices not activated
-+    # in initramfs. Here, at the end of installation, we check and modify it eventually.
 +    def setNetworkOnbootDefault(self, ksdata):
-+        # if there is no device to be autoactivated after reboot
-+        for devName in nm.nm_devices():
-+            if nm.nm_device_type_is_wifi(devName):
-+                continue
-+            try:
-+                onboot = nm.nm_device_setting_value(devName, "connection", "autoconnect")
-+            except nm.SettingsNotFoundError:
-+                continue
-+            if not onboot == False:
-+                return
-+
-+        # set ONBOOT=yes for the device used during installation
++        if network.has_some_wired_autoconnect_device():
++            return
++        # choose the device used during installation
 +        # (ie for majority of cases the one having the default route)
-+        devName = network.default_route_device()
-+        if not devName:
++        dev = network.default_route_device() \
++              or network.default_route_device(family="inet6")
++        if not dev:
 +            return
-+        if nm.nm_device_type_is_wifi(devName):
++        # ignore wireless (its ifcfgs would need to be handled differently)
++        if nm.nm_device_type_is_wifi(dev):
 +            return
-+        ifcfg_path = network.find_ifcfg_file_of_device(devName, root_path=ROOT_PATH)
-+        if not ifcfg_path:
-+            return
-+        ifcfg = network.IfcfgFile(ifcfg_path)
-+        ifcfg.read()
-+        ifcfg.set(('ONBOOT', 'yes'))
-+        ifcfg.write()
-+        for nd in ksdata.network.network:
-+            if nd.device == devName:
-+                nd.onboot = True
-+                break
++        network.update_onboot_value(dev, "yes", ksdata)
 +
 +    def __init__(self):
 +        BaseInstallClass.__init__(self)
-diff -uNr anaconda-19.31.79__orig/pyanaconda/installclasses/fedora.py anaconda-19.31.79/pyanaconda/installclasses/fedora.py
---- anaconda-19.31.79__orig/pyanaconda/installclasses/fedora.py	2014-04-29 01:45:59.000000000 +0100
-+++ anaconda-19.31.79/pyanaconda/installclasses/fedora.py	2014-06-16 22:57:40.525890315 +0100
-@@ -31,7 +31,7 @@
-     id = "fedora"
-     name = N_("_Fedora")
-     sortPriority = 10000
--    if productName.startswith("Red Hat "):
-+    if productName.startswith("Red Hat ") or productName.startswith("CentOS"):
-         hidden = 1
- 
-     _l10n_domain = "anaconda"
++
++class RHELAtomicInstallClass(RHELBaseInstallClass):
++    name = "CentOS Linux Atomic Host"
++    sortPriority=21000
++    hidden = not productName.startswith(("CentOS Atomic Host", "CentOS Linux Atomic"))
++
++    def setDefaultPartitioning(self, storage):
++        autorequests = [PartSpec(mountpoint="/", fstype=storage.defaultFSType,
++                                size=Size("1GiB"), maxSize=Size("3GiB"), grow=True, lv=True)]
++
++        bootreqs = platform.setDefaultPartitioning()
++        if bootreqs:
++            autorequests.extend(bootreqs)
++
++        disk_space = getAvailableDiskSpace(storage)
++        swp = swap.swapSuggestion(disk_space=disk_space)
++        autorequests.append(PartSpec(fstype="swap", size=swp, grow=False,
++                                    lv=True, encrypted=True))
++
++        for autoreq in autorequests:
++            if autoreq.fstype is None:
++                if autoreq.mountpoint == "/boot":
++                    autoreq.fstype = storage.defaultBootFSType
++                    autoreq.size = Size("300MiB")
++                else:
++                    autoreq.fstype = storage.defaultFSType
++
++        storage.autoPartitionRequests = autorequests
+-- 
+1.8.3.1
+

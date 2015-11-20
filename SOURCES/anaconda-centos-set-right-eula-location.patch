@@ -1,7 +1,17 @@
-diff -uNr anaconda-19.31.79__orig/pyanaconda/constants.py anaconda-19.31.79/pyanaconda/constants.py
---- anaconda-19.31.79__orig/pyanaconda/constants.py	2014-04-29 01:45:59.000000000 +0100
-+++ anaconda-19.31.79/pyanaconda/constants.py	2014-06-18 23:42:35.944668381 +0100
-@@ -50,7 +50,7 @@
+From a8cc52ee114d87aa156d148b912dd377c4763fb3 Mon Sep 17 00:00:00 2001
+From: Jim Perrin <jperrin@centos.org>
+Date: Fri, 20 Nov 2015 15:10:34 -0600
+Subject: [PATCH] set right eula location
+
+---
+ pyanaconda/constants.py | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+diff --git a/pyanaconda/constants.py b/pyanaconda/constants.py
+index 8376fc2..1e828bf 100644
+--- a/pyanaconda/constants.py
++++ b/pyanaconda/constants.py
+@@ -37,7 +37,7 @@ productVersion = product.productVersion
  productArch = product.productArch
  bugzillaUrl = product.bugUrl
  isFinal = product.isFinal
@@ -10,3 +20,6 @@ diff -uNr anaconda-19.31.79__orig/pyanaconda/constants.py anaconda-19.31.79/pyan
  
  # for use in device names, eg: "fedora", "rhel"
  shortProductName = productName.lower()
+-- 
+1.8.3.1
+
