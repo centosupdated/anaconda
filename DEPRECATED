@@ -1,0 +1,5 @@
+* 2016-01-14 Karanbir Singh <kbsingh@centos.org> :
+- anaconda's c7-atomic/ branch is now deprecated, the CentOS atomic host as of 7.1511 
+  has now rebased over to using the distro anaconda sources, with patches ported forward.
+
+- Refer to https://git.centos.org/log/rpms!anaconda/refs!heads!c7 moving forward
