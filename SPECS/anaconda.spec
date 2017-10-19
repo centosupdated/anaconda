@@ -17,6 +17,8 @@ Source0: %{name}-%{version}.tar.bz2
 # backported for RHELAH 7.4.2
 Patch0: 0001-rpmostreepayload-Rollup-backport-of-Fedora-patches.patch
 Patch1: 0001-installclasses-rhelah-Bump-default-to-15GB-max.patch
+Patch2: rpmostreepayload-Rework-remote-add-handling.patch
+Patch3: CentOS-atomic-branding.patch
 
 # Versions of required components (done so we make sure the buildrequires
 # match the requires versions of things).
@@ -231,6 +233,8 @@ runtime on NFS/HTTP/FTP servers or local disks.
 %setup -q
 %patch0 -p1
 %patch1 -p1
+%patch2 -p1
+%patch3 -p1
 
 %build
 %configure --disable-static \
@@ -323,6 +327,10 @@ update-desktop-database &> /dev/null || :
 %{_prefix}/libexec/anaconda/dd_*
 
 %changelog
+* Thu Oct 19 2017 CentOS Sources <bugs@centos.org> - 21.48.22.121-3.rhelah.0.el7.centos
+- ostree remote repo url changes
+- Add CentOS branding for installclass
+
 * Mon Aug 21 2017 Colin Walters <walters@verbum.org> - 21.48.22.121-3.rhelah.0
 - Backport patches for RHELAH /var and ISO default storage increase
 - Related: rhbz#1098303
