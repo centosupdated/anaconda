@@ -17,8 +17,15 @@ Source0: %{name}-%{version}.tar.bz2
 # backported for RHELAH 7.4.2
 Patch0: 0001-rpmostreepayload-Rollup-backport-of-Fedora-patches.patch
 Patch1: 0001-installclasses-rhelah-Bump-default-to-15GB-max.patch
-Patch2: rpmostreepayload-Rework-remote-add-handling.patch
-Patch3: CentOS-atomic-branding.patch
+Patch101: anaconda-centos-add-centos-install-class.patch
+Patch102: anaconda-centos-set-right-eula-location.patch
+Patch103: anaconda-centos-disable-mirrors.patch
+Patch104: anaconda-centos-bootfs-default-to-xfs.patch
+Patch105: anaconda-centos-help-text.patch
+Patch106: anaconda-centos-skip-retry-if-not-connected.patch
+Patch107: 9800-rpmostreepayload-Rework-remote-add-handling.patch
+Patch108: yumpayload-dont-verify-disabled-repos.patch
+
 
 # Versions of required components (done so we make sure the buildrequires
 # match the requires versions of things).
@@ -182,7 +189,7 @@ Requires: keybinder3
 Requires: NetworkManager-wifi
 %endif
 Requires: yelp
-Requires: anaconda-user-help >= %{helpver}
+#Requires: anaconda-user-help >= %{helpver}
 
 # Needed to compile the gsettings files
 BuildRequires: gsettings-desktop-schemas
@@ -233,8 +240,14 @@ runtime on NFS/HTTP/FTP servers or local disks.
 %setup -q
 %patch0 -p1
 %patch1 -p1
-%patch2 -p1
-%patch3 -p1
+%patch101 -p1
+%patch102 -p1
+%patch103 -p1
+%patch104 -p1
+%patch105 -p1
+%patch106 -p1
+%patch107 -p1
+%patch108 -p1
 
 %build
 %configure --disable-static \
@@ -328,8 +341,7 @@ update-desktop-database &> /dev/null || :
 
 %changelog
 * Thu Oct 19 2017 CentOS Sources <bugs@centos.org> - 21.48.22.121-3.rhelah.0.el7.centos
-- ostree remote repo url changes
-- Add CentOS branding for installclass
+- Manual CentOS Debranding
 
 * Mon Aug 21 2017 Colin Walters <walters@verbum.org> - 21.48.22.121-3.rhelah.0
 - Backport patches for RHELAH /var and ISO default storage increase
