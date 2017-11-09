@@ -320,6 +320,9 @@ update-desktop-database &> /dev/null || :
 %{_prefix}/libexec/anaconda/dd_*
 
 %changelog
+* Thu Nov 09 2017 CentOS Sources <bugs@centos.org> - 21.48.22.121-2.el7.centos
+- Apply debranding changes
+
 * Wed Oct 04 2017 Radek Vykydal <rvykydal@redhat.com> - 21.48.22.121-2
 - Don't display "Alternate Architectures" in product name (rvykydal)
   Resolves: rhbz#1498138
