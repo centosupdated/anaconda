@@ -321,6 +321,9 @@ update-desktop-database &> /dev/null || :
 %{_prefix}/libexec/anaconda/dd_*
 
 %changelog
+* Mon Apr 09 2018 CentOS Sources <bugs@centos.org> - 21.48.22.134-3.el7.centos
+- Apply debranding changes
+
 * Mon Feb 20 2018 Radek Vykydal <rvykydal@redhat.com> - 21.48.22.134-3
 - Actually include the patch for product name (rvykydal)
   Related: rhbz#1544556
