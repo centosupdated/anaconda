@@ -321,6 +321,9 @@ update-desktop-database &> /dev/null || :
 %{_prefix}/libexec/anaconda/dd_*
 
 %changelog
+* Tue Oct 30 2018 CentOS Sources <bugs@centos.org> - 21.48.22.147-1.el7.centos
+- Apply debranding changes
+
 * Wed Sep 26 2018 Radek Vykydal <rvykydal@redhat.com> - 21.48.22.147-1
 - Pull in new translations (rvykydal)
   Related: rhbz#1569416
