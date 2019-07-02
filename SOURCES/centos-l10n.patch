@@ -1,0 +1,3301 @@
+diff -uNr a/po/af.po b/po/af.po
+--- a/po/af.po	2019-03-14 06:21:20.000000000 -0500
++++ b/po/af.po	2019-07-02 15:18:07.007314766 -0500
+@@ -5941,7 +5941,7 @@
+ msgstr ""
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:98
+-msgid "Red Hat Service Level Agreement"
++msgid "Support"
+ msgstr ""
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:118
+@@ -6491,7 +6491,7 @@
+ 
+ #: data/liveinst/gnome/rhel-welcome.desktop:3
+ #: data/liveinst/gnome/rhel-welcome.js:62
+-msgid "Welcome to Red Hat Enterprise Linux"
++msgid "Welcome to CentOS Linux"
+ msgstr ""
+ 
+ #: data/liveinst/liveinst-setup.desktop:4
+@@ -6499,13 +6499,13 @@
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:91
+-msgid "Try RHEL"
++msgid "Try CentOS"
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:107
+ msgid ""
+-"You are currently running Red Hat Enterprise Linux from live media.\n"
+-"You can install Red Hat Enterprise Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
++"You are currently running CentOS Linux from live media.\n"
++"You can install CentOS Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:125
+diff -uNr a/po/am.po b/po/am.po
+--- a/po/am.po	2019-03-14 06:21:23.000000000 -0500
++++ b/po/am.po	2019-07-02 15:18:07.023314687 -0500
+@@ -5941,7 +5941,7 @@
+ msgstr ""
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:98
+-msgid "Red Hat Service Level Agreement"
++msgid "Support"
+ msgstr ""
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:118
+@@ -6491,7 +6491,7 @@
+ 
+ #: data/liveinst/gnome/rhel-welcome.desktop:3
+ #: data/liveinst/gnome/rhel-welcome.js:62
+-msgid "Welcome to Red Hat Enterprise Linux"
++msgid "Welcome to CentOS Linux"
+ msgstr ""
+ 
+ #: data/liveinst/liveinst-setup.desktop:4
+@@ -6499,13 +6499,13 @@
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:91
+-msgid "Try RHEL"
++msgid "Try CentOS"
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:107
+ msgid ""
+-"You are currently running Red Hat Enterprise Linux from live media.\n"
+-"You can install Red Hat Enterprise Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
++"You are currently running CentOS Linux from live media.\n"
++"You can install CentOS Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:125
+diff -uNr a/po/ar.po b/po/ar.po
+--- a/po/ar.po	2019-03-14 06:21:31.000000000 -0500
++++ b/po/ar.po	2019-07-02 15:18:07.033314637 -0500
+@@ -6063,7 +6063,7 @@
+ msgstr ""
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:98
+-msgid "Red Hat Service Level Agreement"
++msgid "Support"
+ msgstr ""
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:118
+@@ -6637,7 +6637,7 @@
+ 
+ #: data/liveinst/gnome/rhel-welcome.desktop:3
+ #: data/liveinst/gnome/rhel-welcome.js:62
+-msgid "Welcome to Red Hat Enterprise Linux"
++msgid "Welcome to CentOS Linux"
+ msgstr ""
+ 
+ #: data/liveinst/liveinst-setup.desktop:4
+@@ -6645,13 +6645,13 @@
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:91
+-msgid "Try RHEL"
++msgid "Try CentOS"
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:107
+ msgid ""
+-"You are currently running Red Hat Enterprise Linux from live media.\n"
+-"You can install Red Hat Enterprise Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
++"You are currently running CentOS Linux from live media.\n"
++"You can install CentOS Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:125
+diff -uNr a/po/as.po b/po/as.po
+--- a/po/as.po	2019-03-14 06:21:30.000000000 -0500
++++ b/po/as.po	2019-07-02 15:18:07.043314588 -0500
+@@ -6233,7 +6233,7 @@
+ msgstr ""
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:98
+-msgid "Red Hat Service Level Agreement"
++msgid "Support"
+ msgstr ""
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:118
+@@ -6810,7 +6810,7 @@
+ 
+ #: data/liveinst/gnome/rhel-welcome.desktop:3
+ #: data/liveinst/gnome/rhel-welcome.js:62
+-msgid "Welcome to Red Hat Enterprise Linux"
++msgid "Welcome to CentOS Linux"
+ msgstr ""
+ 
+ #: data/liveinst/liveinst-setup.desktop:4
+@@ -6818,13 +6818,13 @@
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:91
+-msgid "Try RHEL"
++msgid "Try CentOS"
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:107
+ msgid ""
+-"You are currently running Red Hat Enterprise Linux from live media.\n"
+-"You can install Red Hat Enterprise Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
++"You are currently running CentOS Linux from live media.\n"
++"You can install CentOS Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:125
+diff -uNr a/po/ast.po b/po/ast.po
+--- a/po/ast.po	2019-03-14 06:21:57.000000000 -0500
++++ b/po/ast.po	2019-07-02 15:18:07.052314544 -0500
+@@ -5961,7 +5961,7 @@
+ msgstr ""
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:98
+-msgid "Red Hat Service Level Agreement"
++msgid "Support"
+ msgstr ""
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:118
+@@ -6511,7 +6511,7 @@
+ 
+ #: data/liveinst/gnome/rhel-welcome.desktop:3
+ #: data/liveinst/gnome/rhel-welcome.js:62
+-msgid "Welcome to Red Hat Enterprise Linux"
++msgid "Welcome to CentOS Linux"
+ msgstr ""
+ 
+ #: data/liveinst/liveinst-setup.desktop:4
+@@ -6519,13 +6519,13 @@
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:91
+-msgid "Try RHEL"
++msgid "Try CentOS"
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:107
+ msgid ""
+-"You are currently running Red Hat Enterprise Linux from live media.\n"
+-"You can install Red Hat Enterprise Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
++"You are currently running CentOS Linux from live media.\n"
++"You can install CentOS Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:125
+diff -uNr a/po/be.po b/po/be.po
+--- a/po/be.po	2019-03-14 06:21:52.000000000 -0500
++++ b/po/be.po	2019-07-02 15:18:07.063314490 -0500
+@@ -6508,7 +6508,7 @@
+ msgstr "ПРЫЗНАЧЭННЕ СІСТЭМЫ"
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:98
+-msgid "Red Hat Service Level Agreement"
++msgid "Support"
+ msgstr "Умова ўзроўню паслугаў Red Hat"
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:118
+@@ -7092,7 +7092,7 @@
+ 
+ #: data/liveinst/gnome/rhel-welcome.desktop:3
+ #: data/liveinst/gnome/rhel-welcome.js:62
+-msgid "Welcome to Red Hat Enterprise Linux"
++msgid "Welcome to CentOS Linux"
+ msgstr ""
+ 
+ #: data/liveinst/liveinst-setup.desktop:4
+@@ -7100,13 +7100,13 @@
+ msgstr "Наладка інсталяцыі Live"
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:91
+-msgid "Try RHEL"
++msgid "Try CentOS"
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:107
+ msgid ""
+-"You are currently running Red Hat Enterprise Linux from live media.\n"
+-"You can install Red Hat Enterprise Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
++"You are currently running CentOS Linux from live media.\n"
++"You can install CentOS Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:125
+diff -uNr a/po/bg.po b/po/bg.po
+--- a/po/bg.po	2019-03-14 06:21:55.000000000 -0500
++++ b/po/bg.po	2019-07-02 15:18:07.073314441 -0500
+@@ -6337,7 +6337,7 @@
+ msgstr ""
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:98
+-msgid "Red Hat Service Level Agreement"
++msgid "Support"
+ msgstr ""
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:118
+@@ -6921,7 +6921,7 @@
+ 
+ #: data/liveinst/gnome/rhel-welcome.desktop:3
+ #: data/liveinst/gnome/rhel-welcome.js:62
+-msgid "Welcome to Red Hat Enterprise Linux"
++msgid "Welcome to CentOS Linux"
+ msgstr ""
+ 
+ #: data/liveinst/liveinst-setup.desktop:4
+@@ -6929,13 +6929,13 @@
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:91
+-msgid "Try RHEL"
++msgid "Try CentOS"
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:107
+ msgid ""
+-"You are currently running Red Hat Enterprise Linux from live media.\n"
+-"You can install Red Hat Enterprise Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
++"You are currently running CentOS Linux from live media.\n"
++"You can install CentOS Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:125
+diff -uNr a/po/bn_IN.po b/po/bn_IN.po
+--- a/po/bn_IN.po	2019-03-14 06:20:51.000000000 -0500
++++ b/po/bn_IN.po	2019-07-02 15:18:07.083314391 -0500
+@@ -6269,7 +6269,7 @@
+ msgstr ""
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:98
+-msgid "Red Hat Service Level Agreement"
++msgid "Support"
+ msgstr ""
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:118
+@@ -6852,7 +6852,7 @@
+ 
+ #: data/liveinst/gnome/rhel-welcome.desktop:3
+ #: data/liveinst/gnome/rhel-welcome.js:62
+-msgid "Welcome to Red Hat Enterprise Linux"
++msgid "Welcome to CentOS Linux"
+ msgstr ""
+ 
+ #: data/liveinst/liveinst-setup.desktop:4
+@@ -6860,13 +6860,13 @@
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:91
+-msgid "Try RHEL"
++msgid "Try CentOS"
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:107
+ msgid ""
+-"You are currently running Red Hat Enterprise Linux from live media.\n"
+-"You can install Red Hat Enterprise Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
++"You are currently running CentOS Linux from live media.\n"
++"You can install CentOS Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:125
+diff -uNr a/po/bn.po b/po/bn.po
+--- a/po/bn.po	2019-03-14 06:21:58.000000000 -0500
++++ b/po/bn.po	2019-07-02 15:18:07.092314347 -0500
+@@ -5981,7 +5981,7 @@
+ msgstr ""
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:98
+-msgid "Red Hat Service Level Agreement"
++msgid "Support"
+ msgstr ""
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:118
+@@ -6531,7 +6531,7 @@
+ 
+ #: data/liveinst/gnome/rhel-welcome.desktop:3
+ #: data/liveinst/gnome/rhel-welcome.js:62
+-msgid "Welcome to Red Hat Enterprise Linux"
++msgid "Welcome to CentOS Linux"
+ msgstr ""
+ 
+ #: data/liveinst/liveinst-setup.desktop:4
+@@ -6539,13 +6539,13 @@
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:91
+-msgid "Try RHEL"
++msgid "Try CentOS"
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:107
+ msgid ""
+-"You are currently running Red Hat Enterprise Linux from live media.\n"
+-"You can install Red Hat Enterprise Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
++"You are currently running CentOS Linux from live media.\n"
++"You can install CentOS Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:125
+diff -uNr a/po/bo.po b/po/bo.po
+--- a/po/bo.po	2019-03-14 06:21:59.000000000 -0500
++++ b/po/bo.po	2019-07-02 15:18:07.102314298 -0500
+@@ -5940,7 +5940,7 @@
+ msgstr ""
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:98
+-msgid "Red Hat Service Level Agreement"
++msgid "Support"
+ msgstr ""
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:118
+@@ -6490,7 +6490,7 @@
+ 
+ #: data/liveinst/gnome/rhel-welcome.desktop:3
+ #: data/liveinst/gnome/rhel-welcome.js:62
+-msgid "Welcome to Red Hat Enterprise Linux"
++msgid "Welcome to CentOS Linux"
+ msgstr ""
+ 
+ #: data/liveinst/liveinst-setup.desktop:4
+@@ -6498,13 +6498,13 @@
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:91
+-msgid "Try RHEL"
++msgid "Try CentOS"
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:107
+ msgid ""
+-"You are currently running Red Hat Enterprise Linux from live media.\n"
+-"You can install Red Hat Enterprise Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
++"You are currently running CentOS Linux from live media.\n"
++"You can install CentOS Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:125
+diff -uNr a/po/bs.po b/po/bs.po
+--- a/po/bs.po	2019-03-14 06:22:03.000000000 -0500
++++ b/po/bs.po	2019-07-02 15:18:07.111314254 -0500
+@@ -5948,7 +5948,7 @@
+ msgstr ""
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:98
+-msgid "Red Hat Service Level Agreement"
++msgid "Support"
+ msgstr ""
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:118
+@@ -6498,7 +6498,7 @@
+ 
+ #: data/liveinst/gnome/rhel-welcome.desktop:3
+ #: data/liveinst/gnome/rhel-welcome.js:62
+-msgid "Welcome to Red Hat Enterprise Linux"
++msgid "Welcome to CentOS Linux"
+ msgstr ""
+ 
+ #: data/liveinst/liveinst-setup.desktop:4
+@@ -6506,13 +6506,13 @@
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:91
+-msgid "Try RHEL"
++msgid "Try CentOS"
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:107
+ msgid ""
+-"You are currently running Red Hat Enterprise Linux from live media.\n"
+-"You can install Red Hat Enterprise Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
++"You are currently running CentOS Linux from live media.\n"
++"You can install CentOS Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:125
+diff -uNr a/po/ca.po b/po/ca.po
+--- a/po/ca.po	2019-03-14 06:20:15.000000000 -0500
++++ b/po/ca.po	2019-07-02 15:18:07.121314204 -0500
+@@ -6509,7 +6509,7 @@
+ msgstr ""
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:98
+-msgid "Red Hat Service Level Agreement"
++msgid "Support"
+ msgstr ""
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:118
+@@ -7100,7 +7100,7 @@
+ 
+ #: data/liveinst/gnome/rhel-welcome.desktop:3
+ #: data/liveinst/gnome/rhel-welcome.js:62
+-msgid "Welcome to Red Hat Enterprise Linux"
++msgid "Welcome to CentOS Linux"
+ msgstr ""
+ 
+ #: data/liveinst/liveinst-setup.desktop:4
+@@ -7108,13 +7108,13 @@
+ msgstr "Ajust de la instal·lació autònoma"
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:91
+-msgid "Try RHEL"
++msgid "Try CentOS"
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:107
+ msgid ""
+-"You are currently running Red Hat Enterprise Linux from live media.\n"
+-"You can install Red Hat Enterprise Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
++"You are currently running CentOS Linux from live media.\n"
++"You can install CentOS Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:125
+diff -uNr a/po/cs.po b/po/cs.po
+--- a/po/cs.po	2019-03-14 06:20:22.000000000 -0500
++++ b/po/cs.po	2019-07-02 15:18:07.134314140 -0500
+@@ -6490,8 +6490,8 @@
+ msgstr "ÚČEL SYSTÉMU"
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:98
+-msgid "Red Hat Service Level Agreement"
+-msgstr "Red Hat Service Level Agreement"
++msgid "Support"
++msgstr "Support"
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:118
+ msgid "Usage"
+@@ -7077,7 +7077,7 @@
+ 
+ #: data/liveinst/gnome/rhel-welcome.desktop:3
+ #: data/liveinst/gnome/rhel-welcome.js:62
+-msgid "Welcome to Red Hat Enterprise Linux"
++msgid "Welcome to CentOS Linux"
+ msgstr ""
+ 
+ #: data/liveinst/liveinst-setup.desktop:4
+@@ -7085,13 +7085,13 @@
+ msgstr "Nastavení Liveinst"
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:91
+-msgid "Try RHEL"
++msgid "Try CentOS"
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:107
+ msgid ""
+-"You are currently running Red Hat Enterprise Linux from live media.\n"
+-"You can install Red Hat Enterprise Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
++"You are currently running CentOS Linux from live media.\n"
++"You can install CentOS Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:125
+diff -uNr a/po/cy.po b/po/cy.po
+--- a/po/cy.po	2019-03-14 06:20:17.000000000 -0500
++++ b/po/cy.po	2019-07-02 15:18:07.143314096 -0500
+@@ -5942,7 +5942,7 @@
+ msgstr ""
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:98
+-msgid "Red Hat Service Level Agreement"
++msgid "Support"
+ msgstr ""
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:118
+@@ -6492,7 +6492,7 @@
+ 
+ #: data/liveinst/gnome/rhel-welcome.desktop:3
+ #: data/liveinst/gnome/rhel-welcome.js:62
+-msgid "Welcome to Red Hat Enterprise Linux"
++msgid "Welcome to CentOS Linux"
+ msgstr ""
+ 
+ #: data/liveinst/liveinst-setup.desktop:4
+@@ -6500,13 +6500,13 @@
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:91
+-msgid "Try RHEL"
++msgid "Try CentOS"
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:107
+ msgid ""
+-"You are currently running Red Hat Enterprise Linux from live media.\n"
+-"You can install Red Hat Enterprise Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
++"You are currently running CentOS Linux from live media.\n"
++"You can install CentOS Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:125
+diff -uNr a/po/da.po b/po/da.po
+--- a/po/da.po	2019-03-14 06:22:08.000000000 -0500
++++ b/po/da.po	2019-07-02 15:18:07.154314042 -0500
+@@ -6395,7 +6395,7 @@
+ msgstr ""
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:98
+-msgid "Red Hat Service Level Agreement"
++msgid "Support"
+ msgstr ""
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:118
+@@ -6983,7 +6983,7 @@
+ 
+ #: data/liveinst/gnome/rhel-welcome.desktop:3
+ #: data/liveinst/gnome/rhel-welcome.js:62
+-msgid "Welcome to Red Hat Enterprise Linux"
++msgid "Welcome to CentOS Linux"
+ msgstr ""
+ 
+ #: data/liveinst/liveinst-setup.desktop:4
+@@ -6991,13 +6991,13 @@
+ msgstr "Liveinst-opsætning"
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:91
+-msgid "Try RHEL"
++msgid "Try CentOS"
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:107
+ msgid ""
+-"You are currently running Red Hat Enterprise Linux from live media.\n"
+-"You can install Red Hat Enterprise Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
++"You are currently running CentOS Linux from live media.\n"
++"You can install CentOS Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:125
+diff -uNr a/po/de_CH.po b/po/de_CH.po
+--- a/po/de_CH.po	2019-03-14 06:20:30.000000000 -0500
++++ b/po/de_CH.po	2019-07-02 15:18:07.163313997 -0500
+@@ -5970,7 +5970,7 @@
+ msgstr ""
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:98
+-msgid "Red Hat Service Level Agreement"
++msgid "Support"
+ msgstr ""
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:118
+@@ -6520,7 +6520,7 @@
+ 
+ #: data/liveinst/gnome/rhel-welcome.desktop:3
+ #: data/liveinst/gnome/rhel-welcome.js:62
+-msgid "Welcome to Red Hat Enterprise Linux"
++msgid "Welcome to CentOS Linux"
+ msgstr ""
+ 
+ #: data/liveinst/liveinst-setup.desktop:4
+@@ -6528,13 +6528,13 @@
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:91
+-msgid "Try RHEL"
++msgid "Try CentOS"
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:107
+ msgid ""
+-"You are currently running Red Hat Enterprise Linux from live media.\n"
+-"You can install Red Hat Enterprise Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
++"You are currently running CentOS Linux from live media.\n"
++"You can install CentOS Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:125
+diff -uNr a/po/de.po b/po/de.po
+--- a/po/de.po	2019-03-14 06:20:53.000000000 -0500
++++ b/po/de.po	2019-07-02 15:18:07.174313943 -0500
+@@ -6613,7 +6613,7 @@
+ msgstr "SYSTEM ZWECK"
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:98
+-msgid "Red Hat Service Level Agreement"
++msgid "Support"
+ msgstr "Red Hat Service Level-Vereinbarung"
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:118
+@@ -7215,23 +7215,23 @@
+ 
+ #: data/liveinst/gnome/rhel-welcome.desktop:3
+ #: data/liveinst/gnome/rhel-welcome.js:62
+-msgid "Welcome to Red Hat Enterprise Linux"
+-msgstr "Willkommen bei Red Hat Enterprise Linux"
++msgid "Welcome to CentOS Linux"
++msgstr "Willkommen bei CentOS Linux"
+ 
+ #: data/liveinst/liveinst-setup.desktop:4
+ msgid "Liveinst Setup"
+ msgstr "Einstellungen Liveinst"
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:91
+-msgid "Try RHEL"
+-msgstr "Probieren Sie RHEL"
++msgid "Try CentOS"
++msgstr "Probieren Sie CentOS"
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:107
+ msgid ""
+-"You are currently running Red Hat Enterprise Linux from live media.\n"
+-"You can install Red Hat Enterprise Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
++"You are currently running CentOS Linux from live media.\n"
++"You can install CentOS Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
+ msgstr ""
+-"Sie können Red Hat Enterprise Linux jetzt installieren oder zu einem "
++"Sie können CentOS Linux jetzt installieren oder zu einem "
+ "späteren Zeitpunkt in der Aktivitätenübersicht \"Auf Festplatte "
+ "installieren\" wählen."
+ 
+diff -uNr a/po/el.po b/po/el.po
+--- a/po/el.po	2019-03-14 06:21:17.000000000 -0500
++++ b/po/el.po	2019-07-02 15:18:07.183313899 -0500
+@@ -5979,7 +5979,7 @@
+ msgstr ""
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:98
+-msgid "Red Hat Service Level Agreement"
++msgid "Support"
+ msgstr ""
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:118
+@@ -6529,7 +6529,7 @@
+ 
+ #: data/liveinst/gnome/rhel-welcome.desktop:3
+ #: data/liveinst/gnome/rhel-welcome.js:62
+-msgid "Welcome to Red Hat Enterprise Linux"
++msgid "Welcome to CentOS Linux"
+ msgstr ""
+ 
+ #: data/liveinst/liveinst-setup.desktop:4
+@@ -6537,13 +6537,13 @@
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:91
+-msgid "Try RHEL"
++msgid "Try CentOS"
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:107
+ msgid ""
+-"You are currently running Red Hat Enterprise Linux from live media.\n"
+-"You can install Red Hat Enterprise Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
++"You are currently running CentOS Linux from live media.\n"
++"You can install CentOS Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:125
+diff -uNr a/po/en_GB.po b/po/en_GB.po
+--- a/po/en_GB.po	2019-03-14 06:20:24.000000000 -0500
++++ b/po/en_GB.po	2019-07-02 15:18:07.194313845 -0500
+@@ -5968,7 +5968,7 @@
+ msgstr ""
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:98
+-msgid "Red Hat Service Level Agreement"
++msgid "Support"
+ msgstr ""
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:118
+@@ -6518,7 +6518,7 @@
+ 
+ #: data/liveinst/gnome/rhel-welcome.desktop:3
+ #: data/liveinst/gnome/rhel-welcome.js:62
+-msgid "Welcome to Red Hat Enterprise Linux"
++msgid "Welcome to CentOS Linux"
+ msgstr ""
+ 
+ #: data/liveinst/liveinst-setup.desktop:4
+@@ -6526,13 +6526,13 @@
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:91
+-msgid "Try RHEL"
++msgid "Try CentOS"
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:107
+ msgid ""
+-"You are currently running Red Hat Enterprise Linux from live media.\n"
+-"You can install Red Hat Enterprise Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
++"You are currently running CentOS Linux from live media.\n"
++"You can install CentOS Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:125
+diff -uNr a/po/es.po b/po/es.po
+--- a/po/es.po	2019-03-14 06:21:40.000000000 -0500
++++ b/po/es.po	2019-07-02 15:18:07.205313790 -0500
+@@ -6592,7 +6592,7 @@
+ msgstr "PROPÓSITO DEL SISTEMA"
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:98
+-msgid "Red Hat Service Level Agreement"
++msgid "Support"
+ msgstr "Acuerdo de nivel de servicio de Red Hat"
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:118
+@@ -7185,24 +7185,24 @@
+ 
+ #: data/liveinst/gnome/rhel-welcome.desktop:3
+ #: data/liveinst/gnome/rhel-welcome.js:62
+-msgid "Welcome to Red Hat Enterprise Linux"
+-msgstr "Bienvenido a Red Hat Enterprise Linux"
++msgid "Welcome to CentOS Linux"
++msgstr "Bienvenido a CentOS Linux"
+ 
+ #: data/liveinst/liveinst-setup.desktop:4
+ msgid "Liveinst Setup"
+ msgstr "Ajustes para instalar desde LiveCD"
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:91
+-msgid "Try RHEL"
+-msgstr "Probar RHEL"
++msgid "Try CentOS"
++msgstr "Probar CentOS"
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:107
+ msgid ""
+-"You are currently running Red Hat Enterprise Linux from live media.\n"
+-"You can install Red Hat Enterprise Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
++"You are currently running CentOS Linux from live media.\n"
++"You can install CentOS Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
+ msgstr ""
+-"Actualmente está ejecutando Red Hat Enterprise Linux desde un medio vivo.\n"
+-"Puede instalar Red Hat Enterprise Linux ahora, o elegir «Instalar en el disco duro» en el resumen de actividades en cualquier momento."
++"Actualmente está ejecutando CentOS Linux desde un medio vivo.\n"
++"Puede instalar CentOS Linux ahora, o elegir «Instalar en el disco duro» en el resumen de actividades en cualquier momento."
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:125
+ msgid ""
+diff -uNr a/po/et.po b/po/et.po
+--- a/po/et.po	2019-03-14 06:21:36.000000000 -0500
++++ b/po/et.po	2019-07-02 15:18:07.214313746 -0500
+@@ -5964,7 +5964,7 @@
+ msgstr ""
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:98
+-msgid "Red Hat Service Level Agreement"
++msgid "Support"
+ msgstr ""
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:118
+@@ -6514,7 +6514,7 @@
+ 
+ #: data/liveinst/gnome/rhel-welcome.desktop:3
+ #: data/liveinst/gnome/rhel-welcome.js:62
+-msgid "Welcome to Red Hat Enterprise Linux"
++msgid "Welcome to CentOS Linux"
+ msgstr ""
+ 
+ #: data/liveinst/liveinst-setup.desktop:4
+@@ -6522,13 +6522,13 @@
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:91
+-msgid "Try RHEL"
++msgid "Try CentOS"
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:107
+ msgid ""
+-"You are currently running Red Hat Enterprise Linux from live media.\n"
+-"You can install Red Hat Enterprise Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
++"You are currently running CentOS Linux from live media.\n"
++"You can install CentOS Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:125
+diff -uNr a/po/eu.po b/po/eu.po
+--- a/po/eu.po	2019-03-14 06:21:34.000000000 -0500
++++ b/po/eu.po	2019-07-02 15:18:07.224313697 -0500
+@@ -5960,7 +5960,7 @@
+ msgstr ""
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:98
+-msgid "Red Hat Service Level Agreement"
++msgid "Support"
+ msgstr ""
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:118
+@@ -6510,7 +6510,7 @@
+ 
+ #: data/liveinst/gnome/rhel-welcome.desktop:3
+ #: data/liveinst/gnome/rhel-welcome.js:62
+-msgid "Welcome to Red Hat Enterprise Linux"
++msgid "Welcome to CentOS Linux"
+ msgstr ""
+ 
+ #: data/liveinst/liveinst-setup.desktop:4
+@@ -6518,13 +6518,13 @@
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:91
+-msgid "Try RHEL"
++msgid "Try CentOS"
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:107
+ msgid ""
+-"You are currently running Red Hat Enterprise Linux from live media.\n"
+-"You can install Red Hat Enterprise Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
++"You are currently running CentOS Linux from live media.\n"
++"You can install CentOS Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:125
+diff -uNr a/po/fa.po b/po/fa.po
+--- a/po/fa.po	2019-03-14 06:22:01.000000000 -0500
++++ b/po/fa.po	2019-07-02 15:18:07.233313653 -0500
+@@ -5987,7 +5987,7 @@
+ msgstr ""
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:98
+-msgid "Red Hat Service Level Agreement"
++msgid "Support"
+ msgstr ""
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:118
+@@ -6537,7 +6537,7 @@
+ 
+ #: data/liveinst/gnome/rhel-welcome.desktop:3
+ #: data/liveinst/gnome/rhel-welcome.js:62
+-msgid "Welcome to Red Hat Enterprise Linux"
++msgid "Welcome to CentOS Linux"
+ msgstr ""
+ 
+ #: data/liveinst/liveinst-setup.desktop:4
+@@ -6545,13 +6545,13 @@
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:91
+-msgid "Try RHEL"
++msgid "Try CentOS"
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:107
+ msgid ""
+-"You are currently running Red Hat Enterprise Linux from live media.\n"
+-"You can install Red Hat Enterprise Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
++"You are currently running CentOS Linux from live media.\n"
++"You can install CentOS Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:125
+diff -uNr a/po/fil.po b/po/fil.po
+--- a/po/fil.po	2019-03-14 06:21:09.000000000 -0500
++++ b/po/fil.po	2019-07-02 15:18:07.243313604 -0500
+@@ -5990,7 +5990,7 @@
+ msgstr ""
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:98
+-msgid "Red Hat Service Level Agreement"
++msgid "Support"
+ msgstr ""
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:118
+@@ -6540,7 +6540,7 @@
+ 
+ #: data/liveinst/gnome/rhel-welcome.desktop:3
+ #: data/liveinst/gnome/rhel-welcome.js:62
+-msgid "Welcome to Red Hat Enterprise Linux"
++msgid "Welcome to CentOS Linux"
+ msgstr ""
+ 
+ #: data/liveinst/liveinst-setup.desktop:4
+@@ -6548,13 +6548,13 @@
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:91
+-msgid "Try RHEL"
++msgid "Try CentOS"
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:107
+ msgid ""
+-"You are currently running Red Hat Enterprise Linux from live media.\n"
+-"You can install Red Hat Enterprise Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
++"You are currently running CentOS Linux from live media.\n"
++"You can install CentOS Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:125
+diff -uNr a/po/fi.po b/po/fi.po
+--- a/po/fi.po	2019-03-14 06:22:06.000000000 -0500
++++ b/po/fi.po	2019-07-02 15:18:07.252313559 -0500
+@@ -6203,7 +6203,7 @@
+ msgstr ""
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:98
+-msgid "Red Hat Service Level Agreement"
++msgid "Support"
+ msgstr ""
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:118
+@@ -6759,7 +6759,7 @@
+ 
+ #: data/liveinst/gnome/rhel-welcome.desktop:3
+ #: data/liveinst/gnome/rhel-welcome.js:62
+-msgid "Welcome to Red Hat Enterprise Linux"
++msgid "Welcome to CentOS Linux"
+ msgstr ""
+ 
+ #: data/liveinst/liveinst-setup.desktop:4
+@@ -6767,13 +6767,13 @@
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:91
+-msgid "Try RHEL"
++msgid "Try CentOS"
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:107
+ msgid ""
+-"You are currently running Red Hat Enterprise Linux from live media.\n"
+-"You can install Red Hat Enterprise Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
++"You are currently running CentOS Linux from live media.\n"
++"You can install CentOS Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:125
+diff -uNr a/po/fr.po b/po/fr.po
+--- a/po/fr.po	2019-03-14 06:21:54.000000000 -0500
++++ b/po/fr.po	2019-07-02 15:18:07.263313505 -0500
+@@ -6646,7 +6646,7 @@
+ msgstr "OBJET DU SYSTÈME"
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:98
+-msgid "Red Hat Service Level Agreement"
++msgid "Support"
+ msgstr "Accord de niveau de service Red Hat"
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:118
+@@ -7247,24 +7247,24 @@
+ 
+ #: data/liveinst/gnome/rhel-welcome.desktop:3
+ #: data/liveinst/gnome/rhel-welcome.js:62
+-msgid "Welcome to Red Hat Enterprise Linux"
+-msgstr "Bienvenue sur Red Hat Enterprise Linux"
++msgid "Welcome to CentOS Linux"
++msgstr "Bienvenue sur CentOS Linux"
+ 
+ #: data/liveinst/liveinst-setup.desktop:4
+ msgid "Liveinst Setup"
+ msgstr "Configuration de l'installation live"
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:91
+-msgid "Try RHEL"
+-msgstr "Essayez RHEL"
++msgid "Try CentOS"
++msgstr "Essayez CentOS"
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:107
+ msgid ""
+-"You are currently running Red Hat Enterprise Linux from live media.\n"
+-"You can install Red Hat Enterprise Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
++"You are currently running CentOS Linux from live media.\n"
++"You can install CentOS Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
+ msgstr ""
+-"Vous êtes en train d’utiliser Red Hat Enterprise Linux depuis un média live.\n"
+-"Vous pouvez installer Red Hat Enterprise Linux maintenant, ou choisir « Installer sur le disque dur » dans la vue d’ensemble des activités plus tard."
++"Vous êtes en train d’utiliser CentOS Linux depuis un média live.\n"
++"Vous pouvez installer CentOS Linux maintenant, ou choisir « Installer sur le disque dur » dans la vue d’ensemble des activités plus tard."
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:125
+ msgid ""
+diff -uNr a/po/fur.po b/po/fur.po
+--- a/po/fur.po	2019-03-14 06:21:02.000000000 -0500
++++ b/po/fur.po	2019-07-02 15:18:07.273313456 -0500
+@@ -6389,7 +6389,7 @@
+ msgstr ""
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:98
+-msgid "Red Hat Service Level Agreement"
++msgid "Support"
+ msgstr ""
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:118
+@@ -6974,7 +6974,7 @@
+ 
+ #: data/liveinst/gnome/rhel-welcome.desktop:3
+ #: data/liveinst/gnome/rhel-welcome.js:62
+-msgid "Welcome to Red Hat Enterprise Linux"
++msgid "Welcome to CentOS Linux"
+ msgstr ""
+ 
+ #: data/liveinst/liveinst-setup.desktop:4
+@@ -6982,13 +6982,13 @@
+ msgstr "Liveinst Setup"
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:91
+-msgid "Try RHEL"
++msgid "Try CentOS"
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:107
+ msgid ""
+-"You are currently running Red Hat Enterprise Linux from live media.\n"
+-"You can install Red Hat Enterprise Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
++"You are currently running CentOS Linux from live media.\n"
++"You can install CentOS Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:125
+diff -uNr a/po/ga.po b/po/ga.po
+--- a/po/ga.po	2019-03-14 06:20:20.000000000 -0500
++++ b/po/ga.po	2019-07-02 15:18:07.283313407 -0500
+@@ -5972,7 +5972,7 @@
+ msgstr ""
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:98
+-msgid "Red Hat Service Level Agreement"
++msgid "Support"
+ msgstr ""
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:118
+@@ -6522,7 +6522,7 @@
+ 
+ #: data/liveinst/gnome/rhel-welcome.desktop:3
+ #: data/liveinst/gnome/rhel-welcome.js:62
+-msgid "Welcome to Red Hat Enterprise Linux"
++msgid "Welcome to CentOS Linux"
+ msgstr ""
+ 
+ #: data/liveinst/liveinst-setup.desktop:4
+@@ -6530,13 +6530,13 @@
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:91
+-msgid "Try RHEL"
++msgid "Try CentOS"
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:107
+ msgid ""
+-"You are currently running Red Hat Enterprise Linux from live media.\n"
+-"You can install Red Hat Enterprise Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
++"You are currently running CentOS Linux from live media.\n"
++"You can install CentOS Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:125
+diff -uNr a/po/gl.po b/po/gl.po
+--- a/po/gl.po	2019-03-14 06:20:23.000000000 -0500
++++ b/po/gl.po	2019-07-02 15:18:07.292313362 -0500
+@@ -6062,7 +6062,7 @@
+ msgstr ""
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:98
+-msgid "Red Hat Service Level Agreement"
++msgid "Support"
+ msgstr ""
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:118
+@@ -6612,7 +6612,7 @@
+ 
+ #: data/liveinst/gnome/rhel-welcome.desktop:3
+ #: data/liveinst/gnome/rhel-welcome.js:62
+-msgid "Welcome to Red Hat Enterprise Linux"
++msgid "Welcome to CentOS Linux"
+ msgstr ""
+ 
+ #: data/liveinst/liveinst-setup.desktop:4
+@@ -6620,13 +6620,13 @@
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:91
+-msgid "Try RHEL"
++msgid "Try CentOS"
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:107
+ msgid ""
+-"You are currently running Red Hat Enterprise Linux from live media.\n"
+-"You can install Red Hat Enterprise Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
++"You are currently running CentOS Linux from live media.\n"
++"You can install CentOS Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:125
+diff -uNr a/po/gu.po b/po/gu.po
+--- a/po/gu.po	2019-03-14 06:20:11.000000000 -0500
++++ b/po/gu.po	2019-07-02 15:18:07.302313313 -0500
+@@ -6106,7 +6106,7 @@
+ msgstr ""
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:98
+-msgid "Red Hat Service Level Agreement"
++msgid "Support"
+ msgstr ""
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:118
+@@ -6680,7 +6680,7 @@
+ 
+ #: data/liveinst/gnome/rhel-welcome.desktop:3
+ #: data/liveinst/gnome/rhel-welcome.js:62
+-msgid "Welcome to Red Hat Enterprise Linux"
++msgid "Welcome to CentOS Linux"
+ msgstr ""
+ 
+ #: data/liveinst/liveinst-setup.desktop:4
+@@ -6688,13 +6688,13 @@
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:91
+-msgid "Try RHEL"
++msgid "Try CentOS"
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:107
+ msgid ""
+-"You are currently running Red Hat Enterprise Linux from live media.\n"
+-"You can install Red Hat Enterprise Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
++"You are currently running CentOS Linux from live media.\n"
++"You can install CentOS Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:125
+diff -uNr a/po/he.po b/po/he.po
+--- a/po/he.po	2019-03-14 06:21:00.000000000 -0500
++++ b/po/he.po	2019-07-02 15:18:07.311313269 -0500
+@@ -6286,7 +6286,7 @@
+ msgstr ""
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:98
+-msgid "Red Hat Service Level Agreement"
++msgid "Support"
+ msgstr ""
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:118
+@@ -6862,7 +6862,7 @@
+ 
+ #: data/liveinst/gnome/rhel-welcome.desktop:3
+ #: data/liveinst/gnome/rhel-welcome.js:62
+-msgid "Welcome to Red Hat Enterprise Linux"
++msgid "Welcome to CentOS Linux"
+ msgstr ""
+ 
+ #: data/liveinst/liveinst-setup.desktop:4
+@@ -6870,13 +6870,13 @@
+ msgstr "הכנת Liveinst"
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:91
+-msgid "Try RHEL"
++msgid "Try CentOS"
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:107
+ msgid ""
+-"You are currently running Red Hat Enterprise Linux from live media.\n"
+-"You can install Red Hat Enterprise Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
++"You are currently running CentOS Linux from live media.\n"
++"You can install CentOS Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:125
+diff -uNr a/po/hi.po b/po/hi.po
+--- a/po/hi.po	2019-03-14 06:20:56.000000000 -0500
++++ b/po/hi.po	2019-07-02 15:18:07.321313220 -0500
+@@ -6046,7 +6046,7 @@
+ msgstr ""
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:98
+-msgid "Red Hat Service Level Agreement"
++msgid "Support"
+ msgstr ""
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:118
+@@ -6617,7 +6617,7 @@
+ 
+ #: data/liveinst/gnome/rhel-welcome.desktop:3
+ #: data/liveinst/gnome/rhel-welcome.js:62
+-msgid "Welcome to Red Hat Enterprise Linux"
++msgid "Welcome to CentOS Linux"
+ msgstr ""
+ 
+ #: data/liveinst/liveinst-setup.desktop:4
+@@ -6625,13 +6625,13 @@
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:91
+-msgid "Try RHEL"
++msgid "Try CentOS"
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:107
+ msgid ""
+-"You are currently running Red Hat Enterprise Linux from live media.\n"
+-"You can install Red Hat Enterprise Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
++"You are currently running CentOS Linux from live media.\n"
++"You can install CentOS Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:125
+diff -uNr a/po/hr.po b/po/hr.po
+--- a/po/hr.po	2019-03-14 06:20:48.000000000 -0500
++++ b/po/hr.po	2019-07-02 15:18:07.331313170 -0500
+@@ -6323,7 +6323,7 @@
+ msgstr ""
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:98
+-msgid "Red Hat Service Level Agreement"
++msgid "Support"
+ msgstr ""
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:118
+@@ -6905,7 +6905,7 @@
+ 
+ #: data/liveinst/gnome/rhel-welcome.desktop:3
+ #: data/liveinst/gnome/rhel-welcome.js:62
+-msgid "Welcome to Red Hat Enterprise Linux"
++msgid "Welcome to CentOS Linux"
+ msgstr ""
+ 
+ #: data/liveinst/liveinst-setup.desktop:4
+@@ -6913,13 +6913,13 @@
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:91
+-msgid "Try RHEL"
++msgid "Try CentOS"
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:107
+ msgid ""
+-"You are currently running Red Hat Enterprise Linux from live media.\n"
+-"You can install Red Hat Enterprise Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
++"You are currently running CentOS Linux from live media.\n"
++"You can install CentOS Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:125
+diff -uNr a/po/hu.po b/po/hu.po
+--- a/po/hu.po	2019-03-14 06:20:55.000000000 -0500
++++ b/po/hu.po	2019-07-02 15:18:07.341313121 -0500
+@@ -6507,7 +6507,7 @@
+ msgstr ""
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:98
+-msgid "Red Hat Service Level Agreement"
++msgid "Support"
+ msgstr ""
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:118
+@@ -7095,7 +7095,7 @@
+ 
+ #: data/liveinst/gnome/rhel-welcome.desktop:3
+ #: data/liveinst/gnome/rhel-welcome.js:62
+-msgid "Welcome to Red Hat Enterprise Linux"
++msgid "Welcome to CentOS Linux"
+ msgstr ""
+ 
+ #: data/liveinst/liveinst-setup.desktop:4
+@@ -7103,13 +7103,13 @@
+ msgstr "Liveinst telepítő"
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:91
+-msgid "Try RHEL"
++msgid "Try CentOS"
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:107
+ msgid ""
+-"You are currently running Red Hat Enterprise Linux from live media.\n"
+-"You can install Red Hat Enterprise Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
++"You are currently running CentOS Linux from live media.\n"
++"You can install CentOS Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:125
+diff -uNr a/po/ia.po b/po/ia.po
+--- a/po/ia.po	2019-03-14 06:20:42.000000000 -0500
++++ b/po/ia.po	2019-07-02 15:18:07.351313072 -0500
+@@ -6095,7 +6095,7 @@
+ msgstr ""
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:98
+-msgid "Red Hat Service Level Agreement"
++msgid "Support"
+ msgstr ""
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:118
+@@ -6675,7 +6675,7 @@
+ 
+ #: data/liveinst/gnome/rhel-welcome.desktop:3
+ #: data/liveinst/gnome/rhel-welcome.js:62
+-msgid "Welcome to Red Hat Enterprise Linux"
++msgid "Welcome to CentOS Linux"
+ msgstr ""
+ 
+ #: data/liveinst/liveinst-setup.desktop:4
+@@ -6683,13 +6683,13 @@
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:91
+-msgid "Try RHEL"
++msgid "Try CentOS"
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:107
+ msgid ""
+-"You are currently running Red Hat Enterprise Linux from live media.\n"
+-"You can install Red Hat Enterprise Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
++"You are currently running CentOS Linux from live media.\n"
++"You can install CentOS Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:125
+diff -uNr a/po/id.po b/po/id.po
+--- a/po/id.po	2019-03-14 06:21:38.000000000 -0500
++++ b/po/id.po	2019-07-02 15:18:07.362313018 -0500
+@@ -6401,7 +6401,7 @@
+ msgstr ""
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:98
+-msgid "Red Hat Service Level Agreement"
++msgid "Support"
+ msgstr ""
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:118
+@@ -6994,7 +6994,7 @@
+ 
+ #: data/liveinst/gnome/rhel-welcome.desktop:3
+ #: data/liveinst/gnome/rhel-welcome.js:62
+-msgid "Welcome to Red Hat Enterprise Linux"
++msgid "Welcome to CentOS Linux"
+ msgstr ""
+ 
+ #: data/liveinst/liveinst-setup.desktop:4
+@@ -7002,13 +7002,13 @@
+ msgstr "Penyiapan Liveinst"
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:91
+-msgid "Try RHEL"
++msgid "Try CentOS"
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:107
+ msgid ""
+-"You are currently running Red Hat Enterprise Linux from live media.\n"
+-"You can install Red Hat Enterprise Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
++"You are currently running CentOS Linux from live media.\n"
++"You can install CentOS Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:125
+diff -uNr a/po/ilo.po b/po/ilo.po
+--- a/po/ilo.po	2019-03-14 06:21:15.000000000 -0500
++++ b/po/ilo.po	2019-07-02 15:18:07.371312973 -0500
+@@ -5945,7 +5945,7 @@
+ msgstr ""
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:98
+-msgid "Red Hat Service Level Agreement"
++msgid "Support"
+ msgstr ""
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:118
+@@ -6495,7 +6495,7 @@
+ 
+ #: data/liveinst/gnome/rhel-welcome.desktop:3
+ #: data/liveinst/gnome/rhel-welcome.js:62
+-msgid "Welcome to Red Hat Enterprise Linux"
++msgid "Welcome to CentOS Linux"
+ msgstr ""
+ 
+ #: data/liveinst/liveinst-setup.desktop:4
+@@ -6503,13 +6503,13 @@
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:91
+-msgid "Try RHEL"
++msgid "Try CentOS"
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:107
+ msgid ""
+-"You are currently running Red Hat Enterprise Linux from live media.\n"
+-"You can install Red Hat Enterprise Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
++"You are currently running CentOS Linux from live media.\n"
++"You can install CentOS Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:125
+diff -uNr a/po/is.po b/po/is.po
+--- a/po/is.po	2019-03-14 06:21:22.000000000 -0500
++++ b/po/is.po	2019-07-02 15:18:07.380312929 -0500
+@@ -5945,7 +5945,7 @@
+ msgstr ""
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:98
+-msgid "Red Hat Service Level Agreement"
++msgid "Support"
+ msgstr ""
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:118
+@@ -6495,7 +6495,7 @@
+ 
+ #: data/liveinst/gnome/rhel-welcome.desktop:3
+ #: data/liveinst/gnome/rhel-welcome.js:62
+-msgid "Welcome to Red Hat Enterprise Linux"
++msgid "Welcome to CentOS Linux"
+ msgstr ""
+ 
+ #: data/liveinst/liveinst-setup.desktop:4
+@@ -6503,13 +6503,13 @@
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:91
+-msgid "Try RHEL"
++msgid "Try CentOS"
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:107
+ msgid ""
+-"You are currently running Red Hat Enterprise Linux from live media.\n"
+-"You can install Red Hat Enterprise Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
++"You are currently running CentOS Linux from live media.\n"
++"You can install CentOS Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:125
+diff -uNr a/po/it.po b/po/it.po
+--- a/po/it.po	2019-03-14 06:21:25.000000000 -0500
++++ b/po/it.po	2019-07-02 15:18:07.391312875 -0500
+@@ -6549,8 +6549,8 @@
+ msgstr "SCOPO DEL SISTEMA"
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:98
+-msgid "Red Hat Service Level Agreement"
+-msgstr "Red Hat Service Level Agreement"
++msgid "Support"
++msgstr "Support"
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:118
+ msgid "Usage"
+@@ -7146,23 +7146,23 @@
+ 
+ #: data/liveinst/gnome/rhel-welcome.desktop:3
+ #: data/liveinst/gnome/rhel-welcome.js:62
+-msgid "Welcome to Red Hat Enterprise Linux"
+-msgstr "Benvenuti su Red Hat Enterprise Linux"
++msgid "Welcome to CentOS Linux"
++msgstr "Benvenuti su CentOS Linux"
+ 
+ #: data/liveinst/liveinst-setup.desktop:4
+ msgid "Liveinst Setup"
+ msgstr "Installazione di LiveInst"
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:91
+-msgid "Try RHEL"
+-msgstr "Prova RHEL"
++msgid "Try CentOS"
++msgstr "Prova CentOS"
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:107
+ msgid ""
+-"You are currently running Red Hat Enterprise Linux from live media.\n"
+-"You can install Red Hat Enterprise Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
++"You are currently running CentOS Linux from live media.\n"
++"You can install CentOS Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
+ msgstr ""
+-"È possibile installare Red Hat Enterprise Linux ora, oppure scegliere "
++"È possibile installare CentOS Linux ora, oppure scegliere "
+ "\"Installa su disco rigido\" nella panoramica delle attività in qualsiasi "
+ "momento successivo."
+ 
+diff -uNr a/po/ja.po b/po/ja.po
+--- a/po/ja.po	2019-03-14 06:20:32.000000000 -0500
++++ b/po/ja.po	2019-07-02 15:18:07.401312826 -0500
+@@ -6264,7 +6264,7 @@
+ msgstr "システムの目的"
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:98
+-msgid "Red Hat Service Level Agreement"
++msgid "Support"
+ msgstr "Red Hat サービスレベルアグリーメント"
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:118
+@@ -6824,24 +6824,24 @@
+ 
+ #: data/liveinst/gnome/rhel-welcome.desktop:3
+ #: data/liveinst/gnome/rhel-welcome.js:62
+-msgid "Welcome to Red Hat Enterprise Linux"
+-msgstr "Red Hat Enterprise Linux へようこそ"
++msgid "Welcome to CentOS Linux"
++msgstr "CentOS Linux へようこそ"
+ 
+ #: data/liveinst/liveinst-setup.desktop:4
+ msgid "Liveinst Setup"
+ msgstr "Liveinst のセットアップ"
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:91
+-msgid "Try RHEL"
+-msgstr "RHEL を使ってみる"
++msgid "Try CentOS"
++msgstr "CentOS を使ってみる"
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:107
+ msgid ""
+-"You are currently running Red Hat Enterprise Linux from live media.\n"
+-"You can install Red Hat Enterprise Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
++"You are currently running CentOS Linux from live media.\n"
++"You can install CentOS Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
+ msgstr ""
+-"現在、ライブメディアから Red Hat Enterprise Linux を実行しています。\n"
+-"今すぐ Red Hat Enterprise Linux をインストールするか、後で「アクティビティーオーバービュー」内から「ハードドライブへインストール」を選択することもできます。"
++"現在、ライブメディアから CentOS Linux を実行しています。\n"
++"今すぐ CentOS Linux をインストールするか、後で「アクティビティーオーバービュー」内から「ハードドライブへインストール」を選択することもできます。"
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:125
+ msgid ""
+diff -uNr a/po/ka.po b/po/ka.po
+--- a/po/ka.po	2019-03-14 06:22:10.000000000 -0500
++++ b/po/ka.po	2019-07-02 15:18:07.411312776 -0500
+@@ -5948,7 +5948,7 @@
+ msgstr ""
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:98
+-msgid "Red Hat Service Level Agreement"
++msgid "Support"
+ msgstr ""
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:118
+@@ -6498,7 +6498,7 @@
+ 
+ #: data/liveinst/gnome/rhel-welcome.desktop:3
+ #: data/liveinst/gnome/rhel-welcome.js:62
+-msgid "Welcome to Red Hat Enterprise Linux"
++msgid "Welcome to CentOS Linux"
+ msgstr ""
+ 
+ #: data/liveinst/liveinst-setup.desktop:4
+@@ -6506,13 +6506,13 @@
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:91
+-msgid "Try RHEL"
++msgid "Try CentOS"
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:107
+ msgid ""
+-"You are currently running Red Hat Enterprise Linux from live media.\n"
+-"You can install Red Hat Enterprise Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
++"You are currently running CentOS Linux from live media.\n"
++"You can install CentOS Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:125
+diff -uNr a/po/kk.po b/po/kk.po
+--- a/po/kk.po	2019-03-14 06:22:12.000000000 -0500
++++ b/po/kk.po	2019-07-02 15:18:07.421312727 -0500
+@@ -6362,7 +6362,7 @@
+ msgstr ""
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:98
+-msgid "Red Hat Service Level Agreement"
++msgid "Support"
+ msgstr ""
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:118
+@@ -6945,7 +6945,7 @@
+ 
+ #: data/liveinst/gnome/rhel-welcome.desktop:3
+ #: data/liveinst/gnome/rhel-welcome.js:62
+-msgid "Welcome to Red Hat Enterprise Linux"
++msgid "Welcome to CentOS Linux"
+ msgstr ""
+ 
+ #: data/liveinst/liveinst-setup.desktop:4
+@@ -6953,13 +6953,13 @@
+ msgstr "Liveinst орнатуы"
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:91
+-msgid "Try RHEL"
++msgid "Try CentOS"
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:107
+ msgid ""
+-"You are currently running Red Hat Enterprise Linux from live media.\n"
+-"You can install Red Hat Enterprise Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
++"You are currently running CentOS Linux from live media.\n"
++"You can install CentOS Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:125
+diff -uNr a/po/km.po b/po/km.po
+--- a/po/km.po	2019-03-14 06:22:21.000000000 -0500
++++ b/po/km.po	2019-07-02 15:18:07.431312678 -0500
+@@ -6103,7 +6103,7 @@
+ msgstr ""
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:98
+-msgid "Red Hat Service Level Agreement"
++msgid "Support"
+ msgstr ""
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:118
+@@ -6653,7 +6653,7 @@
+ 
+ #: data/liveinst/gnome/rhel-welcome.desktop:3
+ #: data/liveinst/gnome/rhel-welcome.js:62
+-msgid "Welcome to Red Hat Enterprise Linux"
++msgid "Welcome to CentOS Linux"
+ msgstr ""
+ 
+ #: data/liveinst/liveinst-setup.desktop:4
+@@ -6661,13 +6661,13 @@
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:91
+-msgid "Try RHEL"
++msgid "Try CentOS"
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:107
+ msgid ""
+-"You are currently running Red Hat Enterprise Linux from live media.\n"
+-"You can install Red Hat Enterprise Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
++"You are currently running CentOS Linux from live media.\n"
++"You can install CentOS Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:125
+diff -uNr a/po/kn.po b/po/kn.po
+--- a/po/kn.po	2019-03-14 06:21:27.000000000 -0500
++++ b/po/kn.po	2019-07-02 15:18:07.441312629 -0500
+@@ -6204,7 +6204,7 @@
+ msgstr ""
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:98
+-msgid "Red Hat Service Level Agreement"
++msgid "Support"
+ msgstr ""
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:118
+@@ -6788,7 +6788,7 @@
+ 
+ #: data/liveinst/gnome/rhel-welcome.desktop:3
+ #: data/liveinst/gnome/rhel-welcome.js:62
+-msgid "Welcome to Red Hat Enterprise Linux"
++msgid "Welcome to CentOS Linux"
+ msgstr ""
+ 
+ #: data/liveinst/liveinst-setup.desktop:4
+@@ -6796,13 +6796,13 @@
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:91
+-msgid "Try RHEL"
++msgid "Try CentOS"
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:107
+ msgid ""
+-"You are currently running Red Hat Enterprise Linux from live media.\n"
+-"You can install Red Hat Enterprise Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
++"You are currently running CentOS Linux from live media.\n"
++"You can install CentOS Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:125
+diff -uNr a/po/ko.po b/po/ko.po
+--- a/po/ko.po	2019-03-14 06:22:18.000000000 -0500
++++ b/po/ko.po	2019-07-02 15:18:07.451312580 -0500
+@@ -6190,7 +6190,7 @@
+ msgstr "시스템 목적"
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:98
+-msgid "Red Hat Service Level Agreement"
++msgid "Support"
+ msgstr "Red Hat 서비스 수준 계약"
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:118
+@@ -6754,24 +6754,24 @@
+ 
+ #: data/liveinst/gnome/rhel-welcome.desktop:3
+ #: data/liveinst/gnome/rhel-welcome.js:62
+-msgid "Welcome to Red Hat Enterprise Linux"
+-msgstr "Red Hat Enterprise Linux에 오신 것을 환영합니다"
++msgid "Welcome to CentOS Linux"
++msgstr "CentOS Linux에 오신 것을 환영합니다"
+ 
+ #: data/liveinst/liveinst-setup.desktop:4
+ msgid "Liveinst Setup"
+ msgstr "Liveinst 설정"
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:91
+-msgid "Try RHEL"
+-msgstr "RHEL 사용해보기 "
++msgid "Try CentOS"
++msgstr "CentOS 사용해보기 "
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:107
+ msgid ""
+-"You are currently running Red Hat Enterprise Linux from live media.\n"
+-"You can install Red Hat Enterprise Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
++"You are currently running CentOS Linux from live media.\n"
++"You can install CentOS Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
+ msgstr ""
+-"현재 라이브 미디어에서 Red Hat Enterprise Linux를 실행하고 있습니다. \n"
+-"지금 Red Hat Enterprise Linux를 설치하거나 나중에 '작업 개요 (Activities Overview)'에서 \"하드 드라이브에 설치\"를 통해 설치할 수 있습니다."
++"현재 라이브 미디어에서 CentOS Linux를 실행하고 있습니다. \n"
++"지금 CentOS Linux를 설치하거나 나중에 '작업 개요 (Activities Overview)'에서 \"하드 드라이브에 설치\"를 통해 설치할 수 있습니다."
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:125
+ msgid ""
+diff -uNr a/po/lt.po b/po/lt.po
+--- a/po/lt.po	2019-03-14 06:20:35.000000000 -0500
++++ b/po/lt.po	2019-07-02 15:18:07.461312530 -0500
+@@ -6415,7 +6415,7 @@
+ msgstr ""
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:98
+-msgid "Red Hat Service Level Agreement"
++msgid "Support"
+ msgstr ""
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:118
+@@ -7000,7 +7000,7 @@
+ 
+ #: data/liveinst/gnome/rhel-welcome.desktop:3
+ #: data/liveinst/gnome/rhel-welcome.js:62
+-msgid "Welcome to Red Hat Enterprise Linux"
++msgid "Welcome to CentOS Linux"
+ msgstr ""
+ 
+ #: data/liveinst/liveinst-setup.desktop:4
+@@ -7008,13 +7008,13 @@
+ msgstr "Internetinio diegimo nustatymas"
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:91
+-msgid "Try RHEL"
++msgid "Try CentOS"
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:107
+ msgid ""
+-"You are currently running Red Hat Enterprise Linux from live media.\n"
+-"You can install Red Hat Enterprise Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
++"You are currently running CentOS Linux from live media.\n"
++"You can install CentOS Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:125
+diff -uNr a/po/lv.po b/po/lv.po
+--- a/po/lv.po	2019-03-14 06:20:33.000000000 -0500
++++ b/po/lv.po	2019-07-02 15:18:07.471312481 -0500
+@@ -5970,7 +5970,7 @@
+ msgstr ""
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:98
+-msgid "Red Hat Service Level Agreement"
++msgid "Support"
+ msgstr ""
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:118
+@@ -6520,7 +6520,7 @@
+ 
+ #: data/liveinst/gnome/rhel-welcome.desktop:3
+ #: data/liveinst/gnome/rhel-welcome.js:62
+-msgid "Welcome to Red Hat Enterprise Linux"
++msgid "Welcome to CentOS Linux"
+ msgstr ""
+ 
+ #: data/liveinst/liveinst-setup.desktop:4
+@@ -6528,13 +6528,13 @@
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:91
+-msgid "Try RHEL"
++msgid "Try CentOS"
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:107
+ msgid ""
+-"You are currently running Red Hat Enterprise Linux from live media.\n"
+-"You can install Red Hat Enterprise Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
++"You are currently running CentOS Linux from live media.\n"
++"You can install CentOS Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:125
+diff -uNr a/po/mai.po b/po/mai.po
+--- a/po/mai.po	2019-03-14 06:22:04.000000000 -0500
++++ b/po/mai.po	2019-07-02 15:18:07.480312437 -0500
+@@ -5959,7 +5959,7 @@
+ msgstr ""
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:98
+-msgid "Red Hat Service Level Agreement"
++msgid "Support"
+ msgstr ""
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:118
+@@ -6509,7 +6509,7 @@
+ 
+ #: data/liveinst/gnome/rhel-welcome.desktop:3
+ #: data/liveinst/gnome/rhel-welcome.js:62
+-msgid "Welcome to Red Hat Enterprise Linux"
++msgid "Welcome to CentOS Linux"
+ msgstr ""
+ 
+ #: data/liveinst/liveinst-setup.desktop:4
+@@ -6517,13 +6517,13 @@
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:91
+-msgid "Try RHEL"
++msgid "Try CentOS"
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:107
+ msgid ""
+-"You are currently running Red Hat Enterprise Linux from live media.\n"
+-"You can install Red Hat Enterprise Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
++"You are currently running CentOS Linux from live media.\n"
++"You can install CentOS Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:125
+diff -uNr a/po/mk.po b/po/mk.po
+--- a/po/mk.po	2019-03-14 06:21:05.000000000 -0500
++++ b/po/mk.po	2019-07-02 15:18:07.491312383 -0500
+@@ -5948,7 +5948,7 @@
+ msgstr ""
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:98
+-msgid "Red Hat Service Level Agreement"
++msgid "Support"
+ msgstr ""
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:118
+@@ -6498,7 +6498,7 @@
+ 
+ #: data/liveinst/gnome/rhel-welcome.desktop:3
+ #: data/liveinst/gnome/rhel-welcome.js:62
+-msgid "Welcome to Red Hat Enterprise Linux"
++msgid "Welcome to CentOS Linux"
+ msgstr ""
+ 
+ #: data/liveinst/liveinst-setup.desktop:4
+@@ -6506,13 +6506,13 @@
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:91
+-msgid "Try RHEL"
++msgid "Try CentOS"
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:107
+ msgid ""
+-"You are currently running Red Hat Enterprise Linux from live media.\n"
+-"You can install Red Hat Enterprise Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
++"You are currently running CentOS Linux from live media.\n"
++"You can install CentOS Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:125
+diff -uNr a/po/ml.po b/po/ml.po
+--- a/po/ml.po	2019-03-14 06:21:03.000000000 -0500
++++ b/po/ml.po	2019-07-02 15:18:07.500312338 -0500
+@@ -6100,7 +6100,7 @@
+ msgstr ""
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:98
+-msgid "Red Hat Service Level Agreement"
++msgid "Support"
+ msgstr ""
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:118
+@@ -6682,7 +6682,7 @@
+ 
+ #: data/liveinst/gnome/rhel-welcome.desktop:3
+ #: data/liveinst/gnome/rhel-welcome.js:62
+-msgid "Welcome to Red Hat Enterprise Linux"
++msgid "Welcome to CentOS Linux"
+ msgstr ""
+ 
+ #: data/liveinst/liveinst-setup.desktop:4
+@@ -6690,13 +6690,13 @@
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:91
+-msgid "Try RHEL"
++msgid "Try CentOS"
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:107
+ msgid ""
+-"You are currently running Red Hat Enterprise Linux from live media.\n"
+-"You can install Red Hat Enterprise Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
++"You are currently running CentOS Linux from live media.\n"
++"You can install CentOS Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:125
+diff -uNr a/po/mr.po b/po/mr.po
+--- a/po/mr.po	2019-03-14 06:21:12.000000000 -0500
++++ b/po/mr.po	2019-07-02 15:18:07.510312289 -0500
+@@ -6110,7 +6110,7 @@
+ msgstr ""
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:98
+-msgid "Red Hat Service Level Agreement"
++msgid "Support"
+ msgstr ""
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:118
+@@ -6682,7 +6682,7 @@
+ 
+ #: data/liveinst/gnome/rhel-welcome.desktop:3
+ #: data/liveinst/gnome/rhel-welcome.js:62
+-msgid "Welcome to Red Hat Enterprise Linux"
++msgid "Welcome to CentOS Linux"
+ msgstr ""
+ 
+ #: data/liveinst/liveinst-setup.desktop:4
+@@ -6690,13 +6690,13 @@
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:91
+-msgid "Try RHEL"
++msgid "Try CentOS"
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:107
+ msgid ""
+-"You are currently running Red Hat Enterprise Linux from live media.\n"
+-"You can install Red Hat Enterprise Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
++"You are currently running CentOS Linux from live media.\n"
++"You can install CentOS Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:125
+diff -uNr a/po/ms.po b/po/ms.po
+--- a/po/ms.po	2019-03-14 06:21:56.000000000 -0500
++++ b/po/ms.po	2019-07-02 15:18:07.520312240 -0500
+@@ -5943,7 +5943,7 @@
+ msgstr ""
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:98
+-msgid "Red Hat Service Level Agreement"
++msgid "Support"
+ msgstr ""
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:118
+@@ -6493,7 +6493,7 @@
+ 
+ #: data/liveinst/gnome/rhel-welcome.desktop:3
+ #: data/liveinst/gnome/rhel-welcome.js:62
+-msgid "Welcome to Red Hat Enterprise Linux"
++msgid "Welcome to CentOS Linux"
+ msgstr ""
+ 
+ #: data/liveinst/liveinst-setup.desktop:4
+@@ -6501,13 +6501,13 @@
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:91
+-msgid "Try RHEL"
++msgid "Try CentOS"
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:107
+ msgid ""
+-"You are currently running Red Hat Enterprise Linux from live media.\n"
+-"You can install Red Hat Enterprise Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
++"You are currently running CentOS Linux from live media.\n"
++"You can install CentOS Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:125
+diff -uNr a/po/my.po b/po/my.po
+--- a/po/my.po	2019-03-14 06:21:16.000000000 -0500
++++ b/po/my.po	2019-07-02 15:18:07.529312195 -0500
+@@ -5948,7 +5948,7 @@
+ msgstr ""
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:98
+-msgid "Red Hat Service Level Agreement"
++msgid "Support"
+ msgstr ""
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:118
+@@ -6500,7 +6500,7 @@
+ 
+ #: data/liveinst/gnome/rhel-welcome.desktop:3
+ #: data/liveinst/gnome/rhel-welcome.js:62
+-msgid "Welcome to Red Hat Enterprise Linux"
++msgid "Welcome to CentOS Linux"
+ msgstr ""
+ 
+ #: data/liveinst/liveinst-setup.desktop:4
+@@ -6508,13 +6508,13 @@
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:91
+-msgid "Try RHEL"
++msgid "Try CentOS"
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:107
+ msgid ""
+-"You are currently running Red Hat Enterprise Linux from live media.\n"
+-"You can install Red Hat Enterprise Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
++"You are currently running CentOS Linux from live media.\n"
++"You can install CentOS Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:125
+diff -uNr a/po/nb.po b/po/nb.po
+--- a/po/nb.po	2019-03-14 06:21:46.000000000 -0500
++++ b/po/nb.po	2019-07-02 15:18:07.539312146 -0500
+@@ -6123,7 +6123,7 @@
+ msgstr ""
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:98
+-msgid "Red Hat Service Level Agreement"
++msgid "Support"
+ msgstr ""
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:118
+@@ -6683,7 +6683,7 @@
+ 
+ #: data/liveinst/gnome/rhel-welcome.desktop:3
+ #: data/liveinst/gnome/rhel-welcome.js:62
+-msgid "Welcome to Red Hat Enterprise Linux"
++msgid "Welcome to CentOS Linux"
+ msgstr ""
+ 
+ #: data/liveinst/liveinst-setup.desktop:4
+@@ -6691,13 +6691,13 @@
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:91
+-msgid "Try RHEL"
++msgid "Try CentOS"
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:107
+ msgid ""
+-"You are currently running Red Hat Enterprise Linux from live media.\n"
+-"You can install Red Hat Enterprise Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
++"You are currently running CentOS Linux from live media.\n"
++"You can install CentOS Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:125
+diff -uNr a/po/nds.po b/po/nds.po
+--- a/po/nds.po	2019-03-14 06:22:09.000000000 -0500
++++ b/po/nds.po	2019-07-02 15:18:07.549312097 -0500
+@@ -5942,7 +5942,7 @@
+ msgstr ""
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:98
+-msgid "Red Hat Service Level Agreement"
++msgid "Support"
+ msgstr ""
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:118
+@@ -6492,7 +6492,7 @@
+ 
+ #: data/liveinst/gnome/rhel-welcome.desktop:3
+ #: data/liveinst/gnome/rhel-welcome.js:62
+-msgid "Welcome to Red Hat Enterprise Linux"
++msgid "Welcome to CentOS Linux"
+ msgstr ""
+ 
+ #: data/liveinst/liveinst-setup.desktop:4
+@@ -6500,13 +6500,13 @@
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:91
+-msgid "Try RHEL"
++msgid "Try CentOS"
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:107
+ msgid ""
+-"You are currently running Red Hat Enterprise Linux from live media.\n"
+-"You can install Red Hat Enterprise Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
++"You are currently running CentOS Linux from live media.\n"
++"You can install CentOS Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:125
+diff -uNr a/po/ne.po b/po/ne.po
+--- a/po/ne.po	2019-03-14 06:21:47.000000000 -0500
++++ b/po/ne.po	2019-07-02 15:18:07.558312053 -0500
+@@ -5946,7 +5946,7 @@
+ msgstr ""
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:98
+-msgid "Red Hat Service Level Agreement"
++msgid "Support"
+ msgstr ""
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:118
+@@ -6496,7 +6496,7 @@
+ 
+ #: data/liveinst/gnome/rhel-welcome.desktop:3
+ #: data/liveinst/gnome/rhel-welcome.js:62
+-msgid "Welcome to Red Hat Enterprise Linux"
++msgid "Welcome to CentOS Linux"
+ msgstr ""
+ 
+ #: data/liveinst/liveinst-setup.desktop:4
+@@ -6504,13 +6504,13 @@
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:91
+-msgid "Try RHEL"
++msgid "Try CentOS"
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:107
+ msgid ""
+-"You are currently running Red Hat Enterprise Linux from live media.\n"
+-"You can install Red Hat Enterprise Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
++"You are currently running CentOS Linux from live media.\n"
++"You can install CentOS Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:125
+diff -uNr a/po/nl.po b/po/nl.po
+--- a/po/nl.po	2019-03-14 06:21:44.000000000 -0500
++++ b/po/nl.po	2019-07-02 15:18:07.569311999 -0500
+@@ -6504,7 +6504,7 @@
+ msgstr ""
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:98
+-msgid "Red Hat Service Level Agreement"
++msgid "Support"
+ msgstr ""
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:118
+@@ -7101,7 +7101,7 @@
+ 
+ #: data/liveinst/gnome/rhel-welcome.desktop:3
+ #: data/liveinst/gnome/rhel-welcome.js:62
+-msgid "Welcome to Red Hat Enterprise Linux"
++msgid "Welcome to CentOS Linux"
+ msgstr ""
+ 
+ #: data/liveinst/liveinst-setup.desktop:4
+@@ -7109,13 +7109,13 @@
+ msgstr "Liveinst instelling"
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:91
+-msgid "Try RHEL"
++msgid "Try CentOS"
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:107
+ msgid ""
+-"You are currently running Red Hat Enterprise Linux from live media.\n"
+-"You can install Red Hat Enterprise Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
++"You are currently running CentOS Linux from live media.\n"
++"You can install CentOS Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:125
+diff -uNr a/po/nn.po b/po/nn.po
+--- a/po/nn.po	2019-03-14 06:21:45.000000000 -0500
++++ b/po/nn.po	2019-07-02 15:18:07.578311954 -0500
+@@ -5949,7 +5949,7 @@
+ msgstr ""
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:98
+-msgid "Red Hat Service Level Agreement"
++msgid "Support"
+ msgstr ""
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:118
+@@ -6499,7 +6499,7 @@
+ 
+ #: data/liveinst/gnome/rhel-welcome.desktop:3
+ #: data/liveinst/gnome/rhel-welcome.js:62
+-msgid "Welcome to Red Hat Enterprise Linux"
++msgid "Welcome to CentOS Linux"
+ msgstr ""
+ 
+ #: data/liveinst/liveinst-setup.desktop:4
+@@ -6507,13 +6507,13 @@
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:91
+-msgid "Try RHEL"
++msgid "Try CentOS"
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:107
+ msgid ""
+-"You are currently running Red Hat Enterprise Linux from live media.\n"
+-"You can install Red Hat Enterprise Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
++"You are currently running CentOS Linux from live media.\n"
++"You can install CentOS Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:125
+diff -uNr a/po/nso.po b/po/nso.po
+--- a/po/nso.po	2019-03-14 06:20:27.000000000 -0500
++++ b/po/nso.po	2019-07-02 15:18:07.588311905 -0500
+@@ -5946,7 +5946,7 @@
+ msgstr ""
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:98
+-msgid "Red Hat Service Level Agreement"
++msgid "Support"
+ msgstr ""
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:118
+@@ -6496,7 +6496,7 @@
+ 
+ #: data/liveinst/gnome/rhel-welcome.desktop:3
+ #: data/liveinst/gnome/rhel-welcome.js:62
+-msgid "Welcome to Red Hat Enterprise Linux"
++msgid "Welcome to CentOS Linux"
+ msgstr ""
+ 
+ #: data/liveinst/liveinst-setup.desktop:4
+@@ -6504,13 +6504,13 @@
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:91
+-msgid "Try RHEL"
++msgid "Try CentOS"
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:107
+ msgid ""
+-"You are currently running Red Hat Enterprise Linux from live media.\n"
+-"You can install Red Hat Enterprise Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
++"You are currently running CentOS Linux from live media.\n"
++"You can install CentOS Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:125
+diff -uNr a/po/or.po b/po/or.po
+--- a/po/or.po	2019-03-14 06:22:28.000000000 -0500
++++ b/po/or.po	2019-07-02 15:18:07.597311861 -0500
+@@ -6087,7 +6087,7 @@
+ msgstr ""
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:98
+-msgid "Red Hat Service Level Agreement"
++msgid "Support"
+ msgstr ""
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:118
+@@ -6665,7 +6665,7 @@
+ 
+ #: data/liveinst/gnome/rhel-welcome.desktop:3
+ #: data/liveinst/gnome/rhel-welcome.js:62
+-msgid "Welcome to Red Hat Enterprise Linux"
++msgid "Welcome to CentOS Linux"
+ msgstr ""
+ 
+ #: data/liveinst/liveinst-setup.desktop:4
+@@ -6673,13 +6673,13 @@
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:91
+-msgid "Try RHEL"
++msgid "Try CentOS"
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:107
+ msgid ""
+-"You are currently running Red Hat Enterprise Linux from live media.\n"
+-"You can install Red Hat Enterprise Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
++"You are currently running CentOS Linux from live media.\n"
++"You can install CentOS Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:125
+diff -uNr a/po/pa.po b/po/pa.po
+--- a/po/pa.po	2019-03-14 06:20:36.000000000 -0500
++++ b/po/pa.po	2019-07-02 15:18:07.607311812 -0500
+@@ -6102,7 +6102,7 @@
+ msgstr ""
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:98
+-msgid "Red Hat Service Level Agreement"
++msgid "Support"
+ msgstr ""
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:118
+@@ -6675,7 +6675,7 @@
+ 
+ #: data/liveinst/gnome/rhel-welcome.desktop:3
+ #: data/liveinst/gnome/rhel-welcome.js:62
+-msgid "Welcome to Red Hat Enterprise Linux"
++msgid "Welcome to CentOS Linux"
+ msgstr ""
+ 
+ #: data/liveinst/liveinst-setup.desktop:4
+@@ -6683,13 +6683,13 @@
+ msgstr "Liveinst ਸਥਾਪਨ"
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:91
+-msgid "Try RHEL"
++msgid "Try CentOS"
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:107
+ msgid ""
+-"You are currently running Red Hat Enterprise Linux from live media.\n"
+-"You can install Red Hat Enterprise Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
++"You are currently running CentOS Linux from live media.\n"
++"You can install CentOS Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:125
+diff -uNr a/po/pl.po b/po/pl.po
+--- a/po/pl.po	2019-03-14 06:20:44.000000000 -0500
++++ b/po/pl.po	2019-07-02 15:18:07.617311762 -0500
+@@ -6558,7 +6558,7 @@
+ msgstr "ZASTOSOWANIE SYSTEMU"
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:98
+-msgid "Red Hat Service Level Agreement"
++msgid "Support"
+ msgstr "Umowa poziomu usługi firmy Red Hat"
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:118
+@@ -7153,23 +7153,23 @@
+ 
+ #: data/liveinst/gnome/rhel-welcome.desktop:3
+ #: data/liveinst/gnome/rhel-welcome.js:62
+-msgid "Welcome to Red Hat Enterprise Linux"
+-msgstr "Witaj w systemie Red Hat Enterprise Linux"
++msgid "Welcome to CentOS Linux"
++msgstr "Witaj w systemie CentOS Linux"
+ 
+ #: data/liveinst/liveinst-setup.desktop:4
+ msgid "Liveinst Setup"
+ msgstr "Ustawienia instalacji Live"
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:91
+-msgid "Try RHEL"
+-msgstr "Wypróbuj RHEL"
++msgid "Try CentOS"
++msgstr "Wypróbuj CentOS"
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:107
+ msgid ""
+-"You are currently running Red Hat Enterprise Linux from live media.\n"
+-"You can install Red Hat Enterprise Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
++"You are currently running CentOS Linux from live media.\n"
++"You can install CentOS Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
+ msgstr ""
+-"Obecnie system Red Hat Enterprise Linux jest uruchomiony z nośnika Live.\n"
++"Obecnie system CentOS Linux jest uruchomiony z nośnika Live.\n"
+ "Można zainstalować go teraz lub wybrać „Instalacja na dysku twardym” na ekranie podglądu w dowolnym czasie."
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:125
+diff -uNr a/po/pt_BR.po b/po/pt_BR.po
+--- a/po/pt_BR.po	2019-03-14 06:20:58.000000000 -0500
++++ b/po/pt_BR.po	2019-07-02 15:18:07.628311708 -0500
+@@ -6553,7 +6553,7 @@
+ msgstr "OBJETIVO DO SISTEMA"
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:98
+-msgid "Red Hat Service Level Agreement"
++msgid "Support"
+ msgstr "Contrato de Nível de Serviço da Red Hat"
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:118
+@@ -7147,23 +7147,23 @@
+ 
+ #: data/liveinst/gnome/rhel-welcome.desktop:3
+ #: data/liveinst/gnome/rhel-welcome.js:62
+-msgid "Welcome to Red Hat Enterprise Linux"
+-msgstr "Bem-vindo ao Red Hat Enterprise Linux"
++msgid "Welcome to CentOS Linux"
++msgstr "Bem-vindo ao CentOS Linux"
+ 
+ #: data/liveinst/liveinst-setup.desktop:4
+ msgid "Liveinst Setup"
+ msgstr "Configuração Liveinst"
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:91
+-msgid "Try RHEL"
+-msgstr "Experimente RHEL"
++msgid "Try CentOS"
++msgstr "Experimente CentOS"
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:107
+ msgid ""
+-"You are currently running Red Hat Enterprise Linux from live media.\n"
+-"You can install Red Hat Enterprise Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
++"You are currently running CentOS Linux from live media.\n"
++"You can install CentOS Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
+ msgstr ""
+-"Você pode instalar o Red Hat Enterprise Linux agora ou escolher \"Instalar "
++"Você pode instalar o CentOS Linux agora ou escolher \"Instalar "
+ "no Disco Rígido\" na Visão Geral de Atividades a qualquer momento."
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:125
+diff -uNr a/po/pt.po b/po/pt.po
+--- a/po/pt.po	2019-03-14 06:20:25.000000000 -0500
++++ b/po/pt.po	2019-07-02 15:18:07.637311664 -0500
+@@ -6008,7 +6008,7 @@
+ msgstr ""
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:98
+-msgid "Red Hat Service Level Agreement"
++msgid "Support"
+ msgstr ""
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:118
+@@ -6561,7 +6561,7 @@
+ 
+ #: data/liveinst/gnome/rhel-welcome.desktop:3
+ #: data/liveinst/gnome/rhel-welcome.js:62
+-msgid "Welcome to Red Hat Enterprise Linux"
++msgid "Welcome to CentOS Linux"
+ msgstr ""
+ 
+ #: data/liveinst/liveinst-setup.desktop:4
+@@ -6569,13 +6569,13 @@
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:91
+-msgid "Try RHEL"
++msgid "Try CentOS"
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:107
+ msgid ""
+-"You are currently running Red Hat Enterprise Linux from live media.\n"
+-"You can install Red Hat Enterprise Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
++"You are currently running CentOS Linux from live media.\n"
++"You can install CentOS Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:125
+diff -uNr a/po/ro.po b/po/ro.po
+--- a/po/ro.po	2019-03-14 06:21:50.000000000 -0500
++++ b/po/ro.po	2019-07-02 15:18:07.647311615 -0500
+@@ -6419,7 +6419,7 @@
+ msgstr ""
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:98
+-msgid "Red Hat Service Level Agreement"
++msgid "Support"
+ msgstr ""
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:118
+@@ -7003,7 +7003,7 @@
+ 
+ #: data/liveinst/gnome/rhel-welcome.desktop:3
+ #: data/liveinst/gnome/rhel-welcome.js:62
+-msgid "Welcome to Red Hat Enterprise Linux"
++msgid "Welcome to CentOS Linux"
+ msgstr ""
+ 
+ #: data/liveinst/liveinst-setup.desktop:4
+@@ -7011,13 +7011,13 @@
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:91
+-msgid "Try RHEL"
++msgid "Try CentOS"
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:107
+ msgid ""
+-"You are currently running Red Hat Enterprise Linux from live media.\n"
+-"You can install Red Hat Enterprise Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
++"You are currently running CentOS Linux from live media.\n"
++"You can install CentOS Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:125
+diff -uNr a/po/ru.po b/po/ru.po
+--- a/po/ru.po	2019-03-14 06:21:42.000000000 -0500
++++ b/po/ru.po	2019-07-02 15:18:07.658311560 -0500
+@@ -6514,7 +6514,7 @@
+ msgstr "НАЗНАЧЕНИЕ СИСТЕМЫ"
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:98
+-msgid "Red Hat Service Level Agreement"
++msgid "Support"
+ msgstr "Соглашение об уровне обслуживания Red Hat"
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:118
+@@ -7102,23 +7102,23 @@
+ 
+ #: data/liveinst/gnome/rhel-welcome.desktop:3
+ #: data/liveinst/gnome/rhel-welcome.js:62
+-msgid "Welcome to Red Hat Enterprise Linux"
+-msgstr "Добро пожаловать в Red Hat Enterprise Linux"
++msgid "Welcome to CentOS Linux"
++msgstr "Добро пожаловать в CentOS Linux"
+ 
+ #: data/liveinst/liveinst-setup.desktop:4
+ msgid "Liveinst Setup"
+ msgstr "Настройка Liveinst"
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:91
+-msgid "Try RHEL"
+-msgstr "Попробуйте RHELL"
++msgid "Try CentOS"
++msgstr "Попробуйте CentOSL"
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:107
+ msgid ""
+-"You are currently running Red Hat Enterprise Linux from live media.\n"
+-"You can install Red Hat Enterprise Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
++"You are currently running CentOS Linux from live media.\n"
++"You can install CentOS Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
+ msgstr ""
+-"Вы можете установить Red Hat Enterprise Linux прямо сейчас или выбрать "
++"Вы можете установить CentOS Linux прямо сейчас или выбрать "
+ "\"Установить на жесткий диск\" в обзоре деятельности в любое время позже."
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:125
+diff -uNr a/po/si.po b/po/si.po
+--- a/po/si.po	2019-03-14 06:22:24.000000000 -0500
++++ b/po/si.po	2019-07-02 15:18:07.668311511 -0500
+@@ -5969,7 +5969,7 @@
+ msgstr ""
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:98
+-msgid "Red Hat Service Level Agreement"
++msgid "Support"
+ msgstr ""
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:118
+@@ -6519,7 +6519,7 @@
+ 
+ #: data/liveinst/gnome/rhel-welcome.desktop:3
+ #: data/liveinst/gnome/rhel-welcome.js:62
+-msgid "Welcome to Red Hat Enterprise Linux"
++msgid "Welcome to CentOS Linux"
+ msgstr ""
+ 
+ #: data/liveinst/liveinst-setup.desktop:4
+@@ -6527,13 +6527,13 @@
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:91
+-msgid "Try RHEL"
++msgid "Try CentOS"
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:107
+ msgid ""
+-"You are currently running Red Hat Enterprise Linux from live media.\n"
+-"You can install Red Hat Enterprise Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
++"You are currently running CentOS Linux from live media.\n"
++"You can install CentOS Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:125
+diff -uNr a/po/sk.po b/po/sk.po
+--- a/po/sk.po	2019-03-14 06:22:23.000000000 -0500
++++ b/po/sk.po	2019-07-02 15:18:07.678311462 -0500
+@@ -6489,8 +6489,8 @@
+ msgstr "ÚČEL SYSTÉMU"
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:98
+-msgid "Red Hat Service Level Agreement"
+-msgstr "Red Hat Service Level Agreement"
++msgid "Support"
++msgstr "Support"
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:118
+ msgid "Usage"
+@@ -7079,7 +7079,7 @@
+ 
+ #: data/liveinst/gnome/rhel-welcome.desktop:3
+ #: data/liveinst/gnome/rhel-welcome.js:62
+-msgid "Welcome to Red Hat Enterprise Linux"
++msgid "Welcome to CentOS Linux"
+ msgstr ""
+ 
+ #: data/liveinst/liveinst-setup.desktop:4
+@@ -7087,13 +7087,13 @@
+ msgstr "Nastavenie Liveinst"
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:91
+-msgid "Try RHEL"
++msgid "Try CentOS"
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:107
+ msgid ""
+-"You are currently running Red Hat Enterprise Linux from live media.\n"
+-"You can install Red Hat Enterprise Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
++"You are currently running CentOS Linux from live media.\n"
++"You can install CentOS Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:125
+diff -uNr a/po/sl.po b/po/sl.po
+--- a/po/sl.po	2019-03-14 06:22:25.000000000 -0500
++++ b/po/sl.po	2019-07-02 15:18:07.687311418 -0500
+@@ -5948,7 +5948,7 @@
+ msgstr ""
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:98
+-msgid "Red Hat Service Level Agreement"
++msgid "Support"
+ msgstr ""
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:118
+@@ -6498,7 +6498,7 @@
+ 
+ #: data/liveinst/gnome/rhel-welcome.desktop:3
+ #: data/liveinst/gnome/rhel-welcome.js:62
+-msgid "Welcome to Red Hat Enterprise Linux"
++msgid "Welcome to CentOS Linux"
+ msgstr ""
+ 
+ #: data/liveinst/liveinst-setup.desktop:4
+@@ -6506,13 +6506,13 @@
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:91
+-msgid "Try RHEL"
++msgid "Try CentOS"
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:107
+ msgid ""
+-"You are currently running Red Hat Enterprise Linux from live media.\n"
+-"You can install Red Hat Enterprise Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
++"You are currently running CentOS Linux from live media.\n"
++"You can install CentOS Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:125
+diff -uNr a/po/sq.po b/po/sq.po
+--- a/po/sq.po	2019-03-14 06:22:16.000000000 -0500
++++ b/po/sq.po	2019-07-02 15:18:07.698311363 -0500
+@@ -6354,7 +6354,7 @@
+ msgstr ""
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:98
+-msgid "Red Hat Service Level Agreement"
++msgid "Support"
+ msgstr ""
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:118
+@@ -6940,7 +6940,7 @@
+ 
+ #: data/liveinst/gnome/rhel-welcome.desktop:3
+ #: data/liveinst/gnome/rhel-welcome.js:62
+-msgid "Welcome to Red Hat Enterprise Linux"
++msgid "Welcome to CentOS Linux"
+ msgstr ""
+ 
+ #: data/liveinst/liveinst-setup.desktop:4
+@@ -6948,13 +6948,13 @@
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:91
+-msgid "Try RHEL"
++msgid "Try CentOS"
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:107
+ msgid ""
+-"You are currently running Red Hat Enterprise Linux from live media.\n"
+-"You can install Red Hat Enterprise Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
++"You are currently running CentOS Linux from live media.\n"
++"You can install CentOS Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:125
+diff -uNr a/po/sr@latin.po b/po/sr@latin.po
+--- a/po/sr@latin.po	2019-03-14 06:22:00.000000000 -0500
++++ b/po/sr@latin.po	2019-07-02 15:18:07.707311319 -0500
+@@ -5958,7 +5958,7 @@
+ msgstr ""
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:98
+-msgid "Red Hat Service Level Agreement"
++msgid "Support"
+ msgstr ""
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:118
+@@ -6508,7 +6508,7 @@
+ 
+ #: data/liveinst/gnome/rhel-welcome.desktop:3
+ #: data/liveinst/gnome/rhel-welcome.js:62
+-msgid "Welcome to Red Hat Enterprise Linux"
++msgid "Welcome to CentOS Linux"
+ msgstr ""
+ 
+ #: data/liveinst/liveinst-setup.desktop:4
+@@ -6516,13 +6516,13 @@
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:91
+-msgid "Try RHEL"
++msgid "Try CentOS"
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:107
+ msgid ""
+-"You are currently running Red Hat Enterprise Linux from live media.\n"
+-"You can install Red Hat Enterprise Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
++"You are currently running CentOS Linux from live media.\n"
++"You can install CentOS Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:125
+diff -uNr a/po/sr.po b/po/sr.po
+--- a/po/sr.po	2019-03-14 06:22:14.000000000 -0500
++++ b/po/sr.po	2019-07-02 15:18:07.717311270 -0500
+@@ -6311,7 +6311,7 @@
+ msgstr ""
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:98
+-msgid "Red Hat Service Level Agreement"
++msgid "Support"
+ msgstr ""
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:118
+@@ -6892,7 +6892,7 @@
+ 
+ #: data/liveinst/gnome/rhel-welcome.desktop:3
+ #: data/liveinst/gnome/rhel-welcome.js:62
+-msgid "Welcome to Red Hat Enterprise Linux"
++msgid "Welcome to CentOS Linux"
+ msgstr ""
+ 
+ #: data/liveinst/liveinst-setup.desktop:4
+@@ -6900,13 +6900,13 @@
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:91
+-msgid "Try RHEL"
++msgid "Try CentOS"
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:107
+ msgid ""
+-"You are currently running Red Hat Enterprise Linux from live media.\n"
+-"You can install Red Hat Enterprise Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
++"You are currently running CentOS Linux from live media.\n"
++"You can install CentOS Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:125
+diff -uNr a/po/sv.po b/po/sv.po
+--- a/po/sv.po	2019-03-14 06:22:19.000000000 -0500
++++ b/po/sv.po	2019-07-02 15:18:07.728311216 -0500
+@@ -6463,7 +6463,7 @@
+ msgstr ""
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:98
+-msgid "Red Hat Service Level Agreement"
++msgid "Support"
+ msgstr ""
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:118
+@@ -7050,7 +7050,7 @@
+ 
+ #: data/liveinst/gnome/rhel-welcome.desktop:3
+ #: data/liveinst/gnome/rhel-welcome.js:62
+-msgid "Welcome to Red Hat Enterprise Linux"
++msgid "Welcome to CentOS Linux"
+ msgstr ""
+ 
+ #: data/liveinst/liveinst-setup.desktop:4
+@@ -7058,13 +7058,13 @@
+ msgstr "Liveinst-inställning"
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:91
+-msgid "Try RHEL"
++msgid "Try CentOS"
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:107
+ msgid ""
+-"You are currently running Red Hat Enterprise Linux from live media.\n"
+-"You can install Red Hat Enterprise Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
++"You are currently running CentOS Linux from live media.\n"
++"You can install CentOS Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:125
+diff -uNr a/po/ta.po b/po/ta.po
+--- a/po/ta.po	2019-03-14 06:20:46.000000000 -0500
++++ b/po/ta.po	2019-07-02 15:18:07.738311167 -0500
+@@ -6270,7 +6270,7 @@
+ msgstr ""
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:98
+-msgid "Red Hat Service Level Agreement"
++msgid "Support"
+ msgstr ""
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:118
+@@ -6858,7 +6858,7 @@
+ 
+ #: data/liveinst/gnome/rhel-welcome.desktop:3
+ #: data/liveinst/gnome/rhel-welcome.js:62
+-msgid "Welcome to Red Hat Enterprise Linux"
++msgid "Welcome to CentOS Linux"
+ msgstr ""
+ 
+ #: data/liveinst/liveinst-setup.desktop:4
+@@ -6866,13 +6866,13 @@
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:91
+-msgid "Try RHEL"
++msgid "Try CentOS"
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:107
+ msgid ""
+-"You are currently running Red Hat Enterprise Linux from live media.\n"
+-"You can install Red Hat Enterprise Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
++"You are currently running CentOS Linux from live media.\n"
++"You can install CentOS Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:125
+diff -uNr a/po/te.po b/po/te.po
+--- a/po/te.po	2019-03-14 06:20:41.000000000 -0500
++++ b/po/te.po	2019-07-02 15:18:07.748311117 -0500
+@@ -6061,7 +6061,7 @@
+ msgstr ""
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:98
+-msgid "Red Hat Service Level Agreement"
++msgid "Support"
+ msgstr ""
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:118
+@@ -6637,7 +6637,7 @@
+ 
+ #: data/liveinst/gnome/rhel-welcome.desktop:3
+ #: data/liveinst/gnome/rhel-welcome.js:62
+-msgid "Welcome to Red Hat Enterprise Linux"
++msgid "Welcome to CentOS Linux"
+ msgstr ""
+ 
+ #: data/liveinst/liveinst-setup.desktop:4
+@@ -6645,13 +6645,13 @@
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:91
+-msgid "Try RHEL"
++msgid "Try CentOS"
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:107
+ msgid ""
+-"You are currently running Red Hat Enterprise Linux from live media.\n"
+-"You can install Red Hat Enterprise Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
++"You are currently running CentOS Linux from live media.\n"
++"You can install CentOS Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:125
+diff -uNr a/po/tg.po b/po/tg.po
+--- a/po/tg.po	2019-03-14 06:20:39.000000000 -0500
++++ b/po/tg.po	2019-07-02 15:18:07.757311073 -0500
+@@ -5941,7 +5941,7 @@
+ msgstr ""
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:98
+-msgid "Red Hat Service Level Agreement"
++msgid "Support"
+ msgstr ""
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:118
+@@ -6491,7 +6491,7 @@
+ 
+ #: data/liveinst/gnome/rhel-welcome.desktop:3
+ #: data/liveinst/gnome/rhel-welcome.js:62
+-msgid "Welcome to Red Hat Enterprise Linux"
++msgid "Welcome to CentOS Linux"
+ msgstr ""
+ 
+ #: data/liveinst/liveinst-setup.desktop:4
+@@ -6499,13 +6499,13 @@
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:91
+-msgid "Try RHEL"
++msgid "Try CentOS"
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:107
+ msgid ""
+-"You are currently running Red Hat Enterprise Linux from live media.\n"
+-"You can install Red Hat Enterprise Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
++"You are currently running CentOS Linux from live media.\n"
++"You can install CentOS Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:125
+diff -uNr a/po/th.po b/po/th.po
+--- a/po/th.po	2019-03-14 06:20:38.000000000 -0500
++++ b/po/th.po	2019-07-02 15:18:07.767311024 -0500
+@@ -5983,7 +5983,7 @@
+ msgstr ""
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:98
+-msgid "Red Hat Service Level Agreement"
++msgid "Support"
+ msgstr ""
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:118
+@@ -6533,7 +6533,7 @@
+ 
+ #: data/liveinst/gnome/rhel-welcome.desktop:3
+ #: data/liveinst/gnome/rhel-welcome.js:62
+-msgid "Welcome to Red Hat Enterprise Linux"
++msgid "Welcome to CentOS Linux"
+ msgstr ""
+ 
+ #: data/liveinst/liveinst-setup.desktop:4
+@@ -6541,13 +6541,13 @@
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:91
+-msgid "Try RHEL"
++msgid "Try CentOS"
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:107
+ msgid ""
+-"You are currently running Red Hat Enterprise Linux from live media.\n"
+-"You can install Red Hat Enterprise Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
++"You are currently running CentOS Linux from live media.\n"
++"You can install CentOS Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:125
+diff -uNr a/po/tr.po b/po/tr.po
+--- a/po/tr.po	2019-03-14 06:20:29.000000000 -0500
++++ b/po/tr.po	2019-07-02 15:18:07.777310975 -0500
+@@ -6293,7 +6293,7 @@
+ msgstr ""
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:98
+-msgid "Red Hat Service Level Agreement"
++msgid "Support"
+ msgstr ""
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:118
+@@ -6874,7 +6874,7 @@
+ 
+ #: data/liveinst/gnome/rhel-welcome.desktop:3
+ #: data/liveinst/gnome/rhel-welcome.js:62
+-msgid "Welcome to Red Hat Enterprise Linux"
++msgid "Welcome to CentOS Linux"
+ msgstr ""
+ 
+ #: data/liveinst/liveinst-setup.desktop:4
+@@ -6882,13 +6882,13 @@
+ msgstr "Liveinst Kurulumu"
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:91
+-msgid "Try RHEL"
++msgid "Try CentOS"
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:107
+ msgid ""
+-"You are currently running Red Hat Enterprise Linux from live media.\n"
+-"You can install Red Hat Enterprise Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
++"You are currently running CentOS Linux from live media.\n"
++"You can install CentOS Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:125
+diff -uNr a/po/uk.po b/po/uk.po
+--- a/po/uk.po	2019-03-14 06:21:11.000000000 -0500
++++ b/po/uk.po	2019-07-02 15:18:07.787310925 -0500
+@@ -6514,7 +6514,7 @@
+ msgstr ""
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:98
+-msgid "Red Hat Service Level Agreement"
++msgid "Support"
+ msgstr ""
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:118
+@@ -7112,7 +7112,7 @@
+ 
+ #: data/liveinst/gnome/rhel-welcome.desktop:3
+ #: data/liveinst/gnome/rhel-welcome.js:62
+-msgid "Welcome to Red Hat Enterprise Linux"
++msgid "Welcome to CentOS Linux"
+ msgstr ""
+ 
+ #: data/liveinst/liveinst-setup.desktop:4
+@@ -7120,13 +7120,13 @@
+ msgstr "Налаштовування Liveinst"
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:91
+-msgid "Try RHEL"
++msgid "Try CentOS"
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:107
+ msgid ""
+-"You are currently running Red Hat Enterprise Linux from live media.\n"
+-"You can install Red Hat Enterprise Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
++"You are currently running CentOS Linux from live media.\n"
++"You can install CentOS Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:125
+diff -uNr a/po/ur.po b/po/ur.po
+--- a/po/ur.po	2019-03-14 06:21:06.000000000 -0500
++++ b/po/ur.po	2019-07-02 15:18:07.797310876 -0500
+@@ -5942,7 +5942,7 @@
+ msgstr ""
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:98
+-msgid "Red Hat Service Level Agreement"
++msgid "Support"
+ msgstr ""
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:118
+@@ -6492,7 +6492,7 @@
+ 
+ #: data/liveinst/gnome/rhel-welcome.desktop:3
+ #: data/liveinst/gnome/rhel-welcome.js:62
+-msgid "Welcome to Red Hat Enterprise Linux"
++msgid "Welcome to CentOS Linux"
+ msgstr ""
+ 
+ #: data/liveinst/liveinst-setup.desktop:4
+@@ -6500,13 +6500,13 @@
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:91
+-msgid "Try RHEL"
++msgid "Try CentOS"
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:107
+ msgid ""
+-"You are currently running Red Hat Enterprise Linux from live media.\n"
+-"You can install Red Hat Enterprise Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
++"You are currently running CentOS Linux from live media.\n"
++"You can install CentOS Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:125
+diff -uNr a/po/vi.po b/po/vi.po
+--- a/po/vi.po	2019-03-14 06:21:21.000000000 -0500
++++ b/po/vi.po	2019-07-02 15:18:07.806310832 -0500
+@@ -5941,7 +5941,7 @@
+ msgstr ""
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:98
+-msgid "Red Hat Service Level Agreement"
++msgid "Support"
+ msgstr ""
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:118
+@@ -6491,7 +6491,7 @@
+ 
+ #: data/liveinst/gnome/rhel-welcome.desktop:3
+ #: data/liveinst/gnome/rhel-welcome.js:62
+-msgid "Welcome to Red Hat Enterprise Linux"
++msgid "Welcome to CentOS Linux"
+ msgstr ""
+ 
+ #: data/liveinst/liveinst-setup.desktop:4
+@@ -6499,13 +6499,13 @@
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:91
+-msgid "Try RHEL"
++msgid "Try CentOS"
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:107
+ msgid ""
+-"You are currently running Red Hat Enterprise Linux from live media.\n"
+-"You can install Red Hat Enterprise Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
++"You are currently running CentOS Linux from live media.\n"
++"You can install CentOS Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:125
+diff -uNr a/po/zh_CN.po b/po/zh_CN.po
+--- a/po/zh_CN.po	2019-03-14 06:21:08.000000000 -0500
++++ b/po/zh_CN.po	2019-07-02 15:18:07.816310783 -0500
+@@ -6176,7 +6176,7 @@
+ msgstr "系统目的"
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:98
+-msgid "Red Hat Service Level Agreement"
++msgid "Support"
+ msgstr "红帽服务等级协议"
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:118
+@@ -6734,24 +6734,24 @@
+ 
+ #: data/liveinst/gnome/rhel-welcome.desktop:3
+ #: data/liveinst/gnome/rhel-welcome.js:62
+-msgid "Welcome to Red Hat Enterprise Linux"
+-msgstr "欢迎使用 Red Hat Enterprise Linux"
++msgid "Welcome to CentOS Linux"
++msgstr "欢迎使用 CentOS Linux"
+ 
+ #: data/liveinst/liveinst-setup.desktop:4
+ msgid "Liveinst Setup"
+ msgstr "Liveinst 设置"
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:91
+-msgid "Try RHEL"
+-msgstr "试用 RHEL"
++msgid "Try CentOS"
++msgstr "试用 CentOS"
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:107
+ msgid ""
+-"You are currently running Red Hat Enterprise Linux from live media.\n"
+-"You can install Red Hat Enterprise Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
++"You are currently running CentOS Linux from live media.\n"
++"You can install CentOS Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
+ msgstr ""
+-"您当前正在通过自生系统（live media）运行 Red Hat Enterprise Linux。\n"
+-"您可以现在安装 Red Hat Enterprise Linux ，或在以后的任何时间选择活动概览中的“安装到硬盘”选项进行安装。"
++"您当前正在通过自生系统（live media）运行 CentOS Linux。\n"
++"您可以现在安装 CentOS Linux ，或在以后的任何时间选择活动概览中的“安装到硬盘”选项进行安装。"
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:125
+ msgid ""
+diff -uNr a/po/zh_HK.po b/po/zh_HK.po
+--- a/po/zh_HK.po	2019-03-14 06:21:28.000000000 -0500
++++ b/po/zh_HK.po	2019-07-02 15:18:07.825310738 -0500
+@@ -5972,7 +5972,7 @@
+ msgstr ""
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:98
+-msgid "Red Hat Service Level Agreement"
++msgid "Support"
+ msgstr ""
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:118
+@@ -6526,7 +6526,7 @@
+ 
+ #: data/liveinst/gnome/rhel-welcome.desktop:3
+ #: data/liveinst/gnome/rhel-welcome.js:62
+-msgid "Welcome to Red Hat Enterprise Linux"
++msgid "Welcome to CentOS Linux"
+ msgstr ""
+ 
+ #: data/liveinst/liveinst-setup.desktop:4
+@@ -6534,13 +6534,13 @@
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:91
+-msgid "Try RHEL"
++msgid "Try CentOS"
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:107
+ msgid ""
+-"You are currently running Red Hat Enterprise Linux from live media.\n"
+-"You can install Red Hat Enterprise Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
++"You are currently running CentOS Linux from live media.\n"
++"You can install CentOS Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:125
+diff -uNr a/po/zh_TW.po b/po/zh_TW.po
+--- a/po/zh_TW.po	2019-03-14 06:20:13.000000000 -0500
++++ b/po/zh_TW.po	2019-07-02 15:18:07.835310689 -0500
+@@ -6167,7 +6167,7 @@
+ msgstr "系統目的"
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:98
+-msgid "Red Hat Service Level Agreement"
++msgid "Support"
+ msgstr "紅帽服務水平協議"
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:118
+@@ -6725,23 +6725,23 @@
+ 
+ #: data/liveinst/gnome/rhel-welcome.desktop:3
+ #: data/liveinst/gnome/rhel-welcome.js:62
+-msgid "Welcome to Red Hat Enterprise Linux"
+-msgstr "歡迎使用Red Hat Enterprise Linux"
++msgid "Welcome to CentOS Linux"
++msgstr "歡迎使用CentOS Linux"
+ 
+ #: data/liveinst/liveinst-setup.desktop:4
+ msgid "Liveinst Setup"
+ msgstr "Liveinst 設置"
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:91
+-msgid "Try RHEL"
+-msgstr "試試RHEL"
++msgid "Try CentOS"
++msgstr "試試CentOS"
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:107
+ msgid ""
+-"You are currently running Red Hat Enterprise Linux from live media.\n"
+-"You can install Red Hat Enterprise Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
++"You are currently running CentOS Linux from live media.\n"
++"You can install CentOS Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
+ msgstr ""
+-"您目前正在從實時媒體運行Red Hat Enterprise Linux。您可以立即安裝Red Hat Enterprise "
++"您目前正在從實時媒體運行CentOS Linux。您可以立即安裝Red Hat Enterprise "
+ "Linux，也可以在以後的活動概覽中選擇“安裝到硬盤”。"
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:125
+diff -uNr a/po/zu.po b/po/zu.po
+--- a/po/zu.po	2019-03-14 06:21:33.000000000 -0500
++++ b/po/zu.po	2019-07-02 15:18:07.845310640 -0500
+@@ -5943,7 +5943,7 @@
+ msgstr ""
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:98
+-msgid "Red Hat Service Level Agreement"
++msgid "Support"
+ msgstr ""
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:118
+@@ -6493,7 +6493,7 @@
+ 
+ #: data/liveinst/gnome/rhel-welcome.desktop:3
+ #: data/liveinst/gnome/rhel-welcome.js:62
+-msgid "Welcome to Red Hat Enterprise Linux"
++msgid "Welcome to CentOS Linux"
+ msgstr ""
+ 
+ #: data/liveinst/liveinst-setup.desktop:4
+@@ -6501,13 +6501,13 @@
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:91
+-msgid "Try RHEL"
++msgid "Try CentOS"
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:107
+ msgid ""
+-"You are currently running Red Hat Enterprise Linux from live media.\n"
+-"You can install Red Hat Enterprise Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
++"You are currently running CentOS Linux from live media.\n"
++"You can install CentOS Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
+ msgstr ""
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:125
