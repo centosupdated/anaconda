@@ -6,7 +6,7 @@
 
 Summary: Graphical system installer
 Name:    anaconda
-Version: 29.19.0.41
+Version: 29.19.0.40
 Release: 1%{?dist}
 License: GPLv2+ and MIT
 Group:   Applications/System
@@ -37,7 +37,7 @@ Source0: %{name}-%{version}.tar.bz2
 %define libxklavierver 5.4
 %define mehver 0.23-1
 %define nmver 1.0
-%define pykickstartver 3.16.4-1
+%define pykickstartver 3.16.2-1
 %define pypartedver 2.5-2
 %define rpmver 4.10.0
 %define simplelinever 1.1-1
@@ -344,13 +344,6 @@ update-desktop-database &> /dev/null || :
 %{_prefix}/libexec/anaconda/dd_*
 
 %changelog
-* Tue May 07 2019 CentOS Sources <bugs@centos.org> - 29.19.0.41-1.el8.centos
-- Apply debranding changes
-
-* Wed Apr 3 2019 Radek Vykydal <rvykydal@redhat.com> - 29.19.0.41-1
-- Use new ssl certificate kickstart options (lueberni)
-  Resolves: rhbz#1693976
-
 * Thu Mar 14 2019 Radek Vykydal <rvykydal@redhat.com> - 29.19.0.40-1
 - Pull in new translations (rvykydal)
   Related: rhbz#1684056
