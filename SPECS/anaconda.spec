@@ -251,6 +251,12 @@ runtime on NFS/HTTP/FTP servers or local disks.
 %patch10 -p1
 %endif
 
+pushd pyanaconda/installclasses/
+cp -f rhel.py centos.py
+popd
+
+%patch11 -p1
+
 %build
 %configure --disable-static \
            --enable-introspection \
