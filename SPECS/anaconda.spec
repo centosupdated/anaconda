@@ -12,8 +12,6 @@ License: GPLv2+ and MIT
 Group:   Applications/System
 URL:     http://fedoraproject.org/wiki/Anaconda
 
-Patch100: centos-l10n.patch
-
 # To generate Source0 do:
 # git clone https://github.com/rhinstaller/anaconda
 # git checkout -b archive-branch anaconda-%%{version}-%%{release}
@@ -346,9 +344,6 @@ update-desktop-database &> /dev/null || :
 %{_prefix}/libexec/anaconda/dd_*
 
 %changelog
-* Tue Jul 02 2019 Johnny Hughes <johnny@centos.org>
-- Manual CentOS Debranding
-
 * Thu Mar 14 2019 Radek Vykydal <rvykydal@redhat.com> - 29.19.0.40-1
 - Pull in new translations (rvykydal)
   Related: rhbz#1684056
