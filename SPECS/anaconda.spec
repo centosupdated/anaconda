@@ -14,6 +14,7 @@ URL:     http://fedoraproject.org/wiki/Anaconda
 
 Patch100: centos-l10n.patch
 Patch101: 0001-branding-syspurpose-doesn-t-make-sense-for-CentOS.patch
+Patch102: 0002-add-centos-background-color.patch
 # To generate Source0 do:
 # git clone https://github.com/rhinstaller/anaconda
 # git checkout -b archive-branch anaconda-%%{version}-%%{release}
