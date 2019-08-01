@@ -344,6 +344,9 @@ update-desktop-database &> /dev/null || :
 %{_prefix}/libexec/anaconda/dd_*
 
 %changelog
+* Thu Aug 01 2019 CentOS Sources <bugs@centos.org> - 29.19.1.6-1.el8.centos
+- Apply debranding changes
+
 * Fri Jun 14 2019 Radek Vykydal <rvykydal@redhat.com> - 29.19.1.6-1
 - Require blivet with flags.protect_cdrom support (rvykydal)
   Related: rhbz#1671713
