@@ -2,8 +2,8 @@
 
 Summary: Graphical system installer
 Name:    anaconda
-Version: 21.48.22.147
-Release: 1%{?dist}.0.1
+Version: 21.48.22.156
+Release: 1%{?dist}
 License: GPLv2+ and MIT
 Group:   Applications/System
 URL:     http://fedoraproject.org/wiki/Anaconda
@@ -14,16 +14,6 @@ URL:     http://fedoraproject.org/wiki/Anaconda
 # ./autogen.sh
 # make dist
 Source0: %{name}-%{version}.tar.bz2
-Patch1:	anaconda-centos-add-centos-install-class.patch
-Patch2:	anaconda-centos-set-right-eula-location.patch
-Patch4:	anaconda-centos-disable-mirrors.patch
-Patch5:	anaconda-centos-bootfs-default-to-xfs.patch
-Patch6: anaconda-centos-help-text.patch
-Patch7: anaconda-centos-skip-retry-if-not-connected.patch
-Patch8: 9800-rpmostreepayload-Rework-remote-add-handling.patch
-Patch9: yumpayload-dont-verify-disabled-repos.patch
-Patch10: anaconda-centos-armhfp-extloader.patch
-Patch11: anaconda-centos-really-add-centos-install-class.patch
 
 # Versions of required components (done so we make sure the buildrequires
 # match the requires versions of things).
@@ -44,7 +34,7 @@ Patch11: anaconda-centos-really-add-centos-install-class.patch
 %define mehver 0.23-1
 %define nmver 1.0.0-6.git20150107
 %define partedver 1.8.1
-%define pykickstartver 1.99.66.19
+%define pykickstartver 1.99.66.20-1
 %define pypartedver 2.5-2
 %define pythonpyblockver 0.45
 %define pythonurlgrabberver 3.9.1-5
@@ -190,7 +180,7 @@ Requires: keybinder3
 Requires: NetworkManager-wifi
 %endif
 Requires: yelp
-#Requires: anaconda-user-help >= %{helpver}
+Requires: anaconda-user-help >= %{helpver}
 
 # Needed to compile the gsettings files
 BuildRequires: gsettings-desktop-schemas
@@ -239,23 +229,6 @@ runtime on NFS/HTTP/FTP servers or local disks.
 
 %prep
 %setup -q
-%patch1 -p1
-%patch2 -p1
-%patch4 -p1
-%patch5 -p1
-%patch6 -p1
-%patch7 -p1
-%patch8 -p1
-%patch9 -p1
-%ifarch %{arm}
-%patch10 -p1
-%endif
-
-pushd pyanaconda/installclasses/
-cp -f rhel.py centos.py
-popd
-
-%patch11 -p1
 
 %build
 %configure --disable-static \
@@ -348,15 +321,63 @@ update-desktop-database &> /dev/null || :
 %{_prefix}/libexec/anaconda/dd_*
 
 %changelog
-* Wed Jul 03 2019 Johnny Hughes <johnny@centos.org> - 21.48.22.147-1.el7.centos.0.1
-- modify CentOS Install Class 
+* Fri Jun 14 2019 Radek Vykydal <rvykydal@redhat.com> - 21.48.22.156-1
+- Pass nosmt boot option to installed system (rvykydal)
+  Resolves: rhbz#1718838
 
-* Tue Oct 30 2018 CentOS Sources <bugs@centos.org> - 21.48.22.147-1.el7.centos
-- Add CentOS install class as default
-- use the right path for the EULA string (issue 7165,  bstinson)
-- use efi_dir = centos
-- disable the mirrorlist options
-- make boot part fs default to xfs
+* Tue Jun 04 2019 Radek Vykydal <rvykydal@redhat.com> - 21.48.22.155-1
+- Pull in new translations (rvykydal)
+  Related: rhbz#1688213
+
+* Tue May 14 2019 Radek Vykydal <rvykydal@redhat.com> - 21.48.22.154-1
+- Fix the installation from NFS (vponcova)
+  Resolves: rhbz#1708070
+
+* Tue May 07 2019 Radek Vykydal <rvykydal@redhat.com> - 21.48.22.153-1
+- Fix tests and add new tests (jkonecny)
+  Related: rhbz#1701032
+- Do not calculate hash for disabled repos (jkonecny)
+  Related: rhbz#1701032
+- Test proxy only if set (jkonecny)
+  Related: rhbz#1701032
+- Add certificate to the repo files (jkonecny)
+  Resolves: rhbz#1701032
+- Use SSLOptions for RepoMDMetaHash object (jkonecny)
+  Related: rhbz#1701032
+- Use SSLOptions for YUM calls (jkonecny)
+  Related: rhbz#1701032
+- Use SSLOptions for Base repository (jkonecny)
+  Related: rhbz#1701032
+- Use new ssl certificate KS option for .treeinfo (lars)
+  Related: rhbz#1701032
+
+* Wed Apr 24 2019 Radek Vykydal <rvykydal@redhat.com> - 21.48.22.152-1
+- Change the overflow color (vponcova)
+  Resolves: rhbz#1700471
+
+* Tue Apr 16 2019 Radek Vykydal <rvykydal@redhat.com> - 21.48.22.151-1
+- Support setting network default onboot in rhv installclass (qiyuan)
+  Resolves: rhbz#1690336
+
+* Mon Mar 25 2019 Martin Kolman <mkolman@redhat.com> - 21.48.22.150-1
+- Detect and warn if SMT is enabled (vponcova)
+  Resolves: rhbz#1678353
+
+* Tue Mar 05 2019 Radek Vykydal <rvykydal@redhat.com> - 21.48.22.149-1
+- Offer only supported sector sizes in NVDIMM reconfiguration dialog (rvykydal)
+  Resolves: rhbz#1614049
+
+* Thu Feb 07 2019 Radek Vykydal <rvykydal@redhat.com> - 21.48.22.148-1
+- Change Skylake Spectre_V2 default to Retpolines (vponcova)
+  Resolves: rhbz#1659626
+- nvdimm: update ks data for actions in UI (rvykydal)
+  Resolves: rhbz#1620109
+- nvdimm: use pykickstart constant for setting reconfigure mode (rvykydal)
+  Related: rhbz#1620109
+- Skip version when processing kernel boot args (jkonecny)
+  Resolves: rhbz#1637112
+- Make save button insensitive in LUKS dialog with no input (mkolman)
+  Resolves: rhbz#1489713
 
 * Wed Sep 26 2018 Radek Vykydal <rvykydal@redhat.com> - 21.48.22.147-1
 - Pull in new translations (rvykydal)
