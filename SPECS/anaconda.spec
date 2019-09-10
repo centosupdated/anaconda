@@ -344,6 +344,9 @@ update-desktop-database &> /dev/null || :
 %{_prefix}/libexec/anaconda/dd_*
 
 %changelog
+* Tue Sep 10 2019 CentOS Sources <bugs@centos.org> - 29.19.0.43-1.el8.centos
+- Apply debranding changes
+
 * Tue Aug 27 2019 Radek Vykydal <rvykydal@redhat.com> - 29.19.0.43-1
 - Set the flag lvm_metadata_backup (#1673901) (vponcova)
   Related: rhbz#1715344
