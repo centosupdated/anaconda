@@ -6,15 +6,12 @@
 
 Summary: Graphical system installer
 Name:    anaconda
-Version: 29.19.0.40
+Version: 29.19.0.43
 Release: 1%{?dist}
 License: GPLv2+ and MIT
 Group:   Applications/System
 URL:     http://fedoraproject.org/wiki/Anaconda
 
-Patch100: centos-l10n.patch
-Patch101: 0001-branding-syspurpose-doesn-t-make-sense-for-CentOS.patch
-Patch102: 0002-add-centos-background-color.patch
 # To generate Source0 do:
 # git clone https://github.com/rhinstaller/anaconda
 # git checkout -b archive-branch anaconda-%%{version}-%%{release}
@@ -40,7 +37,7 @@ Source0: %{name}-%{version}.tar.bz2
 %define libxklavierver 5.4
 %define mehver 0.23-1
 %define nmver 1.0
-%define pykickstartver 3.16.2-1
+%define pykickstartver 3.16.4-1
 %define pypartedver 2.5-2
 %define rpmver 4.10.0
 %define simplelinever 1.1-1
@@ -88,7 +85,7 @@ The anaconda package is a metapackage for the Anaconda installer.
 Summary: Core of the Anaconda installer
 Requires: python3-libs
 Requires: python3-dnf >= %{dnfver}
-Requires: python3-blivet >= 1:3.1.0-1
+Requires: python3-blivet >= 1:3.1.0-11
 Requires: python3-blockdev >= %{libblockdevver}
 Requires: python3-meh >= %{mehver}
 Requires: libreport-anaconda >= 2.0.21-1
@@ -347,6 +344,33 @@ update-desktop-database &> /dev/null || :
 %{_prefix}/libexec/anaconda/dd_*
 
 %changelog
+* Tue Aug 27 2019 Radek Vykydal <rvykydal@redhat.com> - 29.19.0.43-1
+- Set the flag lvm_metadata_backup (#1673901) (vponcova)
+  Related: rhbz#1715344
+
+* Thu Aug 15 2019 Radek Vykydal <rvykydal@redhat.com> - 29.19.0.42-2
+- Gating adjustments
+  Related: rhbz#1715344
+
+* Thu Aug 15 2019 Radek Vykydal <rvykydal@redhat.com> - 29.19.0.42-1
+- Require blivet with flags.protect_cdrom support (rvykydal)
+  Resolves: rhbz#1715344
+- Do not try to mount cdrom source also if it has been mounted in dracut.
+  (rvykydal)
+  Resolves: rhbz#1715344
+- Be more strict when checking for mounted dvd source. (rvykydal)
+  Resolves: rhbz#1715344
+- Protect cdroms during tree population for image installs. (rvykydal)
+  Resolves: rhbz#1715344
+- Use rhel-8.0 zanata version. (rvykydal)
+  Related: rhbz#1715344
+- Rename zanata rhel-devel version (rvykydal)
+  Related: rhbz#1715344
+
+* Wed Apr 3 2019 Radek Vykydal <rvykydal@redhat.com> - 29.19.0.41-1
+- Use new ssl certificate kickstart options (lueberni)
+  Resolves: rhbz#1693976
+
 * Thu Mar 14 2019 Radek Vykydal <rvykydal@redhat.com> - 29.19.0.40-1
 - Pull in new translations (rvykydal)
   Related: rhbz#1684056
