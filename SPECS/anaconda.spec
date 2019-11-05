@@ -6,15 +6,12 @@
 
 Summary: Graphical system installer
 Name:    anaconda
-Version: 29.19.0.43
+Version: 29.19.1.13
 Release: 1%{?dist}
 License: GPLv2+ and MIT
 Group:   Applications/System
 URL:     http://fedoraproject.org/wiki/Anaconda
 
-Patch100: centos-l10n.patch
-Patch101: 0001-branding-syspurpose-doesn-t-make-sense-for-CentOS.patch
-Patch102: 0002-add-centos-background-color.patch
 # To generate Source0 do:
 # git clone https://github.com/rhinstaller/anaconda
 # git checkout -b archive-branch anaconda-%%{version}-%%{release}
@@ -40,7 +37,7 @@ Source0: %{name}-%{version}.tar.bz2
 %define libxklavierver 5.4
 %define mehver 0.23-1
 %define nmver 1.0
-%define pykickstartver 3.16.4-1
+%define pykickstartver 3.16.6-1
 %define pypartedver 2.5-2
 %define rpmver 4.10.0
 %define simplelinever 1.1-1
@@ -88,7 +85,7 @@ The anaconda package is a metapackage for the Anaconda installer.
 Summary: Core of the Anaconda installer
 Requires: python3-libs
 Requires: python3-dnf >= %{dnfver}
-Requires: python3-blivet >= 1:3.1.0-11
+Requires: python3-blivet >= 1:3.1.0-12
 Requires: python3-blockdev >= %{libblockdevver}
 Requires: python3-meh >= %{mehver}
 Requires: libreport-anaconda >= 2.0.21-1
@@ -347,35 +344,91 @@ update-desktop-database &> /dev/null || :
 %{_prefix}/libexec/anaconda/dd_*
 
 %changelog
-* Tue Sep 10 2019 CentOS Sources <bugs@centos.org> - 29.19.0.43-1.el8.centos
-- Apply debranding changes
+* Fri Sep 27 2019 Radek Vykydal <rvykydal@redhat.com> - 29.19.1.13-1
+- Change the bases of the install classes for RHVH (vponcova)
+  Related: rhbz#1753316
 
-* Tue Aug 27 2019 Radek Vykydal <rvykydal@redhat.com> - 29.19.0.43-1
-- Set the flag lvm_metadata_backup (#1673901) (vponcova)
-  Related: rhbz#1715344
+* Tue Sep 24 2019 Radek Vykydal <rvykydal@redhat.com> - 29.19.1.12-1
+- Add the install class for Red Hat Virtualization (vponcova)
+  Resolves: rhbz#1753316
+- Extend support for custom storage checking (vponcova)
+  Related: rhbz#1753316
+- Enable to define the autopart type in an install class (vponcova)
+  Related: rhbz#1753316
 
-* Thu Aug 15 2019 Radek Vykydal <rvykydal@redhat.com> - 29.19.0.42-2
-- Gating adjustments
-  Related: rhbz#1715344
+* Mon Aug 26 2019 Radek Vykydal <rvykydal@redhat.com> - 29.19.1.11-1
+- Fix noverifyssl when downloading .treeinfo file (jkonecny)
+  Resolves: rhbz#1726156
+  Resolves: rhbz#1723811
 
-* Thu Aug 15 2019 Radek Vykydal <rvykydal@redhat.com> - 29.19.0.42-1
-- Require blivet with flags.protect_cdrom support (rvykydal)
-  Resolves: rhbz#1715344
+* Fri Aug 02 2019 Radek Vykydal <rvykydal@redhat.com> - 29.19.1.10-1
 - Do not try to mount cdrom source also if it has been mounted in dracut.
   (rvykydal)
-  Resolves: rhbz#1715344
-- Be more strict when checking for mounted dvd source. (rvykydal)
-  Resolves: rhbz#1715344
-- Protect cdroms during tree population for image installs. (rvykydal)
-  Resolves: rhbz#1715344
-- Use rhel-8.0 zanata version. (rvykydal)
-  Related: rhbz#1715344
-- Rename zanata rhel-devel version (rvykydal)
-  Related: rhbz#1715344
+  Resolves: rhbz#1733507
 
-* Wed Apr 3 2019 Radek Vykydal <rvykydal@redhat.com> - 29.19.0.41-1
-- Use new ssl certificate kickstart options (lueberni)
-  Resolves: rhbz#1693976
+* Tue Jul 02 2019 Radek Vykydal <rvykydal@redhat.com> - 29.19.1.9-1
+- Adjust the exclude arguments for livepayloads (bcl)
+  Related: rhbz#1684542
+- Recreate the BLS entries when using liveimg (bcl)
+  Resolves: rhbz#1684542
+- Cache the liveimg tar kernel list (bcl)
+  Related: rhbz#1684542
+- Add common function for creating rescue images (bcl)
+  Related: rhbz#1684542
+- Re-generate BLS loader file snippets on live installs (awilliam)
+  Related: rhbz#1684542
+
+* Tue Jul 02 2019 Radek Vykydal <rvykydal@redhat.com> - 29.19.1.8-1
+- Respect changesok password policy for root password (mkolman)
+  Resolves: rhbz#1584145
+- Fix default value for pwpolicy emptyok (mkolman)
+  Resolves: rhbz#1664704
+
+* Tue Jun 25 2019 Radek Vykydal <rvykydal@redhat.com> - 29.19.1.7-1
+- Add support for disabling modules via module --disable (mkolman)
+  Resolves: rhbz#1655523
+  Related: rhbz#1719347
+
+* Fri Jun 14 2019 Radek Vykydal <rvykydal@redhat.com> - 29.19.1.6-1
+- Require blivet with flags.protect_cdrom support (rvykydal)
+  Related: rhbz#1671713
+- Be more strict when checking for mounted dvd source. (rvykydal)
+  Resolves: rhbz#1671713
+- Protect cdroms during tree population for image installs. (rvykydal)
+  Resolves: rhbz#1671713
+
+* Thu Jun 13 2019 Radek Vykydal <rvykydal@redhat.com> - 29.19.1.5-1
+- Fix the rescue mode (vponcova)
+  Resolves: rhbz#1628653
+
+* Wed Jun 12 2019 Radek Vykydal <rvykydal@redhat.com> - 29.19.1.4-1
+- Set default entry to the BLS id instead of the entry index (javierm)
+  Resolves: rhbz#1671047
+- Fix non-root dir of install tree HD installation (jkonecny)
+  Resolves: rhbz#1689194
+
+* Tue Jun 11 2019 Radek Vykydal <rvykydal@redhat.com> - 29.19.1.3-1
+- Handle bytes and strings from RPM (vponcova)
+  Resolves: rhbz#1689909
+- Set the flag lvm_metadata_backup (vponcova)
+  Resolves: rhbz#1673901
+- Rename add-ons to additional software (jkonecny)
+  Resolves: rhbz#1674011
+- Move product version modifications for ui into function and add unit test.
+  (rvykydal)
+  Resolves: rhbz#1671384
+- Do not show quarterly release part of the version in UI. (rvykydal)
+  Resolves: rhbz#1671384
+
+* Mon Jun 10 2019 Radek Vykydal <rvykydal@redhat.com> - 29.19.1.2-1
+- Rename zanata rhel-devel version (rvykydal)
+  Related: rhbz#1666319
+- Adapt makebumpver to rhel-devel -> rhel-8 branch renaming. (rvykydal)
+  Resolves: rhbz#1666319
+
+* Thu Jun 06 2019 Radek Vykydal <rvykydal@redhat.com> - 29.19.1.1-1
+- Use new ssl certificate kickstart options (lars)
+  Resolves: rhbz#1663954
 
 * Thu Mar 14 2019 Radek Vykydal <rvykydal@redhat.com> - 29.19.0.40-1
 - Pull in new translations (rvykydal)
