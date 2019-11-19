@@ -1,48 +1,3 @@
-diff -uNrp anaconda-29.19.0.43.orig/po/be.po anaconda-29.19.0.43/po/be.po
---- anaconda-29.19.0.43.orig/po/be.po	2019-08-27 02:41:03.000000000 -0500
-+++ anaconda-29.19.0.43/po/be.po	2019-10-07 10:12:23.876293108 -0500
-@@ -6525,7 +6525,7 @@ msgid "SYSTEM PURPOSE"
- msgstr "ПРЫЗНАЧЭННЕ СІСТЭМЫ"
- 
- #: pyanaconda/ui/gui/spokes/system_purpose.glade:98
--msgid "Red Hat Service Level Agreement"
-+msgid "Support"
- msgstr "Умова ўзроўню паслугаў Red Hat"
- 
- #: pyanaconda/ui/gui/spokes/system_purpose.glade:118
-@@ -7109,24 +7109,24 @@ msgstr "anaconda"
- 
- #: data/liveinst/gnome/rhel-welcome.desktop:3
- #: data/liveinst/gnome/rhel-welcome.js:62
--msgid "Welcome to Red Hat Enterprise Linux"
--msgstr "Вітаем у сістэме Red Hat Enterprise Linux"
-+msgid "Welcome to CentOS Linux"
-+msgstr "Вітаем у сістэме CentOS Linux"
- 
- #: data/liveinst/liveinst-setup.desktop:4
- msgid "Liveinst Setup"
- msgstr "Наладка інсталяцыі Live"
- 
- #: data/liveinst/gnome/rhel-welcome.js:91
--msgid "Try RHEL"
--msgstr "Паспрабуйце RHEL"
-+msgid "Try CentOS"
-+msgstr "Паспрабуйце CentOS"
- 
- #: data/liveinst/gnome/rhel-welcome.js:107
- msgid ""
--"You are currently running Red Hat Enterprise Linux from live media.\n"
--"You can install Red Hat Enterprise Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
-+"You are currently running CentOS Linux from live media.\n"
-+"You can install CentOS Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
- msgstr ""
--"Цяпер вы запусцілі Red Hat Enterprise Linux з live носьбіта.\n"
--"Можна зараз інсталяваць Red Hat Enterprise Linux альбо у любы пазнейшы час выберыце \"Інсталяваць на цвёрды дыск\" у аглядзе дзеянняў."
-+"Цяпер вы запусцілі CentOS Linux з live носьбіта.\n"
-+"Можна зараз інсталяваць CentOS Linux альбо у любы пазнейшы час выберыце \"Інсталяваць на цвёрды дыск\" у аглядзе дзеянняў."
- 
- #: data/liveinst/gnome/rhel-welcome.js:125
- msgid ""
 diff -uNrp anaconda-29.19.0.43.orig/po/cs.po anaconda-29.19.0.43/po/cs.po
 --- anaconda-29.19.0.43.orig/po/cs.po	2019-08-27 02:39:42.000000000 -0500
 +++ anaconda-29.19.0.43/po/cs.po	2019-10-07 10:12:11.359293162 -0500
@@ -180,5 +135,52 @@ diff -uNrp anaconda-29.19.0.43.orig/po/sk.po anaconda-29.19.0.43/po/sk.po
 -"Momentálne máte spustený systém Red Hat Enterprise Linux z live média.\n"
 +"Momentálne máte spustený systém CentOS Linux z live média.\n"
  "Môžete ho nainštalovať ihneď alebo kedykoľvek neskôr spustením odkazu „Inštalovať na pevný disk“ v prehľade Aktivít."
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:125
+diff -uNrp anaconda-29.19.1.13.orig/po/be.po anaconda-29.19.1.13/po/be.po
+--- anaconda-29.19.1.13.orig/po/be.po	2019-09-27 03:13:43.000000000 -0500
++++ anaconda-29.19.1.13/po/be.po	2019-11-19 09:49:56.088956465 -0600
+@@ -6526,8 +6526,8 @@ msgid "SYSTEM PURPOSE"
+ msgstr "ПРЫЗНАЧЭННЕ СІСТЭМЫ"
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:98
+-msgid "Red Hat Service Level Agreement"
+-msgstr "Умова ўзроўню паслугаў Red Hat"
++msgid "Support"
++msgstr "Умова ўзроўню паслугаў"
+ 
+ #: pyanaconda/ui/gui/spokes/system_purpose.glade:118
+ msgid "Usage"
+@@ -7110,24 +7110,24 @@ msgstr "anaconda"
+ 
+ #: data/liveinst/gnome/rhel-welcome.desktop:3
+ #: data/liveinst/gnome/rhel-welcome.js:62
+-msgid "Welcome to Red Hat Enterprise Linux"
+-msgstr "Вітаем у сістэме Red Hat Enterprise Linux"
++msgid "Welcome to centOS Linux"
++msgstr "Вітаем у сістэме centOS Linux"
+ 
+ #: data/liveinst/liveinst-setup.desktop:4
+ msgid "Liveinst Setup"
+ msgstr "Наладка інсталяцыі Live"
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:91
+-msgid "Try RHEL"
+-msgstr "Паспрабуй RHEL"
++msgid "Try CentOS"
++msgstr "Паспрабуй CentOS"
+ 
+ #: data/liveinst/gnome/rhel-welcome.js:107
+ msgid ""
+-"You are currently running Red Hat Enterprise Linux from live media.\n"
+-"You can install Red Hat Enterprise Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
++"You are currently running centOS Linux from live media.\n"
++"You can install centOS Linux now, or choose \"Install to Hard Drive\" in the Activities Overview at any later time."
+ msgstr ""
+-"Цяпер вы запусцілі Red Hat Enterprise Linux з live носьбіта. Можна зараз "
+-"інсталяваць Red Hat Enterprise Linux альбо у любы пазнейшы час пазначце "
++"Цяпер вы запусцілі centOS Linux з live носьбіта. Можна зараз "
++"інсталяваць centOS Linux альбо у любы пазнейшы час пазначце "
+ "\"Інсталяваць на цвёрды дыск\" у аглядзе дзеянняў."
  
  #: data/liveinst/gnome/rhel-welcome.js:125
