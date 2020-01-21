@@ -341,6 +341,9 @@ update-desktop-database &> /dev/null || :
 %{_prefix}/libexec/anaconda/dd_*
 
 %changelog
+* Tue Jan 21 2020 CentOS Sources <bugs@centos.org> - 29.19.2.6-1.el8.centos
+- Apply debranding changes
+
 * Fri Dec 13 2019 Radek Vykydal <rvykydal@redhat.com> - 29.19.2.6-1
 - Fix RHSM HTTP proxy setup (mkolman)
   Related: rhbz#1748281
