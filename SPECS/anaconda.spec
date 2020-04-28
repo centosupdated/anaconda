@@ -341,6 +341,9 @@ update-desktop-database &> /dev/null || :
 %{_prefix}/libexec/anaconda/dd_*
 
 %changelog
+* Tue Apr 28 2020 CentOS Sources <bugs@centos.org> - 29.19.2.17-1.el8.centos
+- Apply debranding changes
+
 * Fri Mar 13 2020 Radek Vykydal <rvykydal@redhat.com> - 29.19.2.17-1
 - Make sure rhsm.service is running at Anaconda startup (mkolman)
   Resolves: rhbz#1805266
