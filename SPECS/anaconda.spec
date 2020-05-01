@@ -22,6 +22,7 @@ Source0: %{name}-%{version}.tar.bz2
 Patch100: centos-l10n.patch
 Patch101: 0001-disable-subscription-spoke.py
 Patch102: 0002-add-centos-background-color.patch
+Patch103: 0003-disable-subscription-button.patch
 
 # Versions of required components (done so we make sure the buildrequires
 # match the requires versions of things).
