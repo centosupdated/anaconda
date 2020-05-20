@@ -2,7 +2,7 @@
 
 Summary: Graphical system installer
 Name:    anaconda
-Version: 21.48.22.158
+Version: 21.48.22.159
 Release: 1%{?dist}
 License: GPLv2+ and MIT
 Group:   Applications/System
@@ -321,8 +321,9 @@ update-desktop-database &> /dev/null || :
 %{_prefix}/libexec/anaconda/dd_*
 
 %changelog
-* Fri Nov 01 2019 CentOS Sources <bugs@centos.org> - 21.48.22.158-1.el7.centos
-- Apply debranding changes
+* Wed Apr 15 2020 Radek Vykydal <rvykydal@redhat.com> - 21.48.22.159-1
+- Do not run hwclock when using image install mode (bcl)
+  Resolves: rhbz#1766785
 
 * Tue Sep 10 2019 Radek Vykydal <rvykydal@redhat.com> - 21.48.22.158-1
 - network: use DEVICETYPE for team when updating virtual slaves ifcfgs
