@@ -321,6 +321,9 @@ update-desktop-database &> /dev/null || :
 %{_prefix}/libexec/anaconda/dd_*
 
 %changelog
+* Wed May 20 2020 CentOS Sources <bugs@centos.org> - 21.48.22.159-1.el7.centos
+- Apply debranding changes
+
 * Wed Apr 15 2020 Radek Vykydal <rvykydal@redhat.com> - 21.48.22.159-1
 - Do not run hwclock when using image install mode (bcl)
   Resolves: rhbz#1766785
