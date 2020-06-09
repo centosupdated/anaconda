@@ -1,15 +1,8 @@
-%define livearches %{ix86} x86_64 ppc ppc64 ppc64le
-
-# Avoid anaconda-core requiring gjs-console due to the GNOME welcome
-# screen that's shipped in it
-%global __requires_exclude_from ^%{_datadir}/anaconda/gnome/rhel-welcome.*$
-
 Summary: Graphical system installer
 Name:    anaconda
-Version: 29.19.2.17
+Version: 33.16.3.5
 Release: 1%{?dist}
 License: GPLv2+ and MIT
-Group:   Applications/System
 URL:     http://fedoraproject.org/wiki/Anaconda
 
 # To generate Source0 do:
@@ -19,14 +12,12 @@ URL:     http://fedoraproject.org/wiki/Anaconda
 # make dist
 Source0: %{name}-%{version}.tar.bz2
 
-Patch100: centos-l10n.patch
-Patch101: 0001-disable-subscription-spoke.py
-Patch102: 0002-add-centos-background-color.patch
-Patch103: 0003-disable-subscription-button.patch
-
 # Versions of required components (done so we make sure the buildrequires
 # match the requires versions of things).
 
+%if ! 0%{?rhel}
+%define blivetguiver 2.1.12-1
+%endif
 %define dbusver 1.2.3
 %define dnfver 3.6.0
 %define dracutver 034-7
@@ -35,20 +26,22 @@ Patch103: 0003-disable-subscription-button.patch
 %define gtk3ver 3.22.17
 %define helpver 22.1-1
 %define isomd5sum 1.0.10
-%define langtablever 0.0.34
+%define langtablever 0.0.49
 %define libarchivever 3.0.4
 %define libblockdevver 2.1
 %define libtimezonemapver 0.4.1-2
 %define libxklavierver 5.4
 %define mehver 0.23-1
 %define nmver 1.0
-%define pykickstartver 3.16.8-1
+%define pykickstartver 3.16.11-1
 %define pypartedver 2.5-2
 %define rpmver 4.10.0
 %define simplelinever 1.1-1
 %define utillinuxver 2.15.1
+%define dasbusver 0.4
 
 BuildRequires: audit-libs-devel
+BuildRequires: libtool
 BuildRequires: gettext-devel >= %{gettextver}
 BuildRequires: gtk3-devel >= %{gtk3ver}
 BuildRequires: gtk-doc
@@ -66,9 +59,6 @@ BuildRequires: systemd
 # rpm and libarchive are needed for driver disk handling
 BuildRequires: rpm-devel >= %{rpmver}
 BuildRequires: libarchive-devel >= %{libarchivever}
-%ifarch %livearches
-BuildRequires: desktop-file-utils
-%endif
 %ifarch s390 s390x
 BuildRequires: s390utils-devel
 %endif
@@ -90,7 +80,7 @@ The anaconda package is a metapackage for the Anaconda installer.
 Summary: Core of the Anaconda installer
 Requires: python3-libs
 Requires: python3-dnf >= %{dnfver}
-Requires: python3-blivet >= 1:3.1.0-12
+Requires: python3-blivet >= 1:3.2.2-1
 Requires: python3-blockdev >= %{libblockdevver}
 Requires: python3-meh >= %{mehver}
 Requires: libreport-anaconda >= 2.0.21-1
@@ -101,17 +91,19 @@ Requires: python3-requests
 Requires: python3-requests-file
 Requires: python3-requests-ftp
 Requires: python3-kickstart >= %{pykickstartver}
-Requires: langtable-data >= %{langtablever}
-Requires: langtable-python3 >= %{langtablever}
+Requires: python3-langtable >= %{langtablever}
 Requires: util-linux >= %{utillinuxver}
 Requires: python3-gobject-base
 Requires: python3-dbus
 Requires: python3-pwquality
 Requires: python3-systemd
-Requires: python3-pydbus
 Requires: python3-productmd
+Requires: python3-dasbus >= %{dasbusver}
+Requires: flatpak-libs
+%if 0%{?rhel}
 Requires: python3-syspurpose
 Requires: subscription-manager >= 1.26
+%endif
 
 # pwquality only "recommends" the dictionaries it needs to do anything useful,
 # which is apparently great for containers but unhelpful for the rest of us
@@ -119,16 +111,12 @@ Requires: cracklib-dicts
 
 Requires: python3-pytz
 Requires: teamd
-%ifarch %livearches
-Requires: usermode
-%endif
 %ifarch s390 s390x
 Requires: openssh
 %endif
 Requires: NetworkManager >= %{nmver}
 Requires: NetworkManager-libnm >= %{nmver}
 Requires: NetworkManager-team
-Requires: dhclient
 Requires: kbd
 Requires: chrony
 Requires: python3-ntplib
@@ -136,13 +124,23 @@ Requires: systemd
 Requires: python3-pid
 Requires: python3-ordered-set >= 2.0.0
 
-Requires: platform-python-coverage
+# Required by the systemd service anaconda-fips.
+Requires: crypto-policies
+Requires: /usr/bin/update-crypto-policies
 
 # required because of the rescue mode and VNC question
 Requires: anaconda-tui = %{version}-%{release}
 
 # Make sure we get the en locale one way or another
 Requires: glibc-langpack-en
+
+# anaconda literally runs its own dbus-daemon, so it needs this,
+# even though the distro default is dbus-broker in F30+
+Requires: dbus-daemon
+
+# Ensure it's not possible for a version of grubby to be installed
+# that doesn't work with btrfs subvolumes correctly...
+Conflicts: grubby < 8.40-10
 
 Obsoletes: anaconda-images <= 10
 Provides: anaconda-images = %{version}-%{release}
@@ -154,6 +152,18 @@ Obsoletes: booty <= 0.107-1
 The anaconda-core package contains the program which was used to install your
 system.
 
+%package live
+Summary: Live installation specific files and dependencies
+BuildRequires: desktop-file-utils
+# live installation currently implies a graphical installation
+Requires: anaconda-gui = %{version}-%{release}
+Requires: usermode
+Requires: zenity
+
+%description live
+The anaconda-live package contains scripts, data and dependencies required
+for live installations.
+
 %package install-env-deps
 Summary: Installation environment specific dependencies
 Requires: udisks2-iscsi
@@ -163,6 +173,12 @@ Requires: realmd
 Requires: isomd5sum >= %{isomd5sum}
 %ifarch %{ix86} x86_64
 Requires: fcoe-utils >= %{fcoeutilsver}
+%endif
+# likely HFS+ resize support
+%ifarch %{ix86} x86_64
+%if ! 0%{?rhel}
+Requires: hfsplus-tools
+%endif
 %endif
 # kexec support
 Requires: kexec-tools
@@ -189,15 +205,15 @@ Requires: libxklavier >= %{libxklavierver}
 Requires: libgnomekbd
 Requires: libtimezonemap >= %{libtimezonemapver}
 Requires: nm-connection-editor
-%ifarch %livearches
-Requires: zenity
-%endif
 Requires: keybinder3
 %ifnarch s390 s390x
 Requires: NetworkManager-wifi
 %endif
 Requires: anaconda-user-help >= %{helpver}
 Requires: yelp
+%if ! 0%{?rhel}
+Requires: blivet-gui-runtime >= %{blivetguiver}
+%endif
 Requires: system-logos
 
 # Needed to compile the gsettings files
@@ -217,15 +233,13 @@ This package contains textual user interface for the Anaconda installer.
 
 %package widgets
 Summary: A set of custom GTK+ widgets for use with anaconda
-Group: System Environment/Libraries
-%{?__python3:Requires: %{__python3}}
+Requires: %{__python3}
 
 %description widgets
 This package contains a set of custom GTK+ widgets used by the anaconda installer.
 
 %package widgets-devel
 Summary: Development files for anaconda-widgets
-Group: Development/Libraries
 Requires: glade
 Requires: %{name}-widgets%{?_isa} = %{version}-%{release}
 
@@ -248,7 +262,7 @@ options. This includes driver disks, kickstarts, and finding the anaconda
 runtime on NFS/HTTP/FTP servers or local disks.
 
 %prep
-%autosetup -p1
+%autosetup -p 1
 
 %build
 # use actual build-time release number, not tarball creation time release number
@@ -262,24 +276,12 @@ find %{buildroot} -type f -name "*.la" | xargs %{__rm}
 # Create an empty directory for addons
 mkdir %{buildroot}%{_datadir}/anaconda/addons
 
-%ifarch %livearches
+# required for live installations
 desktop-file-install --dir=%{buildroot}%{_datadir}/applications %{buildroot}%{_datadir}/applications/liveinst.desktop
-%endif
-# NOTE: If you see "error: Installed (but unpackaged) file(s) found" that include liveinst files,
-#       check the IS_LIVEINST_ARCH in configure.ac to make sure your architecture is properly defined
 
 # If no langs found, keep going
 %find_lang %{name} || :
 
-%ifarch %livearches
-%post
-update-desktop-database &> /dev/null || :
-%endif
-
-%ifarch %livearches
-%postun
-update-desktop-database &> /dev/null || :
-%endif
 
 # main package and install-env-deps are metapackages
 %files
@@ -298,9 +300,12 @@ update-desktop-database &> /dev/null || :
 %{_sbindir}/anaconda
 %{_sbindir}/handle-sshpw
 %{_datadir}/anaconda
-# Remove blivet-gui
-%exclude %{_datadir}/anaconda/ui/spokes/blivet_gui.*
 %{_prefix}/libexec/anaconda
+%exclude %{_datadir}/anaconda/gnome
+%exclude %{_datadir}/anaconda/pixmaps
+%exclude %{_datadir}/anaconda/ui
+%exclude %{_datadir}/anaconda/window-manager
+%exclude %{_datadir}/anaconda/anaconda-gtk.css
 %exclude %{_prefix}/libexec/anaconda/dd_*
 %{python3_sitearch}/pyanaconda
 %exclude %{python3_sitearch}/pyanaconda/rescue.py*
@@ -309,20 +314,34 @@ update-desktop-database &> /dev/null || :
 %exclude %{python3_sitearch}/pyanaconda/ui/tui/*
 %{_bindir}/analog
 %{_bindir}/anaconda-cleanup
-%ifarch %livearches
+%dir %{_sysconfdir}/%{name}
+%config %{_sysconfdir}/%{name}/*
+%dir %{_sysconfdir}/%{name}/conf.d
+%config %{_sysconfdir}/%{name}/conf.d/*
+%dir %{_sysconfdir}/%{name}/product.d
+%config %{_sysconfdir}/%{name}/product.d/*
+
+%files live
 %{_bindir}/liveinst
 %{_sbindir}/liveinst
 %config(noreplace) %{_sysconfdir}/pam.d/*
 %config(noreplace) %{_sysconfdir}/security/console.apps/*
 %{_libexecdir}/liveinst-setup.sh
 %{_datadir}/applications/*.desktop
+%{_datadir}/anaconda/gnome
 %{_sysconfdir}/xdg/autostart/*.desktop
-%endif
 
 %files gui
 %{python3_sitearch}/pyanaconda/ui/gui/*
+%{_datadir}/anaconda/pixmaps
+%{_datadir}/anaconda/ui
+%if 0%{?rhel}
 # Remove blivet-gui
+%exclude %{_datadir}/anaconda/ui/spokes/blivet_gui.*
 %exclude %{python3_sitearch}/pyanaconda/ui/gui/spokes/blivet_gui.*
+%endif
+%{_datadir}/anaconda/window-manager
+%{_datadir}/anaconda/anaconda-gtk.css
 
 %files tui
 %{python3_sitearch}/pyanaconda/rescue.py
@@ -336,6 +355,7 @@ update-desktop-database &> /dev/null || :
 
 %files widgets-devel
 %{_libdir}/libAnacondaWidgets.so
+%{_libdir}/glade/modules/libAnacondaWidgets.so
 %{_includedir}/*
 %{_datadir}/glade/catalogs/AnacondaWidgets.xml
 %{_datadir}/gtk-doc
@@ -346,6 +366,130 @@ update-desktop-database &> /dev/null || :
 %{_prefix}/libexec/anaconda/dd_*
 
 %changelog
+* Thu Jun 04 2020 Radek Vykydal <rvykydal@redhat.com> - 33.16.3.5-1
+- Don't use data.method.proxy (vponcova)
+  Related: rhbz#1691319
+- Fix more SElinux contexts (vslavik)
+  Resolves: rhbz#1834189
+  Resolves: rhbz#1775975
+- localization: do not crash on failed parsing of X layout (rvykydal)
+  Resolves: rhbz#1843379
+
+* Fri May 29 2020 Radek Vykydal <rvykydal@redhat.com> - 33.16.3.4-1
+- Create /etc/systemd/network dir for ifname= renaming if needed. (rvykydal)
+  Resolves: rhbz#1841469
+- Update requirements for fips - update-crypto-policies script (rvykydal)
+  Resolves: rhbz#1841471
+
+* Thu May 28 2020 Radek Vykydal <rvykydal@redhat.com> - 33.16.3.3-1
+- Convert help system to use help id (mkolman)
+  Related: rhbz#1691319
+- Remove unused constants (mkolman)
+  Related: rhbz#1691319
+- Adjust help related configuration options (mkolman)
+  Related: rhbz#1691319
+- Replace helpFile property with help_id (mkolman)
+  Related: rhbz#1691319
+- Close responses from session.get (vponcova)
+  Related: rhbz#1691319
+- Improve the documentation of the SetUpMountTask class (vponcova)
+  Related: rhbz#1691319
+- Raise an exception if the source's mount point is not unmounted (vponcova)
+  Related: rhbz#1691319
+- Change the default source to CDROM (vponcova)
+  Related: rhbz#1691319
+- Don't set up sources in the refresh method of the Source spoke (vponcova)
+  Related: rhbz#1691319
+- Set up FIPS in the target system (vponcova)
+  Related: rhbz#1800697
+- Update the service anaconda-sshd (vponcova)
+  Related: rhbz#1800697
+- Set up FIPS in the installation environment (vponcova)
+  Resolves: rhbz#1800697
+- Add NFS ISO support back to the NFS SetupSourceTask (jkonecny)
+  Resolves: rhbz#1840346
+- Add NFS ISO support to the NFSSourceModule (jkonencny)
+  Related: rhbz#1840346
+- Fix changelog to keep rhel history (rvykydal)
+  Related: rhbz#1691319
+- Tear down HDD device mount if no valid installation source is found
+  (jkonecny)
+  Related: rhbz#1840346
+- Extract ISO find algorith from harddrive (jkonecny)
+  Related: rhbz#1840346
+- Update required ack in makebumpver script for rhel > 7 (rvykydal)
+  Related: rhbz#1691319
+- Fix string based on translator comments (vslavik)
+  Related: rhbz#1691319
+- subscription: Fix authentication method switching in GUI (mkolman)
+  Related: rhbz#1691319
+
+* Wed May 27 2020 Radek Vykydal <rvykydal@redhat.com> - 33.16.3.2-1
+- subscription: Make sure CDN repos are loaded and usable (mkolman)
+  Related: rhbz#1691319
+- Fix issue that unified ISO from URL is not loaded (jkonecny)
+  Related: rhbz#1691319
+- Add split_protocol payload helper function (jkonecny)
+  Related: rhbz#1691319
+- Fix imports of Blivet-GUI in unit tests (vponcova)
+  Related: rhbz#1691319
+- Make cppcheck ignore the G_DEFINE_TYPE macros (vslavik)
+  Related: rhbz#1691319
+- Fix test to not use Python 3.8 feature (vslavik)
+  Related: rhbz#1691319
+- Fix test for root SSH login allowed (vslavik)
+  Related: rhbz#1691319
+- Remove blivet-GUI tests (vslavik)
+  Related: rhbz#1691319
+- Ignore no return from BTRFS (vslavik)
+  Related: rhbz#1691319
+- Remove unused imports (vslavik)
+  Related: rhbz#1691319
+
+* Mon May 25 2020 Radek Vykydal <rvykydal@redhat.com> - 33.16.3.1-1
+- Change git branch configuration (jkonecny)
+  Related: rhbz#1805757
+- Update translation badge (jkonecny)
+  Related: rhbz#1805757
+- Use rhel-8 weblate translation repository (jkonecny)
+  Resolves: rhbz#1805757
+- Use platform-python instead of python3 (vslavik)
+  Related: rhbz#1691319
+- root spoke gui: do not expose some root account options (eg locking) (rvykydal)
+  Related: rhbz#1691319
+- Modify locking of root defauls for rhel (rvykydal)
+  Related: rhbz#1691319
+- Update required version of blivet (rvykydal)
+  Related: rhbz#1691319
+- Remove tests for --ignorebroken %packages section option (rvykydal)
+  Related: rhbz#1691319
+- Remove support for --ignorebroken %packages option (rvykydal)
+  Related: rhbz#1691319
+- Use F25_Timezone (rvykydal)
+  Related: rhbz#1691319
+- Make sure rhsm.service is running at Anaconda startup (mkolman)
+  Related: rhbz#1691319
+- Replace SimpleQueue with Queue (vponcova)
+  Related: rhbz#1691319
+- Change fedora-welcome to rhel-welcome (bcl)
+  Related: rhbz#1691319
+- Make RHEL the default (fallback) product (vslavik)
+  Related: rhbz#1691319
+- Exclude blivet gui source from rpm_test (rvykydal)
+  Related: rhbz#1691319
+- Exclude dependencies for tests from RHEL-8 (jkonecny)
+  Related: rhbz#1691319
+- Update pykickstart version for rhel (rvykydal)
+  Related: rhbz#1691319
+- Use RHEL8 versions of commands (rvykydal)
+  Related: rhbz#1691319
+- Use RHEL8 kickstart handler (rvykydal)
+  Related: rhbz#1691319
+- Remove kickstart btrfs support (rvykydal)
+  Related: rhbz#1691319
+- Rebase to upstream 33.16 version (rvykydal)
+  Resolves: rhbz#1691319
+
 * Fri Mar 13 2020 Radek Vykydal <rvykydal@redhat.com> - 29.19.2.17-1
 - Make sure rhsm.service is running at Anaconda startup (mkolman)
   Resolves: rhbz#1805266
