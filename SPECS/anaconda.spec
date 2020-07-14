@@ -1,6 +1,6 @@
 Summary: Graphical system installer
 Name:    anaconda
-Version: 33.16.3.5
+Version: 33.16.3.11
 Release: 1%{?dist}
 License: GPLv2+ and MIT
 URL:     http://fedoraproject.org/wiki/Anaconda
@@ -11,12 +11,6 @@ URL:     http://fedoraproject.org/wiki/Anaconda
 # ./autogen.sh
 # make dist
 Source0: %{name}-%{version}.tar.bz2
-
-Patch100: centos-l10n.patch
-Patch101: 0001-disable-subscription-spoke.py
-Patch102: 0002-add-centos-background-color.patch
-#Patch103: 0003-disable-subscription-button.patch
-Patch104: 0004-add-centos-stream-product-definition.patch
 
 # Versions of required components (done so we make sure the buildrequires
 # match the requires versions of things).
@@ -153,6 +147,11 @@ Provides: anaconda-images = %{version}-%{release}
 Obsoletes: anaconda-runtime < %{version}-%{release}
 Provides: anaconda-runtime = %{version}-%{release}
 Obsoletes: booty <= 0.107-1
+
+# native i686 installations are not supported on RHEL8 and Anaconda
+# is not a i686 compatibility library, so building it for i686 does not
+# make sense
+ExcludeArch: i686
 
 %description core
 The anaconda-core package contains the program which was used to install your
@@ -372,6 +371,88 @@ desktop-file-install --dir=%{buildroot}%{_datadir}/applications %{buildroot}%{_d
 %{_prefix}/libexec/anaconda/dd_*
 
 %changelog
+* Thu Jul 02 2020 Radek Vykydal <rvykydal@redhat.com> - 33.16.3.11-1
+- Fix displaying of empty software group description (rvykydal)
+  Resolves: rhbz#1812061
+- Fix software spoke message when source changes (mkolman)
+  Resolves: rhbz#1788458
+
+* Mon Jun 29 2020 Radek Vykydal <rvykydal@redhat.com> - 33.16.3.10-1
+- Fix RHSM HTTP proxy configuration crash in the GUI (mkolman)
+  Resolves: rhbz#1849792
+- subscription: Handle cases where CDN should not be the default (mkolman)
+  Related: rhbz#1845605
+- subscription: Set DNF payload source via config file option (mkolman)
+  Related: rhbz#1845605
+- subscription: Manual CDN selection support (mkolman)
+  Related: rhbz#1845605
+- subscription: Handle source switching at registration/unregistration
+  (mkolman)
+  Related: rhbz#1845605
+- subscription: Introduce the default_source configuration option (mkolman)
+  Related: rhbz#1845605
+- network: do not enforce network standalone spoke on default source (rvykydal)
+  Resolves: rhbz#1848069
+- Don't mount DBus sources at /run/install/source (vponcova)
+  Resolves: rhbz#1851037
+
+* Thu Jun 25 2020 Radek Vykydal <rvykydal@redhat.com> - 33.16.3.9-1
+- network: fix obtaining of s390 options of a wired connection (rvykydal)
+  Resolves: rhbz#1850199
+- Always specify the boot disk (vponcova)
+  Resolves: rhbz#1630299
+- Remove the workaround with LD_PRELOAD (vponcova)
+  Resolves: rhbz#1843533
+- Exclude stderr from returned output when executing powerpc-utils tools
+  (javierm)
+  Related: rhbz#1847604
+- Rename function for a simple check for DNF repository (jkonecny)
+  Related: rhbz#1849093
+- Add tests for verify_valid_installtree function (jkonecny)
+  Related: rhbz#1849093
+- Move verify_valid_installtree to source module utils (jkonecny)
+  Related: rhbz#1849093
+- Do not test if repo is valid based on .treeinfo file (jkonencny)
+  Resolves: rhbz#1849093
+- Add test for NFS URL with ISO in path (jkonecny)
+  Related: rhbz#1849083
+- Fix issue when NFS path is pointing directly to ISO (jkonencny)
+  Resolves: rhbz#1849083
+
+* Tue Jun 23 2020 Radek Vykydal <rvykydal@redhat.com> - 33.16.3.8-1
+- Move Subscription spoke under Software (vslavik)
+  Resolves: rhbz#1845493
+- Fix hiding of network device activation switch (rvykydal)
+  Resolves: rhbz#1628521
+
+* Mon Jun 22 2020 Radek Vykydal <rvykydal@redhat.com> - 33.16.3.7-1
+- Fix wireless network configuration on get_ssid() returning None (rvykydal)
+  Resolves: rhbz#1847681
+- Relabel whole /etc instead of only some parts (vslavik)
+  Related: rhbz#1775975
+  Related: rhbz#1834189
+- Clean up lists of files and directories to relabel (vslavik)
+  Related: rhbz#1775975
+  Related: rhbz#1834189
+- Fix spanish translations (rvykydal)
+  Resolves: rhbz#1847977
+
+* Mon Jun 15 2020 Radek Vykydal <rvykydal@redhat.com> - 33.16.3.6-1
+- Fix regression reading kernel list when collecting configurations (jkonecny)
+  Resolves: rhbz#1846156
+- Prevent crash on unregistration (mkolman)
+  Resolves: rhbz#1845962
+- Check Subscription module is available before use in payload code (mkolman)
+  Related: rhbz#1845605
+- Fix updating of user gid/uid value checkbox in gui (rvykydal)
+  Related: rhbz#1844386
+- Fix crash on user uid/gid unchecked in gui (rvykydal)
+  Resolves: rhbz#1844386
+- Fix passing of arguments when creating dracut arguments for FCoE (rvykydal)
+  Resolves: rhbz#1843741
+- Do not build Anaconda on i686 (mkolman)
+  Related: rhbz#1691319
+
 * Thu Jun 04 2020 Radek Vykydal <rvykydal@redhat.com> - 33.16.3.5-1
 - Don't use data.method.proxy (vponcova)
   Related: rhbz#1691319
