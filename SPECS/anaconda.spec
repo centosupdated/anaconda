@@ -1,6 +1,6 @@
 Summary: Graphical system installer
 Name:    anaconda
-Version: 33.16.3.17
+Version: 33.16.3.18
 Release: 1%{?dist}
 License: GPLv2+ and MIT
 URL:     http://fedoraproject.org/wiki/Anaconda
@@ -11,8 +11,6 @@ URL:     http://fedoraproject.org/wiki/Anaconda
 # ./autogen.sh
 # make dist
 Source0: %{name}-%{version}.tar.bz2
-
-Patch104: 0001-Add-product-data-for-CentOS-Stream.patch
 
 # Versions of required components (done so we make sure the buildrequires
 # match the requires versions of things).
@@ -266,9 +264,6 @@ runtime on NFS/HTTP/FTP servers or local disks.
 %prep
 %autosetup -p 1
 
-# debranding
-sed -e 's/RHEL/CentOS/' -i po/*.po
-
 %build
 # use actual build-time release number, not tarball creation time release number
 %configure ANACONDA_RELEASE=%{release}
@@ -371,6 +366,15 @@ desktop-file-install --dir=%{buildroot}%{_datadir}/applications %{buildroot}%{_d
 %{_prefix}/libexec/anaconda/dd_*
 
 %changelog
+* Wed Aug 12 2020 Radek Vykydal <rvykydal@redhat.com> - 33.16.3.18-1
+- subscription: Only restart payload when needed (mkolman)
+  Resolves: rhbz#1861351
+- Reset the state of the custom partitioning spoke (vponcova)
+  Resolves: rhbz#1868330
+- network: fix parsing of hostname from ip= if mac is defined in dhcp
+  (rvykydal)
+  Resolves: rhbz#1852560
+
 * Thu Aug 06 2020 Radek Vykydal <rvykydal@redhat.com> - 33.16.3.17-1
 - Revert root password spoke to 8.2 behavior (vslavik)
   Resolves: rhbz#1851220
