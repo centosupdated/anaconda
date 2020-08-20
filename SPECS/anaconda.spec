@@ -1,6 +1,6 @@
 Summary: Graphical system installer
 Name:    anaconda
-Version: 33.16.3.18
+Version: 33.16.3.19
 Release: 1%{?dist}
 License: GPLv2+ and MIT
 URL:     http://fedoraproject.org/wiki/Anaconda
@@ -11,9 +11,6 @@ URL:     http://fedoraproject.org/wiki/Anaconda
 # ./autogen.sh
 # make dist
 Source0: %{name}-%{version}.tar.bz2
-
-# https://github.com/rhinstaller/anaconda/pull/2689
-Patch104: 0001-Add-product-data-for-CentOS-Stream.patch
 
 # Versions of required components (done so we make sure the buildrequires
 # match the requires versions of things).
@@ -267,9 +264,6 @@ runtime on NFS/HTTP/FTP servers or local disks.
 %prep
 %autosetup -p 1
 
-# debranding
-sed -e 's/RHEL/CentOS/' -i po/*.po
-
 %build
 # use actual build-time release number, not tarball creation time release number
 %configure ANACONDA_RELEASE=%{release}
@@ -372,6 +366,10 @@ desktop-file-install --dir=%{buildroot}%{_datadir}/applications %{buildroot}%{_d
 %{_prefix}/libexec/anaconda/dd_*
 
 %changelog
+* Wed Aug 19 2020 Radek Vykydal <rvykydal@redhat.com> - 33.16.3.19-1
+- Propagate verify_ssl to RHSM (mkolman)
+  Resolves: rhbz#1858126
+
 * Wed Aug 12 2020 Radek Vykydal <rvykydal@redhat.com> - 33.16.3.18-1
 - subscription: Only restart payload when needed (mkolman)
   Resolves: rhbz#1861351
