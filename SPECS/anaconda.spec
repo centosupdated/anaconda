@@ -12,6 +12,9 @@ URL:     http://fedoraproject.org/wiki/Anaconda
 # make dist
 Source0: %{name}-%{version}.tar.bz2
 
+# https://github.com/rhinstaller/anaconda/pull/2689
+Patch104: 0001-Add-product-data-for-CentOS-Stream.patch
+
 # Versions of required components (done so we make sure the buildrequires
 # match the requires versions of things).
 
@@ -263,6 +266,9 @@ runtime on NFS/HTTP/FTP servers or local disks.
 
 %prep
 %autosetup -p 1
+
+# debranding
+sed -e 's/RHEL/CentOS/' -i po/*.po
 
 %build
 # use actual build-time release number, not tarball creation time release number
