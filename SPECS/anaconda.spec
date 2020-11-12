@@ -1,7 +1,7 @@
 Summary: Graphical system installer
 Name:    anaconda
 Version: 33.16.3.26
-Release: 2%{?dist}
+Release: 2%{?dist}.centos
 License: GPLv2+ and MIT
 URL:     http://fedoraproject.org/wiki/Anaconda
 
@@ -13,6 +13,7 @@ URL:     http://fedoraproject.org/wiki/Anaconda
 Source0: %{name}-%{version}.tar.bz2
 
 Patch1: 0001-network-do-not-crash-on-infiniband-devices-activated.patch
+Patch99: 0002-CentOS-disable-cdn-radiobutton.patch
 
 # Versions of required components (done so we make sure the buildrequires
 # match the requires versions of things).
