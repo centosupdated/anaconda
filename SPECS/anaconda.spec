@@ -1,6 +1,6 @@
 Summary: Graphical system installer
 Name:    anaconda
-Version: 33.16.4.12
+Version: 33.16.4.13
 Release: 1%{?dist}
 License: GPLv2+ and MIT
 URL:     http://fedoraproject.org/wiki/Anaconda
@@ -11,13 +11,6 @@ URL:     http://fedoraproject.org/wiki/Anaconda
 # ./autogen.sh
 # make dist
 Source0: %{name}-%{version}.tar.bz2
-
-# https://github.com/rhinstaller/anaconda/pull/3014
-Patch10001: 0001-Add-CentOS-Stream-config.patch
-
-# https://github.com/rhinstaller/anaconda/pull/3020
-Patch10002: 0002-Fix-CDN-button-visibility.patch
-
 
 # Versions of required components (done so we make sure the buildrequires
 # match the requires versions of things).
@@ -272,9 +265,6 @@ runtime on NFS/HTTP/FTP servers or local disks.
 %prep
 %autosetup -p 1
 
-# debranding
-sed -e 's/RHEL/CentOS/' -i po/*.po
-
 %build
 # use actual build-time release number, not tarball creation time release number
 %configure ANACONDA_RELEASE=%{release}
@@ -377,6 +367,10 @@ desktop-file-install --dir=%{buildroot}%{_datadir}/applications %{buildroot}%{_d
 %{_prefix}/libexec/anaconda/dd_*
 
 %changelog
+* Mon Mar 15 2021 Radek Vykydal <rvykydal@redhat.com> - 33.16.4.13-1
+- ostree: ignore exit code 65 for systemd-tmpfiles (christian)
+  Resolves: rhbz#1935648
+
 * Fri Mar 05 2021 Radek Vykydal <rvykydal@redhat.com> - 33.16.4.12-1
 - Pull in new translations (rvykydal)
   Related: rhbz#1899672
