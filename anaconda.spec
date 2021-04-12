@@ -1,7 +1,7 @@
 Summary: Graphical system installer
 Name:    anaconda
 Version: 34.24.8
-Release: 1%{?dist}
+Release: 2%{?dist}
 License: GPLv2+ and MIT
 URL:     http://fedoraproject.org/wiki/Anaconda
 
@@ -21,6 +21,7 @@ Source0: %{name}-%{version}.tar.bz2
 Patch0: 0001-Revert-Remove-support-for-boot-arguments-without-ins.patch
 Patch1: 0002-Revert-Do-not-support-no-inst.-Anaconda-boot-args-in.patch
 Patch2: 0003-Do-not-require-inst.-prefixes-for-Anaconda-boot-argu.patch
+Patch3: 0004-Make-sure-rhsm.service-is-running-at-Anaconda-startu.patch
 %endif
 
 # Versions of required components (done so we make sure the buildrequires
@@ -419,6 +420,11 @@ desktop-file-install --dir=%{buildroot}%{_datadir}/applications %{buildroot}%{_d
 %{_prefix}/libexec/anaconda/dd_*
 
 %changelog
+
+* Mon Apr 12 2021 Radek Vykydal <rvykydal@redhat.com> - 34.24.8-2
+- Make sure rhsm.service is running at Anaconda startup (vponcova)
+  Resolves: rhbz#1948371
+
 * Wed Mar 31 2021 Martin Kolman <mkolman@redhat.com> - 34.24.8-1
 - ostree: ignore exit code 65 for systemd-tmpfiles (vponcova)
 - Turn off wrapping of the scale values (vponcova)
