@@ -1,7 +1,7 @@
 Summary: Graphical system installer
 Name:    anaconda
 Version: 33.16.4.15
-Release: 1%{?dist}
+Release: 1%{?dist}.0.1
 License: GPLv2+ and MIT
 URL:     http://fedoraproject.org/wiki/Anaconda
 
@@ -12,11 +12,14 @@ URL:     http://fedoraproject.org/wiki/Anaconda
 # make dist
 Source0: %{name}-%{version}.tar.bz2
 
-# https://github.com/rhinstaller/anaconda/pull/3014
+# https://github.com/rhinstaller/anaconda/pull/3315
 Patch10001: 0001-Add-CentOS-Stream-config.patch
 
 # https://github.com/rhinstaller/anaconda/pull/3020
 Patch10002: 0002-Fix-CDN-button-visibility.patch
+
+# https://github.com/rhinstaller/anaconda/pull/3313
+Patch10003: 0003-Add-base-repo-name-for-CentOS-Stream-after-repositor.patch
 
 
 # Versions of required components (done so we make sure the buildrequires

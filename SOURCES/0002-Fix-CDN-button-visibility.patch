@@ -1,7 +1,7 @@
-From 9efb90902967e207bdca8ac61ab92de54fbae9fe Mon Sep 17 00:00:00 2001
+From c7a02a91a28e848ffc2a656009fc699c15541ca6 Mon Sep 17 00:00:00 2001
 From: Martin Kolman <mkolman@redhat.com>
 Date: Fri, 11 Sep 2020 15:27:59 +0200
-Subject: [PATCH 2/2] Fix CDN button visibility
+Subject: [PATCH 2/3] Fix CDN button visibility
 
 Only show the Red Hat CDN button if the Subscription
 module appears to be running. To achieve that, we do
@@ -52,5 +52,5 @@ index 6aab9b387a..d0d4da72b9 100644
          # Get the current source.
          source_proxy = self.payload.get_source_proxy()
 -- 
-2.29.2
+2.30.2
 
