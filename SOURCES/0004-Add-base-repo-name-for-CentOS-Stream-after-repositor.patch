@@ -1,7 +1,7 @@
-From 17f03eed5904dbc91423e5893279906efcbff091 Mon Sep 17 00:00:00 2001
+From b1772cf9f055b0ad2ad253f9f54f64627aa8ba6f Mon Sep 17 00:00:00 2001
 From: Jiri Konecny <jkonecny@redhat.com>
 Date: Mon, 26 Apr 2021 18:41:43 +0200
-Subject: [PATCH 3/3] Add base repo name for CentOS Stream after repository
+Subject: [PATCH 4/4] Add base repo name for CentOS Stream after repository
  renaming
 
 CentOS Stream renamed the repository to make everything consistent. For that we

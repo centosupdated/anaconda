@@ -1,7 +1,7 @@
-From c7a02a91a28e848ffc2a656009fc699c15541ca6 Mon Sep 17 00:00:00 2001
+From a93b04f012cd0e9f6b78499c3434a1018c2a2984 Mon Sep 17 00:00:00 2001
 From: Martin Kolman <mkolman@redhat.com>
 Date: Fri, 11 Sep 2020 15:27:59 +0200
-Subject: [PATCH 2/3] Fix CDN button visibility
+Subject: [PATCH 3/4] Fix CDN button visibility
 
 Only show the Red Hat CDN button if the Subscription
 module appears to be running. To achieve that, we do
