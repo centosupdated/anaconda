@@ -1,7 +1,7 @@
 Summary: Graphical system installer
 Name:    anaconda
-Version: 34.24.8
-Release: 3%{?dist}
+Version: 34.25.0.1
+Release: 1%{?dist}
 License: GPLv2+ and MIT
 URL:     http://fedoraproject.org/wiki/Anaconda
 
@@ -11,18 +11,6 @@ URL:     http://fedoraproject.org/wiki/Anaconda
 # ./autogen.sh
 # make dist
 Source0: %{name}-%{version}.tar.bz2
-
-# TODO: Remove this as soon as rhbz#1907566 will be solved!
-# These patches will disable requirement of inst. prefix for RHEL-9.
-# We need these to avoid beaker breakage see rhbz#1907566 for more info.
-# Patches are generated from last three commits on:
-# https://github.com/jkonecny12/anaconda/tree/master-add-patches-to-allow-no-inst-prefix
-%if 0%{?rhel} == 9
-Patch0: 0001-Revert-Remove-support-for-boot-arguments-without-ins.patch
-Patch1: 0002-Revert-Do-not-support-no-inst.-Anaconda-boot-args-in.patch
-Patch2: 0003-Do-not-require-inst.-prefixes-for-Anaconda-boot-argu.patch
-Patch3: 0004-Make-sure-rhsm.service-is-running-at-Anaconda-startu.patch
-%endif
 
 # Versions of required components (done so we make sure the buildrequires
 # match the requires versions of things).
@@ -420,6 +408,10 @@ desktop-file-install --dir=%{buildroot}%{_datadir}/applications %{buildroot}%{_d
 %{_prefix}/libexec/anaconda/dd_*
 
 %changelog
+* Tue May 04 2021 Radek Vykydal <rvykydal@redhat.com> - 34.25.0.1-1
+- Remove support for boot arguments without the "inst." prefix (jkonecny)
+  Resolves: rhbz#1947376
+
 * Thu Apr 15 2021 Mohan Boddu <mboddu@redhat.com> - 34.24.8-3
 - Rebuilt for RHEL 9 BETA on Apr 15th 2021. Related: rhbz#1947937
 
