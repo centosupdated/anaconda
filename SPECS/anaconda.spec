@@ -1,7 +1,7 @@
 Summary: Graphical system installer
 Name:    anaconda
-Version: 33.16.4.15
-Release: 1%{?dist}.0.2
+Version: 33.16.5.1
+Release: 1%{?dist}
 License: GPLv2+ and MIT
 URL:     http://fedoraproject.org/wiki/Anaconda
 
@@ -11,17 +11,6 @@ URL:     http://fedoraproject.org/wiki/Anaconda
 # ./autogen.sh
 # make dist
 Source0: %{name}-%{version}.tar.bz2
-
-# https://github.com/rhinstaller/anaconda/pull/3315
-Patch10001: 0001-Add-CentOS-Stream-config.patch
-Patch10002: 0002-Enable-closest-mirror-in-CentOS-Stream-config.patch
-
-# https://github.com/rhinstaller/anaconda/pull/3020
-Patch10003: 0003-Fix-CDN-button-visibility.patch
-
-# https://github.com/rhinstaller/anaconda/pull/3313
-Patch10004: 0004-Add-base-repo-name-for-CentOS-Stream-after-repositor.patch
-
 
 # Versions of required components (done so we make sure the buildrequires
 # match the requires versions of things).
@@ -276,9 +265,6 @@ runtime on NFS/HTTP/FTP servers or local disks.
 %prep
 %autosetup -p 1
 
-# debranding
-sed -e 's/RHEL/CentOS/' -i po/*.po
-
 %build
 # use actual build-time release number, not tarball creation time release number
 %configure ANACONDA_RELEASE=%{release}
@@ -381,6 +367,29 @@ desktop-file-install --dir=%{buildroot}%{_datadir}/applications %{buildroot}%{_d
 %{_prefix}/libexec/anaconda/dd_*
 
 %changelog
+* Wed May 19 2021 Radek Vykydal <rvykydal@redhat.com> - 33.16.5.1-1
+- subscription: allow dates in ISO 8601 format (ptoscano)
+  Resolves: rhbz#1947445
+- Add RHEL-specific advice to X timeout message (vslavik)
+  Related: rhbz#1918702
+- Fix AskVNCSpoke call (vslavik)
+  Related: rhbz#1918702
+- Improve X startup error messages (vslavik)
+  Related: rhbz#1918702
+- Terminate X server after timeout and restore crash test handler (vslavik)
+  Related: rhbz#1918702
+- Reorganize control flow in startX (vslavik)
+  Related: rhbz#1918702
+- Handle SIGUSR1 correctly after Xorg timeout (vslavik)
+  Resolves: rhbz#1918702
+- Refactor minor details in startX (vslavik)
+  Related: rhbz#1918702
+- Add base repo name for CentOS Stream after repository renaming (jkonecny)
+  Resolves: rhbz#1946347
+- Avoid a race condition during Connect to Red Hat spoke initialization
+  (mkolman)
+  Resolves: rhbz#1950053
+
 * Wed Mar 24 2021 Radek Vykydal <rvykydal@redhat.com> - 33.16.4.15-1
 - network: clone connections from intramfs to persistent config (rvykydal)
   Resolves: rhbz#1910438
