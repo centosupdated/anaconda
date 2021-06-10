@@ -12,6 +12,13 @@ URL:     http://fedoraproject.org/wiki/Anaconda
 # make dist
 Source0: %{name}-%{version}.tar.bz2
 
+# https://github.com/rhinstaller/anaconda/pull/3315
+Patch10001: 0001-Add-CentOS-Stream-config.patch
+Patch10002: 0002-Enable-closest-mirror-in-CentOS-Stream-config.patch
+
+# https://github.com/rhinstaller/anaconda/pull/3020
+Patch10003: 0003-Fix-CDN-button-visibility.patch
+
 # Versions of required components (done so we make sure the buildrequires
 # match the requires versions of things).
 
