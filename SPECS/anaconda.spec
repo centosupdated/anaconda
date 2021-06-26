@@ -379,7 +379,7 @@ desktop-file-install --dir=%{buildroot}%{_datadir}/applications %{buildroot}%{_d
 %{_prefix}/libexec/anaconda/dd_*
 
 %changelog
-* Fri Jun 25 2021 Neal Gompa <ngompa@centosproject.org> - 33.16.5.2-2
+* Sat Jun 26 2021 Neal Gompa <ngompa@centosproject.org> - 33.16.5.2-2
 - Add changes for CentOS Hyperscale spin
   + Re-enable Btrfs support
   + Add CentOS Stream Hyperscale config
