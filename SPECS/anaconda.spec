@@ -283,7 +283,12 @@ runtime on NFS/HTTP/FTP servers or local disks.
 
 %prep
 %autosetup -S git_am
-./autogen.sh
+
+# Regenerate autofoo
+autoreconf -fiv
+pushd widgets
+autoreconf -fiv
+popd
 
 %build
 # use actual build-time release number, not tarball creation time release number
