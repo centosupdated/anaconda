@@ -1,7 +1,7 @@
 From ab2ee2d89ed127fcd59326bec85a9404dbbaa425 Mon Sep 17 00:00:00 2001
 From: Michel Alexandre Salim <michel@michel-slm.name>
 Date: Tue, 16 Feb 2021 18:39:29 -0800
-Subject: [PATCH 20005/20005] [Storage] add btrfs_compression option
+Subject: [PATCH 20005/20006] [Storage] add btrfs_compression option
 
 This is a new option to allow specifying the compression algorithm and
 level for Btrfs filesystems. If set, it will be passed to Blivet and

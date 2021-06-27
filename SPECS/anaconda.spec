@@ -22,6 +22,7 @@ Patch20002: 20002-Define-the-updates-repositories-in-the-Anaconda-con.patch
 Patch20003: 20003-Revert-Remove-kickstart-btrfs-support.patch
 Patch20004: 20004-Add-product-configuration-for-CentOS-Stream-Hypersc.patch
 Patch20005: 20005-Storage-add-btrfs_compression-option.patch
+Patch20006: 20006-Change-rhel-welcome-to-centos-welcome.patch
 
 # Versions of required components (done so we make sure the buildrequires
 # match the requires versions of things).
@@ -55,6 +56,7 @@ Patch20005: 20005-Storage-add-btrfs_compression-option.patch
 BuildRequires: audit-libs-devel
 BuildRequires: libtool
 BuildRequires: gettext-devel >= %{gettextver}
+BuildRequires: git-core
 BuildRequires: gtk3-devel >= %{gtk3ver}
 BuildRequires: gtk-doc
 BuildRequires: gtk3-devel-docs >= %{gtk3ver}
@@ -275,7 +277,7 @@ options. This includes driver disks, kickstarts, and finding the anaconda
 runtime on NFS/HTTP/FTP servers or local disks.
 
 %prep
-%autosetup -p 1
+%autosetup -S git_am
 
 %build
 # use actual build-time release number, not tarball creation time release number
@@ -379,6 +381,9 @@ desktop-file-install --dir=%{buildroot}%{_datadir}/applications %{buildroot}%{_d
 %{_prefix}/libexec/anaconda/dd_*
 
 %changelog
+* Sun Jun 27 2021 Neal Gompa <ngompa@centosproject.org> - 33.16.5.2-3
+- Debrand the liveinst welcome widget
+
 * Sat Jun 26 2021 Neal Gompa <ngompa@centosproject.org> - 33.16.5.2-2
 - Add changes for CentOS Hyperscale spin
   + Re-enable Btrfs support
