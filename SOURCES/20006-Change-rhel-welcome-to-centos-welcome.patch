@@ -1,7 +1,7 @@
 From 32dede4a858792a6ff5ce57e4552ae42f35b17d3 Mon Sep 17 00:00:00 2001
 From: Neal Gompa <ngompa@centosproject.org>
 Date: Sun, 27 Jun 2021 17:46:23 -0400
-Subject: [PATCH 20006/20006] Change rhel-welcome to centos-welcome
+Subject: [PATCH 20006/20007] Change rhel-welcome to centos-welcome
 
 This is being used for CentOS Stream rather than
 Red Hat Enterprise Linux, so adjust accordingly.

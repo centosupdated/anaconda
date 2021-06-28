@@ -1,7 +1,7 @@
 From 5d5d1a7099537a0da7c5a54520d7474b4696d940 Mon Sep 17 00:00:00 2001
 From: Vendula Poncova <vponcova@redhat.com>
 Date: Fri, 27 Nov 2020 13:30:53 +0100
-Subject: [PATCH 20002/20006] Define the updates repositories in the Anaconda
+Subject: [PATCH 20002/20007] Define the updates repositories in the Anaconda
  configuration files (#1642513)
 
 Replace the enable_updates configuration option with the updates_repositories

@@ -1,7 +1,7 @@
 Summary: Graphical system installer
 Name:    anaconda
 Version: 33.16.5.2
-Release: 3%{?dist}
+Release: 4%{?dist}
 License: GPLv2+ and MIT
 URL:     http://fedoraproject.org/wiki/Anaconda
 
@@ -23,6 +23,7 @@ Patch20003: 20003-Revert-Remove-kickstart-btrfs-support.patch
 Patch20004: 20004-Add-product-configuration-for-CentOS-Stream-Hypersc.patch
 Patch20005: 20005-Storage-add-btrfs_compression-option.patch
 Patch20006: 20006-Change-rhel-welcome-to-centos-welcome.patch
+Patch20007: 20007-Add-support-for-detecting-the-Hyperscale-variant-in.patch
 
 # Versions of required components (done so we make sure the buildrequires
 # match the requires versions of things).
@@ -392,6 +393,9 @@ desktop-file-install --dir=%{buildroot}%{_datadir}/applications %{buildroot}%{_d
 %{_prefix}/libexec/anaconda/dd_*
 
 %changelog
+* Sun Jun 27 2021 Neal Gompa <ngompa@centosproject.org> - 33.16.5.2-4
+- Fix liveinst to be able to detect Hyperscale variant
+
 * Sun Jun 27 2021 Neal Gompa <ngompa@centosproject.org> - 33.16.5.2-3
 - Debrand the liveinst welcome widget
 

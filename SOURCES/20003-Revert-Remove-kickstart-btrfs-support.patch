@@ -1,7 +1,7 @@
 From 1a19890f66c6e746f3d6a9cd5c981946552e07a7 Mon Sep 17 00:00:00 2001
 From: Neal Gompa <ngompa@centosproject.org>
 Date: Fri, 14 May 2021 15:03:05 -0400
-Subject: [PATCH 20003/20006] Revert "Remove kickstart btrfs support"
+Subject: [PATCH 20003/20007] Revert "Remove kickstart btrfs support"
 
 Restore Btrfs support for Kickstart so system installations can
 use Btrfs and images can be built using Lorax with Btrfs as the

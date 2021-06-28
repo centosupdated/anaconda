@@ -1,7 +1,7 @@
 From 4ebcf9d422bef11bd5b50f421a4b30ed826d1cbb Mon Sep 17 00:00:00 2001
 From: Vladimir Slavik <vslavik@redhat.com>
 Date: Tue, 15 Sep 2020 09:57:58 +0200
-Subject: [PATCH 20001/20006] Import RPM certificates at end of installation
+Subject: [PATCH 20001/20007] Import RPM certificates at end of installation
 
 This adds code and a new config key for importing RPM certificates, and
 enables it for all of Fedora.
