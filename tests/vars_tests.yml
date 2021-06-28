@@ -1,0 +1,12 @@
+---
+# variables for tests.yml
+installation_logs:
+  - anaconda.log
+  - dbus.log
+  - dnf.librepo.log
+  - hawkey.log
+  - ifcfg.log
+  - packaging.log
+  - program.log
+  - storage.log
+local_artifacts: /tmp/artifacts

@@ -1,0 +1,12 @@
+{{ base_repo_command }}
+{{ "\n".join(repo_commands) }}
+{{ "\n".join(additional_repo_commands) }}
+lang en_US.UTF-8
+keyboard --vckeymap=us --xlayouts='us'
+rootpw --plaintext redhat
+timezone --utc Europe/Prague
+
+shutdown
+
+%packages
+%end

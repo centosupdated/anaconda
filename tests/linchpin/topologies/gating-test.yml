@@ -1,0 +1,18 @@
+---
+topology_name: gating-test
+resource_groups:
+    - resource_group_name: gating-test
+      resource_group_type: openstack
+      resource_definitions:
+        - name: "gating_test_runner"
+          role: os_server
+          flavor: m1.small
+          image: RHEL-8.0-x86_64-nightly-latest
+          count: 1
+          keypair: kstests
+          fip_pool: 10.8.240.0
+          networks:
+            - installer-jenkins-priv-network
+      credentials:
+        filename: clouds.yml
+        profile: ci-rhos

@@ -1,0 +1,3 @@
+---
+
+artifacts: "{{ lookup('env', 'TEST_ARTIFACTS')|default('./artifacts', true) }}"
