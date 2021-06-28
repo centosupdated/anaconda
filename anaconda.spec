@@ -1,6 +1,6 @@
 Summary: Graphical system installer
 Name:    anaconda
-Version: 34.25.0.9
+Version: 34.25.0.10
 Release: 1%{?dist}
 License: GPLv2+ and MIT
 URL:     http://fedoraproject.org/wiki/Anaconda
@@ -35,7 +35,7 @@ Source0: %{name}-%{version}.tar.bz2
 %define libxklavierver 5.4
 %define mehver 0.23-1
 %define nmver 1.0
-%define pykickstartver 3.32-1
+%define pykickstartver 3.32.2-1
 %define pypartedver 2.5-2
 %define pythonblivetver 1:3.3.3-1
 %define rpmver 4.10.0
@@ -407,6 +407,14 @@ desktop-file-install --dir=%{buildroot}%{_datadir}/applications %{buildroot}%{_d
 %{_prefix}/libexec/anaconda/dd_*
 
 %changelog
+* Mon Jun 28 2021 Radek Vykydal <rvykydal@redhat.com> - 34.25.0.10-1
+- Remove kickstart btrfs support (mkolman)
+  Related: rhbz#1961087
+- Use RHEL9 versions of commands from RHEL9 handler (mkolman)
+  Related: rhbz#1961087
+- Use RHEL 9 handler (mkolman)
+  Resolves: rhbz#1961087
+
 * Tue Jun 22 2021 Radek Vykydal <rvykydal@redhat.com> - 34.25.0.9-1
 - Update the pixel depth of xvnc server from 16 to 24 (rvykydal)
   Resolves: rhbz#1973607
