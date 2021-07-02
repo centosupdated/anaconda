@@ -12,6 +12,12 @@ URL:     http://fedoraproject.org/wiki/Anaconda
 # make dist
 Source0: %{name}-%{version}.tar.bz2
 
+# https://github.com/rhinstaller/anaconda/pull/3020
+Patch10001: 0001-Fix-CDN-button-visibility.patch
+
+# https://github.com/rhinstaller/anaconda/pull/3477
+Patch10002: 0002-Use-a-custom-stylesheet-to-define-RHEL-specific-styl.patch
+
 # Versions of required components (done so we make sure the buildrequires
 # match the requires versions of things).
 
