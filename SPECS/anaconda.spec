@@ -1,7 +1,7 @@
 Summary: Graphical system installer
 Name:    anaconda
 Version: 33.16.5.2
-Release: 4%{?dist}
+Release: 5%{?dist}
 License: GPLv2+ and MIT
 URL:     http://fedoraproject.org/wiki/Anaconda
 
@@ -13,7 +13,10 @@ URL:     http://fedoraproject.org/wiki/Anaconda
 Source0: %{name}-%{version}.tar.bz2
 
 # https://github.com/rhinstaller/anaconda/pull/3020
-Patch10003: 0003-Fix-CDN-button-visibility.patch
+Patch10001: 0001-Fix-CDN-button-visibility.patch
+
+# https://github.com/rhinstaller/anaconda/pull/3477
+Patch10002: 0002-Use-a-custom-stylesheet-to-define-RHEL-specific-styl.patch
 
 ## Hyperscale changes
 ### Cf. https://pagure.io/centos-sig-hyperscale/anaconda/commits/c8s-hs-v33.16.5.2
@@ -393,6 +396,9 @@ desktop-file-install --dir=%{buildroot}%{_datadir}/applications %{buildroot}%{_d
 %{_prefix}/libexec/anaconda/dd_*
 
 %changelog
+* Fri Jul 16 2021 Neal Gompa <ngompa@centosproject.org> - 33.16.5.2-5
+- Merge in refreshed patch stack from c8s
+
 * Sun Jun 27 2021 Neal Gompa <ngompa@centosproject.org> - 33.16.5.2-4
 - Fix liveinst to be able to detect Hyperscale variant
 
