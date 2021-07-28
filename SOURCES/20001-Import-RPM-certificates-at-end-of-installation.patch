@@ -1,4 +1,4 @@
-From 4ebcf9d422bef11bd5b50f421a4b30ed826d1cbb Mon Sep 17 00:00:00 2001
+From bc03f2abb2924bd22d7e8b4a3c2a5be5ae3e8463 Mon Sep 17 00:00:00 2001
 From: Vladimir Slavik <vslavik@redhat.com>
 Date: Tue, 15 Sep 2020 09:57:58 +0200
 Subject: [PATCH 20001/20007] Import RPM certificates at end of installation
@@ -37,10 +37,10 @@ index 824f4bb56..ab6c15bb6 100644
  [Security]
  # Enable SELinux usage in the installed system.
 diff --git a/data/product.d/centos-stream.conf b/data/product.d/centos-stream.conf
-index 723a48403..c8af2d2fe 100644
+index c9eefe8a6..0178bc9e4 100644
 --- a/data/product.d/centos-stream.conf
 +++ b/data/product.d/centos-stream.conf
-@@ -32,3 +32,5 @@ default_help_pages =
+@@ -34,3 +34,5 @@ custom_stylesheet = /usr/share/anaconda/pixmaps/redhat.css
  [Payload]
  enable_closest_mirror = True
  default_source = CLOSEST_MIRROR
@@ -83,18 +83,18 @@ index ab4cd900b..17d56b752 100644
 +# OS version in os-release file
 +OS_RELEASE_OS_VERSION = re.compile(r"VERSION_ID=[\"']?([0-9a-z._-]+)[\"']?")
 diff --git a/pyanaconda/core/util.py b/pyanaconda/core/util.py
-index 6fab33ed5..73c9d5ba3 100644
+index 825bb7260..16a0f6c6f 100644
 --- a/pyanaconda/core/util.py
 +++ b/pyanaconda/core/util.py
-@@ -47,6 +47,7 @@ from pyanaconda.core.constants import DRACUT_SHUTDOWN_EJECT, TRANSLATIONS_UPDATE
+@@ -45,6 +45,7 @@ from pyanaconda.core.process_watchers import WatchProcesses
+ from pyanaconda.core.constants import DRACUT_SHUTDOWN_EJECT, TRANSLATIONS_UPDATE_DIR, \
      IPMI_ABORTED, X_TIMEOUT, TAINT_HARDWARE_UNSUPPORTED, TAINT_SUPPORT_REMOVED, \
      WARNING_HARDWARE_UNSUPPORTED, WARNING_SUPPORT_REMOVED
- from pyanaconda.core.constants import SCREENSHOTS_DIRECTORY, SCREENSHOTS_TARGET_DIRECTORY
 +from pyanaconda.core.regexes import OS_RELEASE_OS_VERSION
  from pyanaconda.errors import RemovedModuleError
  
  from pyanaconda.anaconda_logging import program_log_lock
-@@ -1489,3 +1490,22 @@ def is_smt_enabled():
+@@ -1469,3 +1470,22 @@ def is_smt_enabled():
      except (IOError, ValueError):
          log.warning("Failed to detect SMT.")
          return False

@@ -1,4 +1,4 @@
-From 1a19890f66c6e746f3d6a9cd5c981946552e07a7 Mon Sep 17 00:00:00 2001
+From 39db82a878e3c60d4cd7e343a0110c933ebd6a37 Mon Sep 17 00:00:00 2001
 From: Neal Gompa <ngompa@centosproject.org>
 Date: Fri, 14 May 2021 15:03:05 -0400
 Subject: [PATCH 20003/20007] Revert "Remove kickstart btrfs support"

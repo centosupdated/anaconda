@@ -1,7 +1,7 @@
 Summary: Graphical system installer
 Name:    anaconda
-Version: 33.16.5.2
-Release: 5%{?dist}
+Version: 33.16.5.3
+Release: 2%{?dist}
 License: GPLv2+ and MIT
 URL:     http://fedoraproject.org/wiki/Anaconda
 
@@ -12,11 +12,8 @@ URL:     http://fedoraproject.org/wiki/Anaconda
 # make dist
 Source0: %{name}-%{version}.tar.bz2
 
-# https://github.com/rhinstaller/anaconda/pull/3020
-Patch10001: 0001-Fix-CDN-button-visibility.patch
-
 # https://github.com/rhinstaller/anaconda/pull/3477
-Patch10002: 0002-Use-a-custom-stylesheet-to-define-RHEL-specific-styl.patch
+Patch10001: 0001-Use-a-custom-stylesheet-to-define-CentOS-specific-st.patch
 
 ## Hyperscale changes
 ### Cf. https://pagure.io/centos-sig-hyperscale/anaconda/commits/c8s-hs-v33.16.5.2
@@ -124,7 +121,8 @@ Requires: python3-systemd
 Requires: python3-productmd
 Requires: python3-dasbus >= %{dasbusver}
 Requires: flatpak-libs
-%if 0%{?rhel}
+# https://github.com/rhinstaller/anaconda/pull/3534
+%if %{defined rhel} && %{undefined centos}
 Requires: python3-syspurpose
 Requires: subscription-manager >= 1.26
 %endif
@@ -396,21 +394,28 @@ desktop-file-install --dir=%{buildroot}%{_datadir}/applications %{buildroot}%{_d
 %{_prefix}/libexec/anaconda/dd_*
 
 %changelog
-* Fri Jul 16 2021 Neal Gompa <ngompa@centosproject.org> - 33.16.5.2-5
-- Merge in refreshed patch stack from c8s
-
-* Sun Jun 27 2021 Neal Gompa <ngompa@centosproject.org> - 33.16.5.2-4
-- Fix liveinst to be able to detect Hyperscale variant
-
-* Sun Jun 27 2021 Neal Gompa <ngompa@centosproject.org> - 33.16.5.2-3
-- Debrand the liveinst welcome widget
-
-* Sat Jun 26 2021 Neal Gompa <ngompa@centosproject.org> - 33.16.5.2-2
+* Wed Jul 28 2021 Neal Gompa <ngompa@centosproject.org> - 33.16.5.3-2
 - Add changes for CentOS Hyperscale spin
   + Re-enable Btrfs support
   + Add CentOS Stream Hyperscale config
   + Backport improvements for managing default repositories
   + Backport support for zstd compression for Btrfs
+  + Debrand the liveinst welcome widget
+  + Add support for Hyperscale variant in liveinst
+
+* Thu Jul 01 2021 Radek Vykydal <rvykydal@redhat.com> - 33.16.5.3-1
+- Check source type directly, not via DBus (mkolman)
+  Resolves: rhbz#1941578
+- Remove autostep functionality (vslavik)
+  Resolves: rhbz#1976913
+- Make it possible to skip install time Insights errors (mkolman)
+  Resolves: rhbz#1931069
+- Fix CDN button visibility (mkolman)
+  Resolves: rhbz#1903178
+- network: do not bind virtual devices to mac (rvykydal)
+  Resolves: rhbz#1963834
+- Add a log message for successful installation (vslavik)
+  Resolves: rhbz#1949487
 
 * Mon May 24 2021 Radek Vykydal <rvykydal@redhat.com> - 33.16.5.2-1
 - Use modinfo to check ko before modprobe (t.feng94)

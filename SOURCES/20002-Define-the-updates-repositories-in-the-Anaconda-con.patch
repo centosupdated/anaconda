@@ -1,4 +1,4 @@
-From 5d5d1a7099537a0da7c5a54520d7474b4696d940 Mon Sep 17 00:00:00 2001
+From 1ca30ca30dbb5b19139d6ce5bfc9560dea089ebf Mon Sep 17 00:00:00 2001
 From: Vendula Poncova <vponcova@redhat.com>
 Date: Fri, 27 Nov 2020 13:30:53 +0100
 Subject: [PATCH 20002/20007] Define the updates repositories in the Anaconda
@@ -109,7 +109,7 @@ index 4cc2c0244..de521e009 100644
      @property
      def enabled_repositories_from_treeinfo(self):
 diff --git a/pyanaconda/core/constants.py b/pyanaconda/core/constants.py
-index 9c56068e9..3f0abea3f 100644
+index f6b433062..b413a55fd 100644
 --- a/pyanaconda/core/constants.py
 +++ b/pyanaconda/core/constants.py
 @@ -63,10 +63,6 @@ DEFAULT_REPOS = [productName.split('-')[0].lower(),
