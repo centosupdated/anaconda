@@ -1,7 +1,7 @@
 Summary: Graphical system installer
 Name:    anaconda
-Version: 33.16.5.2
-Release: 1%{?dist}.0.1
+Version: 33.16.5.3
+Release: 1%{?dist}
 License: GPLv2+ and MIT
 URL:     http://fedoraproject.org/wiki/Anaconda
 
@@ -11,12 +11,6 @@ URL:     http://fedoraproject.org/wiki/Anaconda
 # ./autogen.sh
 # make dist
 Source0: %{name}-%{version}.tar.bz2
-
-# https://github.com/rhinstaller/anaconda/pull/3020
-Patch10001: 0001-Fix-CDN-button-visibility.patch
-
-# https://github.com/rhinstaller/anaconda/pull/3477
-Patch10002: 0002-Use-a-custom-stylesheet-to-define-RHEL-specific-styl.patch
 
 # Versions of required components (done so we make sure the buildrequires
 # match the requires versions of things).
@@ -107,7 +101,7 @@ Requires: python3-systemd
 Requires: python3-productmd
 Requires: python3-dasbus >= %{dasbusver}
 Requires: flatpak-libs
-%if %{defined rhel} && %{undefined centos}
+%if 0%{?rhel}
 Requires: python3-syspurpose
 Requires: subscription-manager >= 1.26
 %endif
@@ -373,6 +367,20 @@ desktop-file-install --dir=%{buildroot}%{_datadir}/applications %{buildroot}%{_d
 %{_prefix}/libexec/anaconda/dd_*
 
 %changelog
+* Thu Jul 01 2021 Radek Vykydal <rvykydal@redhat.com> - 33.16.5.3-1
+- Check source type directly, not via DBus (mkolman)
+  Resolves: rhbz#1941578
+- Remove autostep functionality (vslavik)
+  Resolves: rhbz#1976913
+- Make it possible to skip install time Insights errors (mkolman)
+  Resolves: rhbz#1931069
+- Fix CDN button visibility (mkolman)
+  Resolves: rhbz#1903178
+- network: do not bind virtual devices to mac (rvykydal)
+  Resolves: rhbz#1963834
+- Add a log message for successful installation (vslavik)
+  Resolves: rhbz#1949487
+
 * Mon May 24 2021 Radek Vykydal <rvykydal@redhat.com> - 33.16.5.2-1
 - Use modinfo to check ko before modprobe (t.feng94)
   Resolves: rhbz#1577544
