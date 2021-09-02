@@ -1,7 +1,0 @@
----
-# prepare test runner
-- hosts: gating_test_runner
-  become: true
-
-  roles:
-    - prepare-test-runner
