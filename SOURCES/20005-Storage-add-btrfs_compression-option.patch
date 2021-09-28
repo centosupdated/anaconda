@@ -1,4 +1,4 @@
-From c45667cb27c72293ebb16ae11350af2715d6a93b Mon Sep 17 00:00:00 2001
+From 0c0fa70924336d66faaf1923ad21a3a447fe0601 Mon Sep 17 00:00:00 2001
 From: Michel Alexandre Salim <michel@michel-slm.name>
 Date: Tue, 16 Feb 2021 18:39:29 -0800
 Subject: [PATCH 20005/20007] [Storage] add btrfs_compression option
@@ -19,14 +19,14 @@ Default this to None, but set it to "zstd:1" for CentOS Stream Hyperscale.
  5 files changed, 18 insertions(+), 1 deletion(-)
 
 diff --git a/anaconda.spec.in b/anaconda.spec.in
-index b5c3b7824..0f0f904a5 100644
+index 86e576819..7e443c580 100644
 --- a/anaconda.spec.in
 +++ b/anaconda.spec.in
 @@ -35,6 +35,7 @@ Source0: %{name}-%{version}.tar.bz2
  %define nmver 1.0
  %define pykickstartver 3.16.11-1
  %define pypartedver 2.5-2
-+%define pythonblivetver 1:3.2.2-11
++%define pythonblivetver 1:3.4.0-1
  %define rpmver 4.10.0
  %define simplelinever 1.1-1
  %define utillinuxver 2.15.1
@@ -34,7 +34,7 @@ index b5c3b7824..0f0f904a5 100644
  Summary: Core of the Anaconda installer
  Requires: python3-libs
  Requires: python3-dnf >= %{dnfver}
--Requires: python3-blivet >= 1:3.2.2-1
+-Requires: python3-blivet >= 1:3.4.0-1
 +Requires: python3-blivet >= %{pythonblivetver}
  Requires: python3-blockdev >= %{libblockdevver}
  Requires: python3-meh >= %{mehver}
@@ -100,5 +100,5 @@ index cb2488a31..6b2838ead 100644
      # Platform class setup depends on flags, re-initialize it.
      platform.update_from_flags()
 -- 
-2.31.1
+2.32.0
 

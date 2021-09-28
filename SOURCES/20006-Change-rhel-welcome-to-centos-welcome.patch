@@ -1,4 +1,4 @@
-From 31f9517e68e40e2d3e73dda4c6dfced3b106a5f1 Mon Sep 17 00:00:00 2001
+From 4a619d0f0b629929fdd3c639f7475e69a09ef045 Mon Sep 17 00:00:00 2001
 From: Neal Gompa <ngompa@centosproject.org>
 Date: Sun, 27 Jun 2021 17:46:23 -0400
 Subject: [PATCH 20006/20007] Change rhel-welcome to centos-welcome
@@ -110,5 +110,5 @@ index 7b6df634f..eda6399d8 100755
  Gtk.Settings.get_default().gtk_application_prefer_dark_theme = true;
  
 -- 
-2.31.1
+2.32.0
 

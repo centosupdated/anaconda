@@ -1,4 +1,4 @@
-From 1ca30ca30dbb5b19139d6ce5bfc9560dea089ebf Mon Sep 17 00:00:00 2001
+From 4e37dd06b9a21ec2ff92171751e764cf040094b5 Mon Sep 17 00:00:00 2001
 From: Vendula Poncova <vponcova@redhat.com>
 Date: Fri, 27 Nov 2020 13:30:53 +0100
 Subject: [PATCH 20002/20007] Define the updates repositories in the Anaconda
@@ -154,5 +154,5 @@ index d0d4da72b..a5d89e1c2 100644
          else:
              really_hide(self._updates_box)
 -- 
-2.31.1
+2.32.0
 

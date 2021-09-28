@@ -1,4 +1,4 @@
-From 5f643e473c98246f947fbeea566e2ddc8bae4e32 Mon Sep 17 00:00:00 2001
+From d9c16ae9bc72ecf714d793e67ae7fd9e280a41ad Mon Sep 17 00:00:00 2001
 From: Neal Gompa <ngompa@centosproject.org>
 Date: Sat, 26 Jun 2021 08:21:49 -0400
 Subject: [PATCH 20004/20007] Add product configuration for CentOS Stream
@@ -48,5 +48,5 @@ index 000000000..88979adb5
 +    epel-next
 +    powertools
 -- 
-2.31.1
+2.32.0
 
