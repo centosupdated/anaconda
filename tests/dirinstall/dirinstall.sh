@@ -13,9 +13,9 @@ source ./repositories
 TEST_KICKSTART=./ks.dirinstall.cfg
 
 # Dump URLs of installation repositories found in local repositories whose names are configured in 'repositories' file
-echo "url --metalink=$(dnf repoinfo $BASE_REPO | grep ^Repo-metalink | cut -d: -f2- | sed 's/^ *//')" > ${KICKSTART_PATH}
+echo "url --url=$(dnf repoinfo $BASE_REPO | grep ^Repo-baseurl | cut -d: -f2- | sed 's/^ *//')" > ${KICKSTART_PATH}
 for repo in $REPOS; do
-    echo "repo --name=$repo --metalink=$(dnf repoinfo $repo | grep ^Repo-metalink | cut -d: -f2- | sed 's/^ *//')" >> ${KICKSTART_PATH}
+    echo "repo --name=$repo --baseurl=$(dnf repoinfo $repo | grep ^Repo-baseurl | cut -d: -f2- | sed 's/^ *//')" >> ${KICKSTART_PATH}
 done
 
 cat ${TEST_KICKSTART} >> ${KICKSTART_PATH}
