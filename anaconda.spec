@@ -1,6 +1,6 @@
 Summary: Graphical system installer
 Name:    anaconda
-Version: 34.25.0.21
+Version: 34.25.0.22
 Release: 1%{?dist}
 License: GPLv2+ and MIT
 URL:     http://fedoraproject.org/wiki/Anaconda
@@ -407,6 +407,12 @@ desktop-file-install --dir=%{buildroot}%{_datadir}/applications %{buildroot}%{_d
 %{_prefix}/libexec/anaconda/dd_*
 
 %changelog
+* Thu Dec 02 2021 Martin Kolman <mkolman@redhat.com> - 34.25.0.22-1
+- Add base repo name for CentOS Stream after repository renaming (jkonecny)
+  Resolves: rhbz#1955331
+- The OPAL compatibility with XFS features is mandatory (vponcova)
+  Resolves: rhbz#2008792
+
 * Fri Nov 26 2021 Radek Vykydal <rvykydal@redhat.com> - 34.25.0.21-1
 - Wait for all background threads to finish before filling installation task
   queue (mkolman)
