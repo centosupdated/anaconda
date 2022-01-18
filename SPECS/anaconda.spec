@@ -1,7 +1,7 @@
 Summary: Graphical system installer
 Name:    anaconda
 Version: 34.25.0.24
-Release: 1%{?dist}
+Release: 1.1%{?dist}
 License: GPLv2+ and MIT
 URL:     http://fedoraproject.org/wiki/Anaconda
 
@@ -11,6 +11,13 @@ URL:     http://fedoraproject.org/wiki/Anaconda
 # ./autogen.sh
 # make dist
 Source0: %{name}-%{version}.tar.bz2
+
+## Hyperscale changes
+### Cf. https://pagure.io/centos-sig-hyperscale/anaconda/commits/c9s-hs-v34.25.0.24
+Patch20001: 20001-Revert-Remove-kickstart-btrfs-support.patch
+Patch20002: 20002-Add-product-configuration-for-CentOS-Stream-Hypersc.patch
+Patch20003: 20003-Add-support-for-detecting-the-Hyperscale-variant-in.patch
+Patch20004: 20004-Change-fedora-welcome-to-centos-welcome.patch
 
 # Versions of required components (done so we make sure the buildrequires
 # match the requires versions of things).
@@ -37,11 +44,17 @@ Source0: %{name}-%{version}.tar.bz2
 %define nmver 1.0
 %define pykickstartver 3.32.2-1
 %define pypartedver 2.5-2
-%define pythonblivetver 1:3.4.0-10
+%define pythonblivetver 1:3.4.0-11.1
 %define rpmver 4.10.0
 %define simplelinever 1.1-1
 %define subscriptionmanagerver 1.26
 %define utillinuxver 2.15.1
+
+# Because of Patch20004, we need to regenerate autofoo
+BuildRequires: autoconf
+BuildRequires: automake
+BuildRequires: git-core
+BuildRequires: libtool
 
 BuildRequires: audit-libs-devel
 BuildRequires: libtool
@@ -297,7 +310,13 @@ options. This includes driver disks, kickstarts, and finding the anaconda
 runtime on NFS/HTTP/FTP servers or local disks.
 
 %prep
-%autosetup -p 1
+%autosetup -S git_am
+
+# Regenerate autofoo
+autoreconf -fiv
+pushd widgets
+autoreconf -fiv
+popd
 
 %build
 # use actual build-time release number, not tarball creation time release number
@@ -407,6 +426,13 @@ desktop-file-install --dir=%{buildroot}%{_datadir}/applications %{buildroot}%{_d
 %{_prefix}/libexec/anaconda/dd_*
 
 %changelog
+* Mon Jan 17 2022 Neal Gompa <ngompa@centosproject.org> - 34.25.0.24-1.1
+- Add changes for CentOS Hyperscale spin
+  + Re-enable Btrfs support
+  + Add CentOS Stream Hyperscale config
+  + Debrand the liveinst welcome widget
+  + Add support for Hyperscale variant in liveinst
+
 * Tue Jan 11 2022 Vladimir Slavik <vslavik@redhat.com> - 34.25.0.24-1
 - Create the LVM devices file (vslavik)
   Resolves: rhbz#2011329
