@@ -1,6 +1,6 @@
 Summary: Graphical system installer
 Name:    anaconda
-Version: 34.25.0.26
+Version: 34.25.0.27
 Release: 1%{?dist}
 License: GPLv2+ and MIT
 URL:     http://fedoraproject.org/wiki/Anaconda
@@ -40,7 +40,7 @@ Source0: %{name}-%{version}.tar.bz2
 %define pythonblivetver 1:3.4.0-10
 %define rpmver 4.10.0
 %define simplelinever 1.1-1
-%define subscriptionmanagerver 1.26
+%define subscriptionmanagerver 1.29.24
 %define utillinuxver 2.15.1
 
 BuildRequires: audit-libs-devel
@@ -407,6 +407,18 @@ desktop-file-install --dir=%{buildroot}%{_datadir}/applications %{buildroot}%{_d
 %{_prefix}/libexec/anaconda/dd_*
 
 %changelog
+* Thu Feb 24 2022 Vendula Poncova <vponcova@redhat.com> - 34.25.0.27-1
+- Use cache when fetching organization data from the GUI (mkolman)
+  Resolves: rhbz#2044258
+- Bump subscription-manager version (mkolman)
+  Related: rhbz#2048449
+- Improve UX in Simple Content Access mode (mkolman)
+  Resolves: rhbz#2048449
+- Add IsSimpleContentAccessEnabled property (mkolman)
+  Related: rhbz#2048449
+- Add support for SCA mode detection from registration data (mkolman)
+  Related: rhbz#2048449
+
 * Thu Feb 03 2022 Vladimir Slavik <vslavik@redhat.com> - 34.25.0.26-1
 - Write all PVs to LVM devices file (vslavik)
   Resolves: rhbz#2040302
