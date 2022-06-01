@@ -1,6 +1,6 @@
 Summary: Graphical system installer
 Name:    anaconda
-Version: 34.25.1.4
+Version: 34.25.1.5
 Release: 1%{?dist}
 License: GPLv2+ and MIT
 URL:     http://fedoraproject.org/wiki/Anaconda
@@ -407,6 +407,10 @@ desktop-file-install --dir=%{buildroot}%{_datadir}/applications %{buildroot}%{_d
 %{_prefix}/libexec/anaconda/dd_*
 
 %changelog
+* Wed Jun 01 2022 Radek Vykydal <rvykydal@redhat.com> - 34.25.1.5-1
+- Run FixZIPLBootloader task after FIPS setup (rvykydal)
+  Resolves: rhbz#2022841
+
 * Thu May 26 2022 Radek Vykydal <rvykydal@redhat.com> - 34.25.1.4-1
 - Cleanup unneeded NFS repo with rd.live.ram parameter (mmatsuya)
   Resolves: rhbz#2082132
