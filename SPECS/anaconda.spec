@@ -1,6 +1,6 @@
 Summary: Graphical system installer
 Name:    anaconda
-Version: 33.16.7.4
+Version: 33.16.7.6
 Release: 1%{?dist}
 License: GPLv2+ and MIT
 URL:     http://fedoraproject.org/wiki/Anaconda
@@ -367,6 +367,23 @@ desktop-file-install --dir=%{buildroot}%{_datadir}/applications %{buildroot}%{_d
 %{_prefix}/libexec/anaconda/dd_*
 
 %changelog
+* Thu Jun 16 2022 Radek Vykydal <rvykydal@redhat.com> - 33.16.7.6-1
+- dnf: apply the /etc/dnf/dnf.conf configuration file in the installer
+  (rvykydal)
+  Resolves: rhbz#1899494
+
+* Fri Jun 10 2022 Radek Vykydal <rvykydal@redhat.com> - 33.16.7.5-1
+- Report registration errors from kickstart (mkolman)
+  Resolves: rhbz#2000650
+- GUI: Show the dialog for a missing passphrase in an enlight box (vponcova)
+  Related: rhbz#2029101
+- GUI: Ask for a missing passphrase during automated installations (vponcova)
+  Resolves: rhbz#2029101
+- Create functions for a missing passphrase in pyanaconda.ui.lib (vponcova)
+  Related: rhbz#2029101
+- Add missing period when concatenating password error strings (jkonecny)
+  Resolves: rhbz#2075419
+
 * Wed Jun 01 2022 Radek Vykydal <rvykydal@redhat.com> - 33.16.7.4-1
 - Check if the mount point exists before calling statvfs (vponcova)
   Resolves: rhbz#1826760
