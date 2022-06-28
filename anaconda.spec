@@ -1,6 +1,6 @@
 Summary: Graphical system installer
 Name:    anaconda
-Version: 34.25.1.7
+Version: 34.25.1.8
 Release: 1%{?dist}
 License: GPLv2+ and MIT
 URL:     http://fedoraproject.org/wiki/Anaconda
@@ -35,7 +35,7 @@ Source0: %{name}-%{version}.tar.bz2
 %define libxklavierver 5.4
 %define mehver 0.23-1
 %define nmver 1.0
-%define pykickstartver 3.32.6-1
+%define pykickstartver 3.32.7-1
 %define pypartedver 2.5-2
 %define pythonblivetver 1:3.4.0-10
 %define rpmver 4.10.0
@@ -407,6 +407,15 @@ desktop-file-install --dir=%{buildroot}%{_datadir}/applications %{buildroot}%{_d
 %{_prefix}/libexec/anaconda/dd_*
 
 %changelog
+* Tue Jun 28 2022 Radek Vykydal <rvykydal@redhat.com> - 34.25.1.8-1
+- bootloader: do not consider non-ibft iscsi disk as usable for bootloader
+  (rvykydal)
+  Resolves: rhbz#2003519
+- Fix kickstart command order in new version (vslavik)
+  Resolves: rhbz#2100463
+- TUI software spoke is ready with failing repos, too (vslavik)
+  Resolves: rhbz#2020299
+
 * Thu Jun 16 2022 Radek Vykydal <rvykydal@redhat.com> - 34.25.1.7-1
 - tests: update the order of commands (rootpw) in generated kickstart
   (rvykydal)
