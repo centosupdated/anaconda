@@ -1,6 +1,6 @@
 Summary: Graphical system installer
 Name:    anaconda
-Version: 33.16.7.6
+Version: 33.16.7.7
 Release: 1%{?dist}
 License: GPLv2+ and MIT
 URL:     http://fedoraproject.org/wiki/Anaconda
@@ -367,6 +367,11 @@ desktop-file-install --dir=%{buildroot}%{_datadir}/applications %{buildroot}%{_d
 %{_prefix}/libexec/anaconda/dd_*
 
 %changelog
+* Tue Jun 28 2022 Radek Vykydal <rvykydal@redhat.com> - 33.16.7.7-1
+- bootloader: do not consider non-ibft iscsi disk as usable for bootloader
+  (rvykydal)
+  Resolves: rhbz#2002629
+
 * Thu Jun 16 2022 Radek Vykydal <rvykydal@redhat.com> - 33.16.7.6-1
 - dnf: apply the /etc/dnf/dnf.conf configuration file in the installer
   (rvykydal)
