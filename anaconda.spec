@@ -1,6 +1,6 @@
 Summary: Graphical system installer
 Name:    anaconda
-Version: 34.25.1.8
+Version: 34.25.1.9
 Release: 1%{?dist}
 License: GPLv2+ and MIT
 URL:     http://fedoraproject.org/wiki/Anaconda
@@ -35,9 +35,9 @@ Source0: %{name}-%{version}.tar.bz2
 %define libxklavierver 5.4
 %define mehver 0.23-1
 %define nmver 1.0
-%define pykickstartver 3.32.7-1
+%define pykickstartver 3.32.8-1
 %define pypartedver 2.5-2
-%define pythonblivetver 1:3.4.0-10
+%define pythonblivetver 1:3.4.0-15
 %define rpmver 4.10.0
 %define simplelinever 1.1-1
 %define subscriptionmanagerver 1.29.24
@@ -407,6 +407,16 @@ desktop-file-install --dir=%{buildroot}%{_datadir}/applications %{buildroot}%{_d
 %{_prefix}/libexec/anaconda/dd_*
 
 %changelog
+* Thu Jul 14 2022 Martin Kolman <mkolman@redhat.com> - 34.25.1.9-1
+- Allow to omit WWPN and LUN for NPIV-enabled zFCP devices (jstodola)
+  Resolves: rhbz#1937032
+- Reduce the width of the zFCP dialog (jstodola)
+  Related: rhbz#1937032
+- Fix product config product_name for Rocky Linux (tucklesepk)
+  Resolves: rhbz#2096046
+- Add Circle Linux profile to Anaconda(rhel-9) (bella)
+  Resolves: rhbz#2095351
+
 * Tue Jun 28 2022 Radek Vykydal <rvykydal@redhat.com> - 34.25.1.8-1
 - bootloader: do not consider non-ibft iscsi disk as usable for bootloader
   (rvykydal)
