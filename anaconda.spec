@@ -1,6 +1,6 @@
 Summary: Graphical system installer
 Name:    anaconda
-Version: 34.25.1.14
+Version: 34.25.2.1
 Release: 1%{?dist}
 License: GPLv2+ and MIT
 URL:     http://fedoraproject.org/wiki/Anaconda
@@ -407,6 +407,12 @@ desktop-file-install --dir=%{buildroot}%{_datadir}/applications %{buildroot}%{_d
 %{_prefix}/libexec/anaconda/dd_*
 
 %changelog
+* Thu Oct 27 2022 Martin Kolman <mkolman@redhat.com> - 34.25.2.1-1
+- network: fix doc string of add_connection_sync (rvykydal)
+  Related: rhbz#2125256
+- network: use separate main conext for NM client in threads (rvykydal)
+  Resolves: rhbz#2125256
+
 * Thu Sep 08 2022 Vendula Poncova <vponcova@redhat.com> - 34.25.1.14-1
 - Do not crash on network --device link with wireless device (rvykydal)
   Resolves: rhbz#2063127
