@@ -1,6 +1,6 @@
 Summary: Graphical system installer
 Name:    anaconda
-Version: 34.25.2.5
+Version: 34.25.2.6
 Release: 1%{?dist}
 License: GPLv2+ and MIT
 URL:     http://fedoraproject.org/wiki/Anaconda
@@ -187,6 +187,8 @@ Requires: tmux
 Requires: gdb
 # support for installation from image and live & live image installations
 Requires: rsync
+# External tooling for managing NVMe-FC devices in the installation environment
+Recommends: nvme-cli
 
 %description install-env-deps
 The anaconda-install-env-deps metapackage lists all installation environment dependencies.
@@ -225,6 +227,8 @@ Requires: device-mapper-multipath
 Requires: zram-generator
 # Submitting bugs to bugzilla
 Requires: libreport-rhel-anaconda-bugzilla
+# External tooling for managing NVMe-FC devices in the installation environment
+Requires: nvme-cli
 
 %description install-img-deps
 The anaconda-install-img-deps metapackage lists all boot.iso installation image dependencies.
@@ -407,6 +411,16 @@ desktop-file-install --dir=%{buildroot}%{_datadir}/applications %{buildroot}%{_d
 %{_prefix}/libexec/anaconda/dd_*
 
 %changelog
+* Wed Jan 11 2023 Vladimír Slávik <vslavik@redhat.com> - 34.25.2.6-1
+- Add a NVMe-FC tab to the Advanced Storage screen (vslavik)
+  Resolves: rhbz#2107346
+- Update the .glade file for the Advanced Storage screen (vponcova)
+  Related: rhbz#2107346
+- Filter out NVMe over Fibre Channel from local disks (vslavik)
+  Resolves: rhbz#2107346
+- Install nvme-cli on boot.iso (vslavik)
+  Resolves: rhbz#2107346
+
 * Mon Jan 09 2023 Jiri Konecny <jkonecny@redhat.com> - 34.25.2.5-1
 - payload: fix repo --includepkgs option (rvykydal)
   Resolves: rhbz#2158210
