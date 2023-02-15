@@ -1,6 +1,6 @@
 Summary: Graphical system installer
 Name:    anaconda
-Version: 34.25.2.8
+Version: 34.25.2.9
 Release: 1%{?dist}
 License: GPLv2+ and MIT
 URL:     http://fedoraproject.org/wiki/Anaconda
@@ -411,11 +411,13 @@ desktop-file-install --dir=%{buildroot}%{_datadir}/applications %{buildroot}%{_d
 %{_prefix}/libexec/anaconda/dd_*
 
 %changelog
+* Wed Feb 15 2023 Vendula Poncova <vponcova@redhat.com> - 34.25.2.9-1
+- Fix network configuration from kickstart in intramfs (rvykydal)
+  Resolves: rhbz#2153361
+
 * Thu Feb 09 2023 Jiri Konecny <jkonecny@redhat.com> - 34.25.2.8-1
 - Show only usable devices in custom partitioning (jstodola)
   Resolves: rhbz#2052938
-- Underscore present in Spanish translation of 'TIME & DATE'
-  Resolves: rhbz#2149624
 
 * Thu Feb 02 2023 Jiri Konecny <jkonecny@redhat.com> - 34.25.2.7-1
 - Show an error message when subscription token transfer fails (mkolman)
