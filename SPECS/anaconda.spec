@@ -1,7 +1,7 @@
 Summary: Graphical system installer
 Name:    anaconda
 Version: 33.16.5.6
-Release: 2%{?dist}
+Release: 2%{?dist}.1
 License: GPLv2+ and MIT
 URL:     http://fedoraproject.org/wiki/Anaconda
 
@@ -390,6 +390,9 @@ desktop-file-install --dir=%{buildroot}%{_datadir}/applications %{buildroot}%{_d
 %{_prefix}/libexec/anaconda/dd_*
 
 %changelog
+* Wed Mar 01 2023 Michel Alexandre Salim <salimma@centosproject.org> - 33.16.5.6-2.1
+- Rebuild to fix vendor tag
+
 * Tue Sep 28 2021 Neal Gompa <ngompa@centosproject.org> - 33.16.5.6-2
 - Add changes for CentOS Hyperscale spin
   + Re-enable Btrfs support
