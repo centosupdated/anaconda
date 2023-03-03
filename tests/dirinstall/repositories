@@ -1,0 +1,4 @@
+# Names of local repositories whose urls will be used for installation
+# Repositories for rhel in gating testing environment (vm image):
+BASE_REPO="rhel"
+REPOS="rhel-AppStream"

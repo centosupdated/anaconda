@@ -1,0 +1,7 @@
+# rpminspect profile for Anaconda
+
+---
+inspections:
+    # The icon org.fedoraproject.AnacondaInstaller is part of
+    # fedora-logos package
+    desktop: off
