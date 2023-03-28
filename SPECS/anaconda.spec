@@ -411,6 +411,9 @@ desktop-file-install --dir=%{buildroot}%{_datadir}/applications %{buildroot}%{_d
 %{_prefix}/libexec/anaconda/dd_*
 
 %changelog
+* Tue Mar 28 2023 CentOS Sources <bugs@centos.org> - 34.25.2.9-1.el9.centos
+- Apply debranding changes
+
 * Wed Feb 15 2023 Vendula Poncova <vponcova@redhat.com> - 34.25.2.9-1
 - Fix network configuration from kickstart in intramfs (rvykydal)
   Resolves: rhbz#2153361
