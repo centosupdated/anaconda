@@ -367,6 +367,9 @@ desktop-file-install --dir=%{buildroot}%{_datadir}/applications %{buildroot}%{_d
 %{_prefix}/libexec/anaconda/dd_*
 
 %changelog
+* Tue Mar 28 2023 CentOS Sources <bugs@centos.org> - 33.16.8.8-1.el8.centos
+- Apply debranding changes
+
 * Thu Feb 09 2023 Jiri Konecny <jkonecny@redhat.com> - 33.16.8.8-1
 - Underscore present in Spanish translation of 'TIME & DATE'
   Resolves: rhbz#2148998
