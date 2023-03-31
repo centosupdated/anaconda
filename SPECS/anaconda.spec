@@ -1,6 +1,6 @@
 Summary: Graphical system installer
 Name:    anaconda
-Version: 33.16.8.8
+Version: 33.16.8.9
 Release: 1%{?dist}
 License: GPLv2+ and MIT
 URL:     http://fedoraproject.org/wiki/Anaconda
@@ -367,6 +367,10 @@ desktop-file-install --dir=%{buildroot}%{_datadir}/applications %{buildroot}%{_d
 %{_prefix}/libexec/anaconda/dd_*
 
 %changelog
+* Fri Mar 17 2023 Martin Kolman <mkolman@redhat.com> - 33.16.8.9-1
+- Update translations
+  Resolves: rhbz#2139689
+
 * Thu Feb 09 2023 Jiri Konecny <jkonecny@redhat.com> - 33.16.8.8-1
 - Underscore present in Spanish translation of 'TIME & DATE'
   Resolves: rhbz#2148998
