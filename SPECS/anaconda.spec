@@ -411,6 +411,9 @@ desktop-file-install --dir=%{buildroot}%{_datadir}/applications %{buildroot}%{_d
 %{_prefix}/libexec/anaconda/dd_*
 
 %changelog
+* Tue May 09 2023 CentOS Sources <bugs@centos.org> - 34.25.2.10-1.el9.centos
+- Apply debranding changes
+
 * Wed Mar 22 2023 Martin Kolman <mkolman@redhat.com> - 34.25.2.10-1
 - Update translations
   Resolves: rhbz#2139640
