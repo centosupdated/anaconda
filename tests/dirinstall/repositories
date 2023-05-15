@@ -1,6 +1,6 @@
 # Names of local repositories whose urls will be used for installation
 # Repositories for rhel in gating testing environment (vm image):
-RHEL_BASE_REPO="rhel"
+RHEL_BASE_REPO="rhel-BaseOS"
 RHEL_APP_REPO="rhel-AppStream"
 
 # Repositories for CentOS Stream in gating testing environment:
