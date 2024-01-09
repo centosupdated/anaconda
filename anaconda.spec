@@ -1,6 +1,6 @@
 Summary: Graphical system installer
 Name:    anaconda
-Version: 34.25.4.1
+Version: 34.25.4.2
 Release: 1%{?dist}
 License: GPLv2+ and MIT
 URL:     http://fedoraproject.org/wiki/Anaconda
@@ -411,6 +411,20 @@ desktop-file-install --dir=%{buildroot}%{_datadir}/applications %{buildroot}%{_d
 %{_prefix}/libexec/anaconda/dd_*
 
 %changelog
+* Tue Jan 09 2024 Martin Kolman <mkolman@redhat.com> - 34.25.4.2-1
+- tests: Add a test case for the NVMe module (vtrefny)
+  Resolves: RHEL-11543
+  Resolves: RHEL-11544
+- Add a simple NVMe module for NVMe Fabrics support (vtrefny)
+  Resolves: RHEL-11543
+  Resolves: RHEL-11544
+- network: ignore BOOTIF connections when creating device configurations
+  (rvykydal)
+  Resolves: RHEL-4766
+- network: ignore BOOTIF connections when looking for initramfs bond ports
+  (rvykydal)
+  Resolves: RHEL-4766
+
 * Thu Dec 07 2023 Jiri Konecny <jkonecny@redhat.com> - 34.25.4.1-1
 - Fix versioning on RHEL 9.4 (jkonecny)
 
