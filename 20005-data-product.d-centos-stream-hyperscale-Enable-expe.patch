@@ -1,0 +1,27 @@
+From 8a40396e6d9a3b4105b5a0f2a48894bf6cf9d9e8 Mon Sep 17 00:00:00 2001
+From: Neal Gompa <ngompa@centosproject.org>
+Date: Fri, 26 Jan 2024 14:29:10 -0500
+Subject: [PATCH 20005/20005] data/product.d/centos-stream-hyperscale: Enable
+ -experimental repo
+
+Until we have a kernel that we can ship in the main repository,
+we will need the experimental repository to be considered too.
+---
+ data/product.d/centos-stream-hyperscale.conf | 1 +
+ 1 file changed, 1 insertion(+)
+
+diff --git a/data/product.d/centos-stream-hyperscale.conf b/data/product.d/centos-stream-hyperscale.conf
+index 88979ad..854dedc 100644
+--- a/data/product.d/centos-stream-hyperscale.conf
++++ b/data/product.d/centos-stream-hyperscale.conf
+@@ -23,6 +23,7 @@ default_rpm_gpg_keys =
+ 
+ updates_repositories =
+     centos-hyperscale
++    centos-hyperscale-experimental
+     centos-hyperscale-spin
+     epel
+     epel-next
+-- 
+2.43.0
+

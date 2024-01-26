@@ -1,7 +1,7 @@
 Summary: Graphical system installer
 Name:    anaconda
 Version: 34.25.4.3
-Release: 1%{?dist}
+Release: 1.1%{?dist}
 License: GPLv2+ and MIT
 URL:     http://fedoraproject.org/wiki/Anaconda
 
@@ -11,6 +11,13 @@ URL:     http://fedoraproject.org/wiki/Anaconda
 # ./autogen.sh
 # make dist
 Source0: %{name}-%{version}.tar.bz2
+
+## Hyperscale changes
+Patch20001: 20001-Revert-Remove-kickstart-btrfs-support.patch
+Patch20002: 20002-Add-product-configuration-for-CentOS-Stream-Hypersc.patch
+Patch20003: 20003-Add-support-for-detecting-the-Hyperscale-variant-in.patch
+Patch20004: 20004-Change-fedora-welcome-to-centos-welcome.patch
+Patch20005: 20005-data-product.d-centos-stream-hyperscale-Enable-expe.patch
 
 # Versions of required components (done so we make sure the buildrequires
 # match the requires versions of things).
@@ -43,6 +50,12 @@ Source0: %{name}-%{version}.tar.bz2
 %define subscriptionmanagerver 1.29.31
 %define utillinuxver 2.15.1
 %define rpmostreever 2023.2
+
+# Because of Patch20004, we need to regenerate autofoo
+BuildRequires: autoconf
+BuildRequires: automake
+BuildRequires: git-core
+BuildRequires: libtool
 
 BuildRequires: audit-libs-devel
 BuildRequires: libtool
@@ -307,9 +320,15 @@ options. This includes driver disks, kickstarts, and finding the anaconda
 runtime on NFS/HTTP/FTP servers or local disks.
 
 %prep
-%autosetup -p 1
+%autosetup -S git_am
 
 %build
+# Regenerate autofoo for patches
+autoreconf -fiv
+pushd widgets
+autoreconf -fiv
+popd
+
 # use actual build-time release number, not tarball creation time release number
 %configure ANACONDA_RELEASE=%{release}
 %{__make} %{?_smp_mflags}
@@ -417,6 +436,13 @@ desktop-file-install --dir=%{buildroot}%{_datadir}/applications %{buildroot}%{_d
 %{_prefix}/libexec/anaconda/dd_*
 
 %changelog
+* Fri Jan 26 2024 Neal Gompa <ngompa@centosproject.org> - 34.25.4.3-1.1
+- Add changes for CentOS Hyperscale spin
+  + Re-enable Btrfs support
+  + Add CentOS Stream Hyperscale config
+  + Debrand the liveinst welcome widget
+  + Add support for Hyperscale variant in liveinst
+
 * Wed Jan 24 2024 Martin Kolman <mkolman@redhat.com> - 34.25.4.3-1
 - Fix missing emit of zfcp kickstart statements (maier)
   Related: RHEL-11384
