@@ -1,6 +1,6 @@
 Summary: Graphical system installer
 Name:    anaconda
-Version: 34.25.4.6
+Version: 34.25.4.7
 Release: 1%{?dist}
 License: GPLv2+ and MIT
 URL:     http://fedoraproject.org/wiki/Anaconda
@@ -415,6 +415,12 @@ desktop-file-install --dir=%{buildroot}%{_datadir}/applications %{buildroot}%{_d
 %{_prefix}/libexec/anaconda/dd_*
 
 %changelog
+* Fri Feb 16 2024 Jiri Konecny <jkonecny@redhat.com> - 34.25.4.7-1
+- Lower log file permission in /tmp (jkonecny)
+  Resolves: RHEL-23345
+- Add utility function to set file mode (jkonecny)
+  Related: RHEL-23345
+
 * Wed Feb 07 2024 Martin Kolman <mkolman@redhat.com> - 34.25.4.6-1
 - Disable bug reporting to Bugzilla from anaconda (kkoukiou)
   Resolves: RHEL-24419
