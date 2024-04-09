@@ -1,6 +1,6 @@
 Summary: Graphical system installer
 Name:    anaconda
-Version: 34.25.4.7
+Version: 34.25.5.1
 Release: 1%{?dist}
 License: GPLv2+ and MIT
 URL:     http://fedoraproject.org/wiki/Anaconda
@@ -298,6 +298,7 @@ Requires: dracut-network
 Requires: dracut-live
 Requires: xz
 Requires: python3-kickstart
+Requires: iputils
 
 %description dracut
 The 'anaconda' dracut module handles installer-specific boot tasks and
@@ -415,6 +416,22 @@ desktop-file-install --dir=%{buildroot}%{_datadir}/applications %{buildroot}%{_d
 %{_prefix}/libexec/anaconda/dd_*
 
 %changelog
+* Tue Apr 09 2024 Katerina Koukiou <kkoukiou@redhat.com> - 34.25.5.1-1
+- anaconda-diskroot: wait before dying on media check fail (awilliam)
+  Resolves: RHEL-4790
+- Add ping tool to Dracut (jkonecny)
+  Resolves: RHEL-5719
+- gui:Fix index error for _remove_treeinfo_repositories() (liuwenyu.0311)
+  Resolves: RHEL-29561
+
+* Thu Mar 14 2024 Radek Vykydal <rvykydal@redhat.com> - 34.25.4.9-1
+- Do not initialize kernel features in init (jkonecny)
+  Resolves: RHEL-27076
+
+* Mon Mar 04 2024 Radek Vykydal <rvykydal@redhat.com> - 34.25.4.8-1
+- Update translations
+  Resolves: RHEL-24945
+
 * Fri Feb 16 2024 Jiri Konecny <jkonecny@redhat.com> - 34.25.4.7-1
 - Lower log file permission in /tmp (jkonecny)
   Resolves: RHEL-23345
