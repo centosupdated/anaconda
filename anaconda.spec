@@ -1,6 +1,6 @@
 Summary: Graphical system installer
 Name:    anaconda
-Version: 34.25.4.3
+Version: 34.25.5.3
 Release: 1.1%{?dist}
 License: GPLv2+ and MIT
 URL:     http://fedoraproject.org/wiki/Anaconda
@@ -10,7 +10,7 @@ URL:     http://fedoraproject.org/wiki/Anaconda
 # git checkout -b archive-branch anaconda-%%{version}-%%{release}
 # ./autogen.sh
 # make dist
-Source0: %{name}-%{version}.tar.bz2
+Source0: https://github.com/rhinstaller/%{name}/releases/download/%{name}-%{version}-1/%{name}-%{version}.tar.bz2
 
 ## Hyperscale changes
 Patch20001: 20001-Revert-Remove-kickstart-btrfs-support.patch
@@ -244,8 +244,6 @@ Requires: rsync
 # only WeakRequires elsewhere and not guaranteed to be present
 Requires: device-mapper-multipath
 Requires: zram-generator
-# Submitting bugs to bugzilla
-Requires: libreport-rhel-anaconda-bugzilla
 # External tooling for managing NVMe-FC devices in the installation environment
 Requires: nvme-cli
 
@@ -313,6 +311,7 @@ Requires: dracut-network
 Requires: dracut-live
 Requires: xz
 Requires: python3-kickstart
+Requires: iputils
 
 %description dracut
 The 'anaconda' dracut module handles installer-specific boot tasks and
@@ -436,6 +435,71 @@ desktop-file-install --dir=%{buildroot}%{_datadir}/applications %{buildroot}%{_d
 %{_prefix}/libexec/anaconda/dd_*
 
 %changelog
+* Tue May 07 2024 Neal Gompa <ngompa@centosproject.org> - 34.25.5.3-1.1
+- Merge changes from upstream/c9s into Hyperscale
+
+* Mon Apr 15 2024 Katerina Koukiou <kkoukiou@redhat.com> - 34.25.5.3-1
+- Fix Source0 in spec to point to upstream source URL (kkoukiou)
+- Do not try to load sha256 module in intramfs (rvykydal)
+  Resolves: RHEL-4747
+- Do not try to load the floppy kernel module (jstodola)
+  Resolves: RHEL-4747
+- anaconda-modprobe: don't try and load cramfs (awilliam)
+  Resolves: RHEL-4747
+
+* Fri Apr 12 2024 Katerina Koukiou <kkoukiou@redhat.com> - 34.25.5.2-1
+- network: do not crash on destroyed device object in GUI (rvykydal)
+  Resolves: RHEL-20891
+
+* Tue Apr 09 2024 Katerina Koukiou <kkoukiou@redhat.com> - 34.25.5.1-1
+- anaconda-diskroot: wait before dying on media check fail (awilliam)
+  Resolves: RHEL-4790
+- Add ping tool to Dracut (jkonecny)
+  Resolves: RHEL-5719
+- gui:Fix index error for _remove_treeinfo_repositories() (liuwenyu.0311)
+  Resolves: RHEL-29561
+
+* Thu Mar 14 2024 Radek Vykydal <rvykydal@redhat.com> - 34.25.4.9-1
+- Do not initialize kernel features in init (jkonecny)
+  Resolves: RHEL-27076
+
+* Mon Mar 04 2024 Radek Vykydal <rvykydal@redhat.com> - 34.25.4.8-1
+- Update translations
+  Resolves: RHEL-24945
+
+* Fri Feb 16 2024 Jiri Konecny <jkonecny@redhat.com> - 34.25.4.7-1
+- Lower log file permission in /tmp (jkonecny)
+  Resolves: RHEL-23345
+- Add utility function to set file mode (jkonecny)
+  Related: RHEL-23345
+
+* Wed Feb 07 2024 Martin Kolman <mkolman@redhat.com> - 34.25.4.6-1
+- Disable bug reporting to Bugzilla from anaconda (kkoukiou)
+  Resolves: RHEL-24419
+- Fixed file-write operation to a public directory (ataf)
+  Resolves: RHEL-23345
+
+* Thu Feb 01 2024 Martin Kolman <mkolman@redhat.com> - 34.25.4.5-1
+- bootupd: Use --write-uuid (walters)
+  Related: RHEL-17205
+- bootloader: Detect bootupd and skip regular install (vslavik)
+  Related: RHEL-17205
+- ostree: Use bootupd if installed by payload (vslavik)
+  Resolves: RHEL-17205
+- bootloader: Create an installation task for collecting kernel arguments
+  (vponcova)
+  Related: RHEL-17205
+- bootloader: Add the collect_arguments method (vponcova)
+  Related: RHEL-17205
+- bootloader: Remove the install_boot_loader function (vponcova)
+  Related: RHEL-17205
+- Apply the bootloader options before the installation (vponcova)
+  Related: RHEL-17205
+
+* Mon Jan 29 2024 Martin Kolman <mkolman@redhat.com> - 34.25.4.4-1
+- rpm-ostree: Setup readonly sysroot for ostree & rw karg (tim)
+  Related: RHEL-2250
+
 * Fri Jan 26 2024 Neal Gompa <ngompa@centosproject.org> - 34.25.4.3-1.1
 - Add changes for CentOS Hyperscale spin
   + Re-enable Btrfs support
